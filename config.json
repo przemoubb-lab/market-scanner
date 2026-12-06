@@ -1,0 +1,35 @@
+{
+ "watchlist": ["NVDA","TSLA","MSFT","AAPL","AMD","PLTR"],
+ "instruments": {
+  "NASDAQ 100": {"symbol":"^ndx","kind":"indeks"},
+  "S&P 500": {"symbol":"^spx","kind":"indeks"},
+  "Dow Jones": {"symbol":"^dji","kind":"indeks"},
+  "Russell 2000": {"symbol":"^rut","kind":"indeks"},
+  "Gold": {"symbol":"xauusd","kind":"spot"},
+  "Silver": {"symbol":"xagusd","kind":"spot"},
+  "WTI": {"symbol":"cl.f","kind":"futures"},
+  "Brent": {"symbol":"lco.f","kind":"futures"},
+  "Natural Gas": {"symbol":"ng.f","kind":"futures"},
+  "Copper": {"symbol":"hg.f","kind":"futures"},
+  "DXY": {"symbol":"dx.f","kind":"futures"},
+  "EUR/USD": {"symbol":"eurusd","kind":"spot"},
+  "USD/JPY": {"symbol":"usdjpy","kind":"spot"},
+  "US 2Y": {"symbol":"2usy.b","kind":"rentowność"},
+  "US 10Y": {"symbol":"10usy.b","kind":"rentowność"},
+  "US 30Y": {"symbol":"30usy.b","kind":"rentowność"},
+  "Bitcoin": {"symbol":"btc.v","kind":"krypto"},
+  "Ethereum": {"symbol":"eth.v","kind":"krypto"},
+  "Solana": {"symbol":"sol.v","kind":"krypto"},
+  "XRP": {"symbol":"xrp.v","kind":"krypto"}
+ },
+ "feeds": [
+  {"name":"Federal Reserve","url":"https://www.federalreserve.gov/feeds/press_all.xml","grade":"A"},
+  {"name":"White House","url":"https://www.whitehouse.gov/feed/","grade":"A"},
+  {"name":"CNBC","url":"https://www.cnbc.com/id/100003114/device/rss/rss.html","grade":"B"},
+  {"name":"MarketWatch","url":"https://feeds.content.dowjones.io/public/rss/mw_topstories","grade":"B"},
+  {"name":"Google News: Trump/Truth Social (agregat)","url":"https://news.google.com/rss/search?q=Trump+tariffs+when:1d","grade":"C"},
+  {"name":"Google News: Iran/Hormuz (agregat)","url":"https://news.google.com/rss/search?q=Iran+Hormuz+when:1d","grade":"C"}
+ ],
+ "min_strength_shown": 4,
+ "signal_expiry_hours": 72
+}

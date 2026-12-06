@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market Scanner</title>
+<style>
+:root{--bg:#16181c;--panel:#1e2127;--line:#2c313a;--tx:#dfe3ea;--mu:#8b93a1;--up:#4ea67a;--dn:#c8605a;--wa:#c9a24d}
+@media (prefers-color-scheme:light){:root{--bg:#f2f3f5;--panel:#fff;--line:#d9dce2;--tx:#1b1f26;--mu:#5d6675;--up:#1f7a4d;--dn:#b23b34;--wa:#8a6a1a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "IBM Plex Sans",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:1100px;margin:0 auto;padding:12px}
+h1{font-size:18px;margin:6px 0}h2{font-size:15px;margin:18px 0 8px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px;overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:8px}
+.tile b{display:block;font-size:12px;color:var(--mu);font-weight:400}.tile span{font-size:17px}
+.up{color:var(--up)}.dn{color:var(--dn)}.mu{color:var(--mu)}.wa{color:var(--wa)}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+a{color:inherit}input,select{background:var(--panel);color:var(--tx);border:1px solid var(--line);border-radius:4px;padding:6px}
+.sig{border-left:3px solid var(--line);padding:6px 10px;margin:6px 0}.sig.LONG{border-color:var(--up)}.sig.SHORT{border-color:var(--dn)}
+small{color:var(--mu)}
+</style></head><body><main>
+<h1>Market Scanner</h1>
+<div id="top" class="mu">Ładowanie…</div>
+<h2>Przegląd rynku</h2><div id="prices" class="grid"></div>
+<h2>Najważniejsze sygnały</h2><div id="signals" class="panel"></div>
+<h2>Stock Intelligence</h2><div class="panel"><select id="tk"></select> <small>Nowy ticker dodajesz w config.json (watchlist).</small><div id="stock"></div></div>
+<h2>Political &amp; Fed Monitor / geopolityka</h2><div id="feed" class="panel"></div>
+<h2>Historia sygnałów</h2><div id="hist" class="panel"></div>
+<h2>Status źródeł</h2><div id="src" class="panel"></div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const dt=s=>s?new Date(s).toLocaleString("pl-PL",{dateStyle:"short",timeStyle:"short"}):"brak daty";
+const cls=v=>v>0?"up":v<0?"dn":"mu";
+fetch("data/latest.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ const age=(Date.now()-new Date(d.updated))/36e5;
+ $("top").innerHTML="Ostatnia aktualizacja: "+dt(d.updated)+(age>12?' <span class="wa">– dane nieaktualne, sprawdź workflow</span>':"");
+ const P=Object.entries(d.prices);
+ $("prices").innerHTML=P.map(([n,p])=>`<div class="tile"><b>${esc(n)} · ${esc(p.kind)}</b><span>${p.price}</span> <span class="${cls(p.change_pct)}">${p.change_pct>0?"+":""}${p.change_pct}%</span><br><small>${esc(p.date)}, opóźnione</small></div>`).join("")+
+  d.price_errors.map(e=>`<div class="tile"><b>${esc(e.name)}</b><span class="wa">niedostępne</span><br><small>${esc(e.error)}</small></div>`).join("");
+ const S=d.signals.filter(s=>s.status!=="wygasly"&&s.strength>=d.min_strength_shown);
+ $("signals").innerHTML=S.length?S.map(s=>`<div class="sig ${s.direction}"><b>${esc(s.instruments.join(", "))}</b> ${s.direction} · siła ${s.strength}/10 · pewność ${esc(s.confidence)} · ${esc(s.horizon)} · ${esc(s.status)}<br>${esc(s.category)}: ${s.sources.map(x=>`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.title)}</a> <small>(${esc(x.name)}, ${esc(x.grade)})</small>`).join("; ")}<br><small>${esc(s.method)}. Ryzyko: ${esc(s.risks)}</small></div>`).join(""):"Brak nowych istotnych sygnałów rynkowych w analizowanym okresie.";
+ $("tk").innerHTML=d.watchlist.map(t=>`<option>${t}</option>`).join("");
+ const stock=()=>{const t=$("tk").value,p=d.prices[t];
+  const f=d.items.filter(i=>i.ticker===t),h=d.items.filter(i=>!i.ticker&&new RegExp("\\b"+t+"\\b").test(i.title));
+  $("stock").innerHTML=(p?`<p>${t}: <b>${p.price}</b> <span class="${cls(p.change_pct)}">${p.change_pct}%</span> <small>(${p.date}, opóźnione)</small></p>`:"<p class='wa'>Brak ceny.</p>")+
+   "<small>Zgłoszenia SEC (Form 4 / 8-K / 13D-G). Form 4 wymaga ręcznej oceny: zakup vs wynagrodzenie w akcjach vs plan 10b5-1.</small><table>"+f.map(i=>`<tr><td>${dt(i.time)}</td><td><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></td></tr>`).join("")+"</table>"+
+   "<small>Nagłówki z tickerem:</small><table>"+h.map(i=>`<tr><td>${dt(i.time)}</td><td><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a> <small>${esc(i.source)}</small></td></tr>`).join("")+"</table>"};
+ $("tk").onchange=stock;stock();
+ const F=d.items.filter(i=>!i.ticker);
+ $("feed").innerHTML="<table>"+F.slice(0,60).map(i=>`<tr><td>${dt(i.time)}</td><td>${esc(i.source)} <small>${esc(i.grade)}</small></td><td><a href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a></td></tr>`).join("")+"</table>";
+ const H=d.signals,st=Object.entries(d.stats);
+ $("hist").innerHTML=(st.length?"<p>Trafność kierunku (bez korekty o benchmark): "+st.map(([h,b])=>`${h}: ${b.hits}/${b.n}`).join(" · ")+"</p>":"<p class='mu'>Brak ocenionych sygnałów – pierwsze wyniki po 1 dniu.</p>")+
+  "<table><tr><th>Utworzony</th><th>Instrument</th><th>Kier.</th><th>Siła</th><th>Status</th><th>Wyniki</th></tr>"+H.map(s=>`<tr><td>${dt(s.created)}</td><td>${esc(s.instruments.join(", "))}</td><td>${s.direction}</td><td>${s.strength}</td><td>${esc(s.status)}</td><td>${Object.entries(s.outcomes).map(([k,o])=>`${esc(k)} <span class="${cls(o.pct)}">${o.pct}%</span>`).join(", ")||"–"}</td></tr>`).join("")+"</table>";
+ $("src").innerHTML="<table>"+d.sources.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(s.grade)}</td><td class="${s.status==="aktywne"?"up":"wa"}">${esc(s.status)}</td><td>${s.items}</td><td><small>${esc(s.error||"")}</small></td></tr>`).join("")+"</table>";
+}).catch(()=>{$("top").innerHTML='<span class="wa">Brak danych. Uruchom workflow „scan" (Actions → Run workflow).</span>'});
+</script></main></body></html>
