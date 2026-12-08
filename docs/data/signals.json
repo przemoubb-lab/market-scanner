@@ -118,7 +118,43 @@
     "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
     "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
     "time": "2026-12-08T15:27+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+    "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+    "time": "2026-12-08T16:58+00:00"
    }
   ]
+ },
+ "27d95361c67d": {
+  "id": "27d95361c67d",
+  "rule": "ratehike",
+  "category": "Polityka monetarna",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+    "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+    "time": "2026-12-08T16:27+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-08T16:27+00:00",
+  "created": "2026-12-08T22:28+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
