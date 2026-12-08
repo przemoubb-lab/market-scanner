@@ -67,5 +67,49 @@
     "time": "2026-12-07T11:08+00:00"
    }
   ]
+ },
+ "2f37e60486d6": {
+  "id": "2f37e60486d6",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
+    "time": "2026-12-08T07:53+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+    "time": "2026-12-08T06:31+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+    "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+    "time": "2026-12-08T04:48+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-08T04:48+00:00",
+  "created": "2026-12-08T08:30+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
