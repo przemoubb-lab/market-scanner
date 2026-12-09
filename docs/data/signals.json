@@ -184,7 +184,8 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": []
  },
  "28fa808fa334": {
   "id": "28fa808fa334",
@@ -214,7 +215,16 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+    "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+    "time": "2026-12-09T14:06+00:00"
+   }
+  ]
  },
  "c1553dbe01fa": {
   "id": "c1553dbe01fa",
@@ -243,6 +253,7 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": []
  }
 }
