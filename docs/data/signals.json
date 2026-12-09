@@ -255,5 +255,84 @@
   "price_at_signal": {},
   "outcomes": {},
   "later_sources": []
+ },
+ "a1b12914c789": {
+  "id": "a1b12914c789",
+  "rule": "ratehike",
+  "category": "Polityka monetarna",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "time": "2026-12-09T22:31+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+    "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+    "time": "2026-12-09T19:41+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+    "link": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+    "time": "2026-12-09T20:11+00:00"
+   },
+   {
+    "name": "MarketWatch",
+    "grade": "B",
+    "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+    "link": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories",
+    "time": "2026-12-09T22:10+00:00"
+   }
+  ],
+  "strength": 6,
+  "confidence": "sredni",
+  "event_time": "2026-12-09T19:41+00:00",
+  "created": "2026-12-09T22:39+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
+ },
+ "bcf35ad16532": {
+  "id": "bcf35ad16532",
+  "rule": "export",
+  "category": "Eksport technologii",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "AI chip export controls added to defense bill with days before possible shutdown",
+    "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+    "time": "2026-12-09T21:01+00:00"
+   }
+  ],
+  "strength": 6,
+  "confidence": "niski",
+  "event_time": "2026-12-09T21:01+00:00",
+  "created": "2026-12-09T22:39+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
