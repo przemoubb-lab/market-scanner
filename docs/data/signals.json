@@ -150,7 +150,7 @@
   "confidence": "niski",
   "event_time": "2026-12-08T16:27+00:00",
   "created": "2026-12-08T22:28+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -456,6 +456,13 @@
     "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
     "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
     "time": "2026-12-11T14:11+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+    "time": "2026-12-11T20:23+00:00"
    }
   ]
  },
@@ -481,6 +488,35 @@
   "confidence": "niski",
   "event_time": "2026-12-10T23:32+00:00",
   "created": "2026-12-11T08:55+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
+ },
+ "cb2f1990819b": {
+  "id": "cb2f1990819b",
+  "rule": "ceasefire",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI"
+  ],
+  "direction": "SHORT",
+  "base": 4,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+    "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+    "time": "2026-12-11T18:05+00:00"
+   }
+  ],
+  "strength": 4,
+  "confidence": "niski",
+  "event_time": "2026-12-11T18:05+00:00",
+  "created": "2026-12-11T22:38+00:00",
   "status": "nowy",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
