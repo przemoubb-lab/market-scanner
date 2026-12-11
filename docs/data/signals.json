@@ -105,7 +105,7 @@
   "confidence": "niski",
   "event_time": "2026-12-08T04:48+00:00",
   "created": "2026-12-08T08:30+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -412,5 +412,71 @@
     "time": "2026-12-10T21:36+00:00"
    }
   ]
+ },
+ "b448edb673af": {
+  "id": "b448edb673af",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+    "time": "2026-12-11T08:52+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+    "time": "2026-12-11T07:26+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-11T07:26+00:00",
+  "created": "2026-12-11T08:55+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
+ },
+ "973c1c5eaac2": {
+  "id": "973c1c5eaac2",
+  "rule": "tariff",
+  "category": "Polityka handlowa",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "grade": "B",
+    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+    "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+    "time": "2026-12-10T23:32+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-10T23:32+00:00",
+  "created": "2026-12-11T08:55+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
