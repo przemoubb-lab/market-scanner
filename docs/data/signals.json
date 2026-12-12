@@ -524,5 +524,71 @@
   "price_at_signal": {},
   "outcomes": {},
   "later_sources": []
+ },
+ "dfda6ef0dd78": {
+  "id": "dfda6ef0dd78",
+  "rule": "ratehike",
+  "category": "Polityka monetarna",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+    "link": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+    "time": "2026-12-12T15:33+00:00"
+   },
+   {
+    "name": "MarketWatch",
+    "grade": "B",
+    "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+    "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "time": "2026-12-12T19:50+00:00"
+   }
+  ],
+  "strength": 6,
+  "confidence": "sredni",
+  "event_time": "2026-12-12T15:33+00:00",
+  "created": "2026-12-12T22:37+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
+ },
+ "9ef234daa7d0": {
+  "id": "9ef234daa7d0",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "grade": "B",
+    "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+    "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "time": "2026-12-12T19:50+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-12T19:50+00:00",
+  "created": "2026-12-12T22:37+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
