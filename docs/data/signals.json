@@ -367,7 +367,7 @@
   "confidence": "niski",
   "event_time": "2026-12-10T03:25+00:00",
   "created": "2026-12-10T09:09+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -397,7 +397,7 @@
   "confidence": "niski",
   "event_time": "2026-12-10T00:19+00:00",
   "created": "2026-12-10T09:09+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -621,6 +621,15 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+    "time": "2026-12-13T13:40+00:00"
+   }
+  ]
  }
 }

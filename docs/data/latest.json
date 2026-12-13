@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T08:57+00:00",
+ "updated": "2026-12-13T14:54+00:00",
  "watchlist": [
   "NVDA",
   "TSLA",
@@ -120,14 +120,14 @@
   {
    "name": "Federal Reserve",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "aktywne",
    "items": 20
   },
   {
    "name": "White House",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 404: Not Found",
    "items": 0
@@ -135,35 +135,35 @@
   {
    "name": "CNBC",
    "grade": "B",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "aktywne",
    "items": 30
   },
   {
    "name": "MarketWatch",
    "grade": "B",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "aktywne",
    "items": 10
   },
   {
    "name": "Google News: Trump/Truth Social (agregat)",
    "grade": "C",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "aktywne",
-   "items": 40
+   "items": 31
   },
   {
    "name": "Google News: Iran/Hormuz (agregat)",
    "grade": "C",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "aktywne",
-   "items": 61
+   "items": 78
   },
   {
    "name": "SEC EDGAR NVDA",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -171,7 +171,7 @@
   {
    "name": "SEC EDGAR TSLA",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -179,7 +179,7 @@
   {
    "name": "SEC EDGAR MSFT",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -187,7 +187,7 @@
   {
    "name": "SEC EDGAR AAPL",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -195,7 +195,7 @@
   {
    "name": "SEC EDGAR AMD",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -203,13 +203,447 @@
   {
    "name": "SEC EDGAR PLTR",
    "grade": "A",
-   "checked": "2026-12-13T08:57+00:00",
+   "checked": "2026-12-13T14:54+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
   }
  ],
  "items": [
+  {
+   "title": "Trade Economist Breaks Down Two Basic Tariff Mistakes Trump Keeps Making Even After 2026 Midterm Losses - International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0dwWThhSFNaQk9FTGFMd1kzNThIY3dRcHNTeUNDS3g0OEo1M1ZQMTVCUmN4T1N1MXJ2UWJHRXVja3hnUGR6RWFibERPUFBhWmpyVkVEaVRhTW9TcEV1UXBCYzVQcUVXbEh2WE1JMnNyYUI5R2p0MjZLc21iT2g1OWdtSUVGSUt3WE9v?oc=5",
+   "time": "2026-12-13T14:34+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran’s IRGC says three tankers hit mines and ca... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcWZRTTFoZlFlcU91SUNnZUlEUWZtQ0VMeFR0NFYzXy11c1JieWpSX1FIOEhBUURybnhQUUg2RXlXRmppeTRUbktvSW9xeHdCX3YyRFdQcTMtOWE0LVE3UUE5b1pfc1IzNjNrNHRPUGI5RXY3czU4MVBwUEp2OEFkUTZ2VG0xNDdFeUVMMWlsZw?oc=5",
+   "time": "2026-12-13T14:04+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran Says Three Oil Tankers Hit Mines in Strait of Hormuz as Crude Slides - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS3VlLUtXRmxQbG1Qb3ltVnhUTDVJY0Uxa2hRajk2SXhycW84WFRmWk8tWkY0dnhnY1pveWdGd0Z2SDhwX0U4elZNWlUxNlRUTHRpbHpybUJnOFFMS1JRZkpuY1RqTW04WEFBblhXdFkwVEQ2c0loSlhEOHlvTjJPOFFaSnBTR19rMXVwdklnbm0wVFE2NmY5aVZtNExYdWZpcHc?oc=5",
+   "time": "2026-12-13T14:01+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+   "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+   "time": "2026-12-13T14:00+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Iran claims three oil tankers hit mines in Strait of Hormuz - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlNjVmI5QkRKeTFHVjEzUUdOLUFCU2hwZDhXdmRlTDdaS3ppZG1NQmlRMnlsZXE4VndLWU9mWURZb2RRb05GMHA4MXAwTVRCNTJBSWlXU2NFMVNhTElRN1BLaU9jajBtb2oxNWR3eXpiakZyYW9vMm9aUTdMX2trODlkLXN0Rk9KRFp4UHFlanZXdw?oc=5",
+   "time": "2026-12-13T13:54+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran Says Three Oil Tankers Hit Mines, Catch Fire in Hormuz - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zRWJGVFhjNXc4d2ZkRkIyQVc0ZE9kVE1nZEx2anRpOEsxai1kVHNzSUlFVGtla2lrY2pZN3c0bmNIMEQxWk5CWk4xV2syMnVBcFZvbS16WFM0QQ?oc=5",
+   "time": "2026-12-13T13:44+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "time": "2026-12-13T13:40+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
+   "time": "2026-12-13T13:40+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran: Three Tankers on Fire in the Strait of Hormuz - www.dukagjini.com",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TaEd5WTFmaTczUWtpYUxRSHVRVUUyMXFaR2NWRnNJaEkzSmliYjhSdmhTNFJhNldXTmdmdENkb2xIUnVHQW8taWZhWU5YMTRiUHZfdHMwbi1ia3F0WnpNcWV0TllXcEd0aWxBTmxYMlZtUQ?oc=5",
+   "time": "2026-12-13T13:40+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+   "time": "2026-12-13T13:37+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice' - The National",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTllGQy1ydTI2LTB2aFlLSGRFZnJiMVkzelJnVHQxajhYdURfTHpVTmU4UXNuam5RZUU2SXlCTUJVWWJuWWRTM09BSDdmalRQYlRJdGo2eDRsaW5UbEJiQlRBcnlVdVNwM3dDWS1mTXhjbjFVelo0cmZ6aEJDRGdRaG0zMVZ1akxqcFE?oc=5",
+   "time": "2026-12-13T13:36+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Three oil tankers hit naval mines in Strait of Hormuz despite US military air cover - İlke Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHc4eEhPYTRqSUROWjJDTEV0eFNkVUJoNGd2Ri1WMkNxclVUOUlTNkJSbkxtVDI3ZTEwNmZzN05kdERnWjF4VTFERkd2Qm1ueHJvb2xmUFlTWVVOQWl0MHRNeU5XMU05WGxTTWJFdFV4SU1nOUwxbHhlbGdiWWtPUjdJcDBfV3oxNWoyazBPTmxLbUNnVHpCZ2JXR0U5SkwzY1BOdm10cURuanBqMXVUakktWmUyVTlMdE5ldzNrNA?oc=5",
+   "time": "2026-12-13T13:31+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Strait of Hormuz traffic falls as US weighs air cover off Fujairah - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXVzRfUHdXY2FHazhSUmE0RUxVMEVHLTVyczZVc3Q4VWRzc1VuU2lrdFpBd0t6QUdLMG9XdGNsT2xpX2VWaGFBc2s1eFNPdUVsSWdYUFlUSk5TMVRsLUVHak4xaExhaWRNaEhJLW9sQmhHYUNhVjdz?oc=5",
+   "time": "2026-12-13T13:29+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Canada's Carney stood up to Trump. Now, he's bringing the global clout that followed to the G20 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSU12QTgwU1lCQmdJbFJNbHMzNndpZ2VnRGgwUHVVc0VHU21vV1NybDRKN2M5WDVFSU8yVG1NX283VUxKXzR5TVZER0FxMXliZkxxTVJoemJUamhFTWVQSHNWU0dSZ01LQnhVMzJtenRwR2NuV1FIOWN1aWpWNURmcTlQS29zM05MUGdZR3ltYnpDemFsMEFtMUZRd2J4VURGUEhxSXBB?oc=5",
+   "time": "2026-12-13T13:13+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "time": "2026-12-13T13:00+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "AI is changing how shoppers find gifts this holiday season",
+   "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+   "time": "2026-12-13T13:00+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+   "link": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
+   "time": "2026-12-13T13:00+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
+   "time": "2026-12-13T12:59+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Carney faces Trump at the G20 summit.. Tariffs and the future of trade between Canada and America at stake - arabcanadanews.ca",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPR2xGVUFLOW1iaU80UWZEblN0R2psX25hSnRqcXVDM3RVQkRoNTM3dEtkYUloWkxpbm9Kcm9WTEl2ZkFDbXlLazNnRnh4OW83eTQwTmRHUFlmV1VZOU1BalFIUWdBUE54dG52SFJyejhTOU1WQUJjMzRiRmVjbkZLTzgySHFHeUR0a25VSU9LakRMcHNRQkZ2U2dJUk1tTHpEaFJkdU9uWDljbmRjNFpPcjNNcWRBNjFXTW1ZS0x4RTJoa0k3YVlmV2M2dnNxelZSVUJyWkVBMUo?oc=5",
+   "time": "2026-12-13T12:45+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Hormuz mines: Iran says 3 tankers hit and on fire - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kQXZPLWlKYnpOLUllRlZiZ1d3bVB2MF82UjFrc1pLM01hSFhhYVlsbUhJbUdydnA2ZDg0SUpGTGh5MnpQZWEyR2lqcG9PVDRIYWU1eW9xS2IwQlJ4b1YwZjBKWVZfcmN0czNxVzh3?oc=5",
+   "time": "2026-12-13T12:42+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says three oil tankers caught fire after hitting naval mines in the Strait of Hormuz - The Star",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdy1lZnJDTUhTLU1EVFh3b3hyY3hYMm15cHQzMEtKSGdjeGNlMkZWOGkxNE1CbE5NWmcwc3d0UDZXUXBHWWlMSVJsNDFna28xMjVZb3RicFRBY0lFRVFEUk5qN2UweEpuY2NTVXc1ZWgtTEFvNGdxNExfTG9icS1Db2pDTTZQQlZZN1JzWlpxNFdNbTROU3BBOTJzaWxxbEtxV0hlbkhKcGtyekdyNjdYejNQOEtWNzUwcmdxTkxTOFFyVEI1alNaMG0zVVdraWJETnFjRGtTbUFfVGlxeGxZUUpaUTcwNUU?oc=5",
+   "time": "2026-12-13T12:42+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Shafaq News..IRGC: Three oil tankers hit naval mines in Strait of Hormuz - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25mSzdsd0Z0b01WTHUzTnVfa0pSc2lyQkhObnplbGZnRVRoc19nVzZBZzhaQVBHYnRjTVRxRlFPQlFTc0dfZkJsN1h4Q3EzZjdPRlFNYVVnajU5dVpscGdrbFB5RDdzdk9xbEhDV28zRUxOM3I0OGwzaXBrUXlwSVRQSVhTQkZrcTRjb3hjby1nRGtQRk5R?oc=5",
+   "time": "2026-12-13T12:27+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran claims three US oil tankers hit naval mines in Strait of Hormuz - RBC-Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHdPZ1UybkRXeGkwQm1pM1RDNUFJSDNZVVJCMm55UnpxcVV4NVQya2tfRTA0eUp6cE8wTVFNaG9zQi0wbUNKTnVDaFFaUmYyTXlLUDFfa3pUS3IxTHd2emFlZGpJLVo2VUZCUGpOOHRtcXRJQmJyLXcwSDc2dEpoaDN4YlRielVYREpnbXRsOXcwYzhG?oc=5",
+   "time": "2026-12-13T12:27+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Three oil tankers escorted by US aircraft strike sea mines in Strait of Hormuz - UkrMedia News",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUJDNTJPNUxSUnF5dmZjRDBpakJ5VkZsZEtCN014cHdLTS02UlZjVVNSbHBncUJmQzZCbFVnY1cxWDdKdldhWWFla21aMlJMQms0WUhsdlVjZHgzckh6QTlkZWVKVk1peEYtZDdqazhjOXNWWlgxVlptdk5ZOEk0dVo1NXByNXJM?oc=5",
+   "time": "2026-12-13T12:15+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran's IRGC says three ‘violating’ oil tankers explode after hitting mines in Strait of Hormuz - The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN3o4M2U0OFowQXBsWU1CRzNYUHRWU2ZmUWRVYXVkSnZIc2pfUWpnWTI5aWJKQk11Vk4wSEdJbkZodFlEYzU2Tk1kY29RdDFsTVVXNGtiM1pKMHFXcUFEYzQ2eTk3Y0pSeGZpbUpLejhSbkVqQzBjQ05FTzhhZ0Z3RlNSb2gwSXlRRmRieVc1eFJSbWlRdzY1azZ3MWZjYzl4S3B0UjIyaU1NM2lSSXk3a1RRMmZYMFFRN1dUeEwwWUwzWU5VRXpPRTk5ZnhWYWV1SFlN?oc=5",
+   "time": "2026-12-13T12:11+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Audi ends 2026 with U.S. plant cliff-hanger - Automotive News",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN3hjbkk4OVlmS0hOM1Zsd0Fybm5IdGZBUFJ0Y255SzhJTnN6RmM0VWlMaGkwX0UydGlQZkNGMlhfM1ZPZG9WRkJkN0dvaXRHbS12a1pyQXZCVGRCTEhfbUVkMjFmUkx3NHdoYVBDdVV4SXpFdHlzRHM1U3BzaTVEZ19aQQ?oc=5",
+   "time": "2026-12-13T12:00+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "India’s Modi and Canada’s Carney Reset Ties in Trump’s Shadow - Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3RhQU5FeHAyMi1oRUVDMWpXQmRieEdtYzBPQXUtNWFhLW1pU2lzR090NjBvbk1Ja0p2ejRDNzRxbkU1TUlKemlzNXZKV21LTmx4WGptamVnS1Zyd2lfRHBRb0pKVUs2YlRMLWVTUGl3cGcxekxsaC1HRjVEOWUwRFJtejlpVlBRVDNmcS1pam14Smh2aGdV?oc=5",
+   "time": "2026-12-13T11:40+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India - The Express Tribune",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW1ITVNpenhiemdTOTQ2MTAxRWlyX2d3ZHJ5bmtwLWpqV0ZWdmtDRDJyZXpQV2NfTV84ZGxmY1JxaTNfOU1qTkc5Zy1mMlBPOC1xSVI1RVZfMWpPZWtYODVoVmNxNnRSTFZVV2J3MnRRN3FmYWNzVFZMd2JBMDNlYVhwbDQySWRENGJhZmk3ZnZDVWZSUnR2aGtrWlcxRUJYQlZhT3FMSWV4S3paTW9vYV9RZUs?oc=5",
+   "time": "2026-12-13T11:39+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Three tankers under US air cover hit mines in Strait of Hormuz — IRGC - Report.az",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHloOGdMcHpCS3l6RGRkWVg2dzFocWFZX2ZMcmRxWnpCRnhZR3NSU1VEYnpwSUNBY1dyV0twN3lzTE5mb0RQa1o2a3BlMkxsc2drM042VldzMEZhU2ljdmJFMnB1WEp0b3BfN2VfUXlPbGNyQ3BrU01zaTktWTdaNy1sWVU4LUlKaVJGcmlYTmd0SVJFdmZsUTNHZw?oc=5",
+   "time": "2026-12-13T11:33+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "IRGC Says Three Tankers Exploded After Striking Mines In And Near Strait Of Hormuz: who 17 outlets blamed - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVBHS0taUk1PSURRdjF1Nm96dkR5aUNERERQMTFrYThlMTNDSERsS0FwTklYY0tqYkdtNzNFSVlEY2tKdkRJS0NQZTZhZnc1ck95b2VvYkpGa1NvUFFUV1lKTjlZdHg3LVhhQVRYOVRxSm5PSmp6dk13S01FWFBtakRPWTdTRWdGeEJCeHBGS2xZaVI3UUNvNHpYQXFOdG5ScWxZX1NqVi1XU2daRWhGaWJ2VXA5eW1pMWp6aGMzYk1DQ25nZTNKckVZRkVrVFJnTlhyN3k3V2hiM21QNlVieExiTWVncGw3a1E?oc=5",
+   "time": "2026-12-13T11:21+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "IRGC Says Three Oil Tankers Hit Mines and Caught Fire in Strait of Hormuz: 12 outlets compared - NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSGFDamhqVWhkUVl6Sl9nOElObWVjTFRPbGlGd0JmcnFRRUQ4QktGLUJKQWQxeFQ2d1pUMEFZdU45ZzRLeVhpSTBXVmpFbWFQSEFKdzYwNlA1ZEUzdEM2YkhVSEE2RHpRVEFlMDA0VXJsSEtvTTM3SGFwaE1DcW1FQTdMeXJwZWhTbjhMSHpMQ0theE13QmtEaGFOdDJQTHhPalZuUm02UXpYaHVnS3I4djNPc3lMWk5TWmk5TEVzcFFMU0NOWHdxVFhzRG1VTHFrMG9vWTNPTEVCSnFXRzRrVg?oc=5",
+   "time": "2026-12-13T11:20+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran claims three tankers caught fire in Strait of Hormuz - samaa tv",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHhLaUFhZGhaTHBfQVByNnl3dkhYSml6SzF2elB6Mll4MnFjQ1c4bEpqUXRORm5FczlwMnAxcEJoRWhyWVBMb1U2OGhYbWQwTFRuQUI2VFNIRHRQREdoSGxsLUhXODQwWHZxMURIRUt1T2VMRW1XTlJJWTUza05YU0wxU0xuYzJRZ1p4am5wNG9CRUU?oc=5",
+   "time": "2026-12-13T11:20+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US military escort fails again as 3 more violating tankers suffer blasts in Strait of Hormuz: IRGC - PressTV",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMU9tdmhhekdvQlF1RXFFLUpyRDBzcTRLMUtaekNfbTNNN0RaejZ0ZDItUWhkdVpIQnpVaGNfUlMwSWJNSUpTRDZ4by1HTWU4VUl1eHN5RXNKbnVsdWVyVk9nODB2QjdFVzAxQVpJclN3c2ZVV09yb1dSUmVoUHBZYTZINEhjU3QySDk3aWk0OU1LRG15RTJPRkdGcXBIcTB2N1RvYnBDNFpjMnN1bEVVeXEyN0dtQ01hc29URElhdUpMVXBSNHo5WWpuaFVBTDlicGFpaHlnVE9oRi14V19BVEtR?oc=5",
+   "time": "2026-12-13T11:09+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran: Three oil tankers catch fire after striking mines in Strait of Hormuz - صحيفة سبق الإلكترونية",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPakh1bEdpUjdBNTJta3hGYWdhMWZ0YUFzRWNYRWhNWXBrelNzYVNtVmszSEdXNW44aEN2dVVoWklRWU1VQk51bks0dk9KU201bW9rcnNqblRrQzdRazNFN1RUaHRVNTFnQzNCTnA4NFBtWTJ0NUlObndYN3JrUm5qSTBvRi1mel9qSUF6RTVfd2YtbmtEYVVHdzBXVW1fN3A5NVJJag?oc=5",
+   "time": "2026-12-13T11:05+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran’s IRGC claims three oil tankers hit mines in Hormuz - Rudaw",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVN1NlgwdWxnSVBxd0FuaUt3dVdLOThvc3VkSi1XclVXR0xZVTV4UXg3dVB5dnFTcEVvVEM3a3ZCSFQ0TDRxOXFtRjd0d0JSSF9kenFSRWNXM18zLUlsaTMzcEdOWXVDMHhCcFFwVVFqQnFKLUZBTmJfTmxOUnpZMGd6U1BGQXVvME1mcFV5cF9hekdJOFNDWEk0b2tUSjJsS0tIZjdXdVNXSGRta1k3RGVBTHpGVFk?oc=5",
+   "time": "2026-12-13T11:03+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran’s Guards say three tankers hit mines in Strait of Hormuz - Digg",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YNEFkVTVDcExIUC0yUHRiLWJHVzJ3blhxWnJCYmVVUzNnTkx3a0Z5NkpPNFNfZlYxUGZGbzg1WFE1eHk0bXlweDJkTzVSTTFYLXc?oc=5",
+   "time": "2026-12-13T10:59+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran’s IRGC claims three oil tankers hit mines - Rudaw",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XYXYxdEtrLVJQV0JTSGM1TnFpclVrSGViNzRCMXBLYmpIMU9FRE5wMHUtMXM0WHZ0cVdaajU5LWFtSlk4QUpBZEJDTTl2TzA4M1J5RXBQSzRwQkJ5TFN0bDJVak8tN0dFMndZ?oc=5",
+   "time": "2026-12-13T10:50+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US Jets Overhead, Tankers Still Burn: Iran Claims Triple Mine Strikes In Hormuz | Watch - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNWNnNXBNUENJVmR6ZGNDMHdzZWpVejhKc2VKLVZSTXV2R01ZUkYzU2F5aXJaWWUycDE2MFBiMWE0NmhyZlR0NUdQY1NCMWhwaW9tZ2hEQlBJQ3NIT3NQZWVUWTREcFNTQjFibU1zb2JPTW01WUtQdHlOZHRfQzh2ZG82VV9PdjBFandPcjZma3NiR0tKY1hWdzRQSC1INmhiclZjUVZNMW9GSS1XRkdiSDZSTzYzMGwxYTZoWV9Pak1ydDY3NHRZODRfV1hLR0FHWmdrdUw5aDB2dllkQjQySGprekZSMXZ4M2pkaUMydHpnWlRNcmVV0gH8AUFVX3lxTE9JRjU1NzVFTGVfUXJVcEFmVk9FOS1LOUdkakJ4Mm9XU0x1cm8ydTl0NU1mRVVlSnVHamd1d1ZVRlNNckRQRHYwUktObnNSajg1dUpvaURoMENPeVVhekZYSElsMDhldjMwTzdqXzNCRmRvVHZXdTNKVEZTOFFadGtYWmROczFZeG4tcGd5eGZPSUlUM2FWZmZDR2Q1T1VoT0N4MVRnLXJaUkdFekR5Sks5UV9ORXRCekdEZ195M1I1cGxSSF9uMml1a2Y5a3FIbElHMnR6WkhiN1lHcGltVVpJTzAxNG5memRnRHd6OW1aTk1VeVo0MjZsa3pGSw?oc=5",
+   "time": "2026-12-13T10:49+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "‘Confrontation Is Certain’: Iran Draws Battle Lines Over Hormuz; 'Will Drive US Forces Out Of Gulf' - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPamFlYTdJaVQtWWFRWl9obG9zZDJ2Z0FlY0tlSXNqbnJMeDZubGlaRHN3SVh6OWVSUXlURm9SNHBPUUUwSHd2aVMzMG9CbURvWWIxWC1xX21haTktOVJnakphRE1iQm14QlZuSUI4b0RmTmFYSVNRc2dPSlpMZ3c3UUNiXzNyRFNVb0gzMnBNMEJBYXYtZXlwWGFPc1BieU4tMGV0b1Nfc0pJSnF6eEJhZlpVQ0RYeHNEaDkyekZCZ2NqdU51bnZIYm5NWHM5UWl1bXJnUDFpa1VVMEZzRTJoWG5hbkpOX0hEd2pHZkxic3VfMzFSVTZEYWhmYTV5elY1d0dJZtIBigJBVV95cUxPWGVKajU3VlE5dGkzeWRfbDc5OUptU1BnclhVNnFWZnUtRlRzb243c0M3b3RKMGVldHl2V3JzMHVlTU5uM2ZWUC02eUdWNVdBbmRIa09MQjNndk1vNGRKclpMcHBBMTZ0UFdqbGxFVGVrSFllU2U1ZWNaMFY5RVZnNWNvcHZoYTVxS0pEX2lpYndoYXN2WmlZNXViZnY4MzRkQjRUV2E0MlV1Tmhqc2J0Y1hsWDZzQWFTS2xKeXFRYlM0SkZ0WThUNDhnZUJCSThEaWZYbWVwSkUwcUoxS2QwNUlrMHVNYUtna2RoWXJsOFhvOWpTd296S0RLZnlNczJ6cm9RRFVBcUxOdw?oc=5",
+   "time": "2026-12-13T10:38+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump sets a ‘back to basics’ approach for G20 summit - Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUdmcUcteDFiVHlxcEpYbEpLaDI0Y3RCOEwxcjh2d0hHNXdDUkp5Q3JWNUlWdWR6UzVCUlZTRlhCWVF4NmhyaU1DSXZFNTNmUFZDc1NURjRINlpKQVBxTEhFdnFkdzh4UkY5YXl5TmN1MFMzWklibHVjdm0xbjFSSTZ6aDlKZWN4R3lqZnFuRHQ0VGZkcWZyN0ZYeTjSAaIBQVVfeXFMT0hSQS1uSWEzTG1xWGJCNTI1WGVoUWVzbWM4ZzhFNnEtbjZ4b3kybzlxYy1feDBhRndXMzRTZUN6TldxcHNFNWF1YnViQ2dBY0FoWFR1N29WdXpPc0tRTHNRRGFOSjhLckpUMTEyZEJQelRsZlJGa08tRE5yX2k1Y0k1MnRqVzJkVGx1S2hlOVZGODNmWTYxZ3ViR2gwY3Zud3p3?oc=5",
+   "time": "2026-12-13T10:35+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran Says Three Tankers Hit Mines in Hormuz despite US Air Escort - Palestine Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV00xVHBzMC15ZjdqdjVqcVRqbTNnLWU4cEZIcW9nZXRhY19TZkhqX2RhS244aUwzdDBCc2IyWjEyM1htVkhoSGFTN29LdjFnckNQelpEVW1XSlcyZkJfRE5vLVJ3UURqdWJuNTNVajRfbTdNTTJfa0hYVlZUTjdQNVZ6dy1oUHEycXN1a1locFpUaVJMSF9TZ3NmR3ViTkR1YzZR?oc=5",
+   "time": "2026-12-13T10:25+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says 3 oil tankers hit naval mines, catch fire near Strait of Hormuz - Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSE9EcnhOUVJPbm5NWVNXWTdkZW00WkVkRDZiVXJlTFVzQjg4ZFhZWlBOYjVXa3J0d3J6eFR6eDBwMm9rM3FrVkNDU3pUaXozSjV5aUVsYzUzZVFvemczU05NVld3bmJQenNvTGhCYWY4YVZwYWpZaEZxSEZzTUpaTFR4bEZFZ1NfX0JyYm44V0xoUWtibEVDOGdJTndaOURRcHZldVN3UU5KSEhXN0ZPSVNPdkZxbkE?oc=5",
+   "time": "2026-12-13T10:25+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Thune Says Congress Has Given Presidents Broad Tariff Authority and Is Open to Changing It - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIbFNDZFREQmVPbktvV2QxVWZzWUZPNUxodlBpbUJzUVd4eDM0d3ZDaUZrT2NVTG5sMzRKc2lkV2pKWTU3bWY5OEkyZnpNWVpNRUpfakRxaE03MHZXVndISFFKN0ltdHdoU0N3YWk2d1JEWjBwc1NKSlB5d0tsUQ?oc=5",
+   "time": "2026-12-13T10:20+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "3 violating tankers burned in Hormuz after hitting naval mine - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUlpzRkg3WVBzMThSUTY4NXdnaXR0VGZIRmpQWVYyTHFDdDIycTV5WVlydjM5QVpXOUFybHhqTm1iTXV6ZjhjRnBQVXRXbXFfNUtPVlpIWm0tdk9DZ0RDeXhBQURDbWlwRUlvbTNLemJLSE1PczVpbjNqMlZpZGo5ZEhNcm1DLVp1N1VJZEdkY3pmSnpreUVSSnJR?oc=5",
+   "time": "2026-12-13T10:14+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Japanese, French and Omani Vessels Cross the Strait of Hormuz - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbTZIX1dlZzRzYkNweHp6ZUNFSzB0MXdrVHE5NHhPQ1QyQXB6dnljYzdCWXpOS29EejZINkl4ZV9veFA2WXo1LU95SlBRY0lKZ3JIaXRqUU5LQ0REcENENXduZHJ2VERHMkRYeGV3VnNwSThkWXRhZ3FJeThCVjljVlVqOWQtSzJVaU9SRm41SzBrRHlkMEE?oc=5",
+   "time": "2026-12-13T10:13+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’ - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDcyb2J0TXpqSlctc3JYM0tld1A1SDZUdTFFa0VjcUc4M1NtekdQaHlpcEVtMDhzNm1HTzVwQTZrazB0dkxhZk1wdWVERWhLM3RWdnduRzRFajdyQmVpV2R6VUJlX1U0SEZ6cEFqQmlWYm55c0lsS0JTV2dkTjQ5cVN4TloxVlB4M3RFS0dVU0RUQ2hxRnVJSHQzMTdRcDRkVlA1R2pMYzFBblJrUGU4N0dsbm10d1lYSlZ5enUyTkgxdw?oc=5",
+   "time": "2026-12-13T10:02+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "IRGC: Three tankers caught fire after hitting mines in Hormuz - Breakingthenews.net",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0QwY25rZDVaSXByQVV1TlNhLWcySl9VTGVzN3lBNDdEWEVxWVlocFllbEpqaTN1TlRreVptcVZZUTVGbnM0RnJ2d0cwU25KS2dLUlhZQ002N1E0c084TmNfclVXanFBQm8xMENzdjB1am1uZ041MmhKNk1ESTZhT2thTWg1bTJaX1pmekEtT3YwQW1zclZQYlZoVmdYSlNDZkNjLV9jT1JkQQ?oc=5",
+   "time": "2026-12-13T10:01+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "IRGC spokesperson mocks US military loses in Strait of Hormuz - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWdKVllXd05CYUxNbHlENGxhUlpMdERDN0dTMjFaUnliNVlSVVo0RjYySDlxZnNILXlTbkpsOFNxX0tDbW5VMFk3NlMwYVcyYmtkNjFqRDJCMDE2VGJwdXkwS1NLQUdLY3JvWmRkQjNPZFphZ0ZoaVBwbjVlWnNlWHJuQkE4VEozb0oteTZ4emJybmdDVm1aWUE2ZV8?oc=5",
+   "time": "2026-12-13T09:57+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says three tankers hit naval mines in Strait of Hormuz - Arab News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEdOZzVRTFFLeVNscmJnWG1LV2w3Y2h6cXBjaThNT0tBOS1jb0hVRVUyaFVtVTU0bjdWYnNDQzRmS2R1ZFl0bm9GNEpXb2JmWWdYSGN5alR5Y0R6ckJHT0ZRVXROOGgxSEJEaGh4MHhYNUtMbUpPZ0tLemtrRzMwbjlRZnRBWDBReVFjN290WnpWeU5GS09VMlNNbHN6OEhtTUptVkJTYw?oc=5",
+   "time": "2026-12-13T09:55+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran: Three Tankers Strike Mines in Strait of Hormuz... - Jordan News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5",
+   "time": "2026-12-13T09:54+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says three oil tankers hit naval mines in Strait of Hormuz - HUM News English",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVBHRWxZc0lUb2lFdmszRWk5NG1WbzJxc3FrUFZrZk9xQjg3bDV1ZnZPVGp4WTJLMmxQcktyWEtkSzZYeHpneGZseTJ2dm12RUlIMWZhNHNJLU5LV0N6UnZwU1dIQmtDZkN0VVdXdzN6SnB4RGl2NVZMTFNubXRzUjBpWF9ZVDhTQkM4ZXE1cVBVWTkwdnJvcjR5bTlQMEdSeFRDMTF3?oc=5",
+   "time": "2026-12-13T09:47+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "🇺🇸🇨🇳 Fmr. U.S. Ambassador to the UN John Bolton: Americans are paying Trump's tariffs on China \"I think Trump's entire tariff strategy for the last two years is a disaster for the United States. It causes economic harm to the American people. It raises their price - X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MR05fUWZWelpXdW1HZzE3bkhMaWJVZ3luUFpLdzFqSWlBSTMxMWpVel8zSnZoM0JDT09Rc191US1VeTF0bmtNdmJDRDg3WGJLb2NmeEhpQ1BUQldSQm1VYW44Yi1JRXpzNlVBWg?oc=5",
+   "time": "2026-12-13T09:40+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump Says US Navy Acting ‘Like Pirates’ to Carry Out Naval Blockade of Iranian Ports - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTFlqRERtSVNzbGtfWk55TFRLU1RneHZOOE9TYkQ3c3ZjUEhTTXM5ZU1PTGpzUFIwYWEtbXZBUnlXWW4wTlROUjI4ZDlLMWJTMmRnTU9fWk1KaGRUV0VIU05iNm91TDNEQV9ENllBS2Y3NXRwbHQzd3JhVHd0Vi1fYUp5SHlIX3QtLVZwQ0pIRHV3a2t0azNoNkpqMDNJRU1tMkJkXy1UV05BS01pMDdHUURNd2I?oc=5",
+   "time": "2026-12-13T09:38+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Supertanker carrying 2 million barrels of oil explodes in the Strait of Hormuz - Al-Bawaba",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb0VpVG1Oc1pTMHFaNDhPUlRNLUdqWEpQNTltVnFRbW1CcF9qalNOdV9BRkVsMno3TGJBQXFxTDlzVnNlSWN3aHhSVVNSV0s1bjZhVGNyNlZ1NGZ6SkRncGpUc3FMTWM4c3MxNDRrbFJuQ3FwYk1LN3l5SG1rajBTRmRB?oc=5",
+   "time": "2026-12-13T09:35+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says three tankers struck mines and caught fire in Strait of Hormuz - 联合早报",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbnZhOWo1OXBuWXBibE1qdm5iamtNYXFRY2NYMUZmV0liMXhpZEhSbktBVkpoSjJzeERBbTJkeDVsREV5R3dQMDVWNkNaSTluRTJXaTNkdkgyZDRRdE85MjJCS1lRV1Framh3VEJEbmV6VFgyTERFNlBmSERnOTMwb1dZZmE0Qkw3SjB0endTN2l1VmhkOWREdklVNElYVVZiN09MVjIzODFIUQ?oc=5",
+   "time": "2026-12-13T09:30+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran reports fires on three oil tankers after hitting mines in Ormuz - Demócrata",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUk5WYVVkUjBSRFBoNlNsd1ZTanRsdDNMeDZDQmllTXdwdklBVng2WGx6c20zakV4LVdhOFl1ZWNqeld6SkpTT2pVUmRtVE56eXF1WWZ0amFUSmVrc0tDRmpKMHQ5d0U1WFl3LVZCQ1pTZ0cySTcxV003SHFjcXZKd21qZVpESk1hWm9wVGlSZDBrbUpjdUx3Rk9zZ1NtdFZ4aWdvSnhvN3pCY2pUOEhvTNIBtgFBVV95cUxNb2d1eXVzdmpmZUJYZHh1azZrcnozcjR2eU5jNkRUcTZ4Y0FjVkNjdXoxcHRVUTBDaGRZakd5RERiWUJyX2h6RGpjck5YcVVFSFZMOTBCYlRnN1JMc0FvTm5NSS10VDhlVnBMZkhzS3hBLTBRd2dfMGJaR3lOb0c5RWxuVHdZTlhyR182dlM3UjZwWkJEMnJURnlvMGozZWx4YTFYRFc1WFBnX3VBMVdsd0l5SkNWUQ?oc=5",
+   "time": "2026-12-13T09:28+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says three oil tankers caught fire after hitting Hormuz mines - Latest news from Azerbaijan",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR1RjeHljOUVYMl9oRkpESEJWTVJaWUlDcWEteHZ5Q3FocnFyU19mZjBXUi1TRkNvT0ZSbm5ieC1FbkVRQi1KQk5DUHdRS2U3MHV5Y25uTXBob2ZvSXhjYktucC1ITWFtU24yaWxOV291N0pxb1VRNm5ucFJIMmNRdW1PdGI5OVFsLWNkRFJfN2k?oc=5",
+   "time": "2026-12-13T09:13+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran Reports Oil Tanker Fires After Naval Mine Explosions in Hormuz - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1FIWjlheHU0cXlEdVVYQ1pvVHczYzhzTncxZ01lQ3AyQ1NneDk3c05JVHlaWkYtQXU0Q003S2hjM0JnQnhEUW9NRVItM19vQ0l5cWJCemRMcHJiaGNkT003Vml3eXhhVlN6MkdXNXptSzlTMmVuclBkMVhEM1g4eGg2ZUN3YTZKMkY3MVpuVDJFTWFuWDNVYnRnYzh5UQ?oc=5",
+   "time": "2026-12-13T09:12+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Carney heads to Trump's G20 meeting, where U.S. trade talks are No. 1 priority - CBC",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ROUcxM2RVZVBIVXlUaTd3QXNMOG56V1I1MzdCbW5IVW03Tkh6VjdTSDNzeDlsT0JCWHlreVV2ZWI4dksxNTF4aHRxYUUtSjdHbTByc3NxSHNYSl9nVl9Bc2hIcWJDTTFRY1JTVnd2NUdNa1Y3Y3NaWA?oc=5",
+   "time": "2026-12-13T09:06+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says three tankers struck mines, caught fire in Strait of Hormuz - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmdzc214Z1FiejZsMnc0RkNOUzl4VUZENGNNd1dBdVBfbWlYSUJjclFyNHZRODBuWUFuSEQtUk5tMVhYbDNGenhqQ01PX0o0TUxFTGpZYUpCMUtKQU5BSEFubUNYTG1FS2JhcktlRGNHd0ZuWGpidThSdThwa3NUMDVfaGtLNU1KU3BmYUZlVFA5eTNEc1RCVkZEMWhHeXhzaVhmT2hWdzY0T1AtS3dwbTNqRmZkcnhPTU5xNG1wWWRPbTkw0gHKAUFVX3lxTE1vVF9zQ3NaV1lkNlJGRXFwT2FTRXdxMzByOXBMWWh1WDdBa0FQbzRXd2NTNmc4cnZuMWNBRHMwOWJ0bDhtelpvOUpudnBmaF8yWkF4SlRZMlRRazBhMGZ0SWxGdzczSWdNUjNwLWN6dDR6ZW5fVmpQMnpsb3Q3NzdkWHM0bGN3dkNyRm9NTEh4NFVwTVNIN3dOc29Vajl1UmV0Rk8tczhqRmxEZFlfZGNYaFlELWw5U2ZDV29vWDJiUGxHX3U2LTJKbkE?oc=5",
+   "time": "2026-12-13T09:06+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Explosions and fires strike three oil tankers in the Strait of Hormuz - صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnptWDVUbGk4T09wSkFna05BUDlLeVJyWjhWaW5TLUlVNzZhSlk3Q0NfQVhPa1JLS3ZaUG5tSXpUZXJyMWtnNXNocVhKMmhnMTUtaWRhYzl2SXNFa3RnSHljMkk1dGJTb1ptQUNlTnoxcWNaXzU5YW5Fd1FuT1VOOVJ1U0FpSktId2g3TEdfYXNubVdGRjlnc0MxemNiODdacnllc2FXczdyU2h5d0hBU1JoQWNvZDBvdHVRRzVwNHVkTEk?oc=5",
+   "time": "2026-12-13T09:05+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran says 3 tankers caught fire after hitting mines in Hormuz - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOXNrcXhIWFZEYkt2V1VPajZ0R2ZtRkVEQmhXWnFlS0I1S05LdUlsd0xLLV9CMzdJUkctUE1zYk1pdTZkcl9fZUp6SUw4X3hRSVNSX0hsWlM5b2kwUElmdzkyT2tFOXhFM2lQWHJQSGF0MmdQcGFUZEdJcTNudzc0dF9KM25LRm52RkU4QUs2MFVqOFB2VFY4RnFCMmxJajFpS3A0ZHdyN3BITFYzRzBYX2VNX0VVRTJlQ0UwcWY0UTlyR08zdzFoUg?oc=5",
+   "time": "2026-12-13T08:58+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
   {
    "title": "Iran says three oil tankers caught fire after hitting mines in Strait of Hormuz - Operativ Məlumat Mərkəzi",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORllmSGVZekZuNEVmZnhvV01XSFg0YkFJYkRCWlBCc0ZiSXZ4MEgydUhNV3AxcGdWRlVsaWEtTkRpRlg2QzBmS19UYjlsVGdWZmhIM0NrcXBINkNoYjJPRjlXanBHOTc5WVFYRHM2al83cWZGamM0NGEwdGItSF9SWGtTQWt2enBIMHR4WGJkbFduTU1KUmY4el9mZzY0VG1yam5qc2ZycVM0MF9BSld1RXhob1B1QQ?oc=5",
@@ -241,7 +675,7 @@
   {
    "title": "Iran claims three oil tankers struck sea mines in Hormuz - Roya News",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE82N2xZXzBHMlhwZGpGbFlldDlJNVBVUm9GTzQ4aUp2bGo3bXZGamxoRE1tRE5sVmNkOUt3UDAweXBPR1BSWElwOQ?oc=5",
-   "time": "2026-12-13T08:38+00:00",
+   "time": "2026-12-13T08:39+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -253,17 +687,10 @@
    "grade": "C"
   },
   {
-   "title": "Major children’s clothing retailer to close all 495 stores after bankruptcy - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTFGODJvNHY3djJHTVJEeHBHRW9BeERQTXBmNHJsMjh2T0pRSFdiYzhscmZsRlhtUjlmcnQxZVRrMmx3MDRQdmRLVmFZdnJrQUFPQTMyLUE5aVdnT1R3T0ppZDFkWDVGRnJVcjZNMGk4b3dvbjNsZ0hDSWR6Rk5TMFBRX0NFVnVhWjdhQVRZMVRPUHBQbWw2WTdjZERQcGVzYm12aWthZGlCUDZvek1PWQ?oc=5",
-   "time": "2026-12-13T08:18+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-   "time": "2026-12-13T08:16+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
+   "title": "Iran Says Two-Day Hormuz Offer Still Stands as the US Presses Its Blockade - Garowe Online",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS3RJR1FKUE93SmExVVMybW9XdVZtTkJjWFlObHlNakp0a3B2QlhxVUZiMXpUb284S3QyYkxYcHNUTzlpb0s3ZFFzWFRrRTZ5XzdkMzRhWUtaU2ZWYlppQVA1N3J5MlFsa1RWbS1Zd0VTT3I2dkZiSWtOZFZaUlhwejlmdDB4WVQzQ21UWVZTU1VRLThOTWZjZ2ZIcTFaLUFJOFNERVlZbld3eHJiWlNiUmhyWTd3MHNFb3FnVmhhN0tScUszd1lJaQ?oc=5",
+   "time": "2026-12-13T08:30+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
@@ -281,10 +708,24 @@
    "grade": "C"
   },
   {
-   "title": "Canada-U.S. Trade Deal Unlikely at G20 in Miami as Steel and Auto Tariffs Divide Sides - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmdMT3ZIWlFHU294SGdvcWNzcEw0V1FpS2lpTE80ZUZ4UnpHamswbWVVa0J1dlQ5UXc2UUNYYkQ3WDJpQ20wZTduODBoZm50YURjU2hsUU05eUUyWnl1emQtOGpTTXRBbnQxWEVQN2sxZi1COG80YTd3em5ERXhFV2pqcXE0T2pmamlCY2JtZDZsbTBJem8tX3A3NWJ6c2JpQnBnTm1RcGhmZ1RibUlsZ3lkRlV6RnBsZzRJ?oc=5",
-   "time": "2026-12-13T07:56+00:00",
+   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNmLUJjUUJFcHdEVEVDQ3JFRWtFNEZRUHpXUTRRWnZNRXhNMmxsRExFMXhsZkVGeVk4STA3d2JNaFpYbmxydHI5MDBXMm9IOHJxVWF6LWNRUktuU21fY1RSMWJ4cVJVc1loeFdrUTVWVzEtNWlNY3VxaFY3cmxzUTVZbG8wMERUUmVmS3RPa2lHd2NwMzB6amllclUwSkXSAaQBQVVfeXFMTUkzcUdIMnk3bTFxTHQyM0MzMVFMU1hUU0ZBQ1VlNW1ncV9FdVVIcjhBYW11c25UZHZOQzFTaTQ0RXFFTFZoSFNBdVJUaXFTa1dGZXZqRUIwNkQwV3pnU3ZkODEtWGJGdWRrejdoSTFYWnk3aVN1N1JzUXFJeHlIdGctQ1RVcnZMeU04Tl9qMG5kX0h6RUNTM3Y1eUVfdlg4VUw5dEU?oc=5",
+   "time": "2026-12-13T07:50+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "India, Canada End Trade Talks to Cut Tariffs, Carney Says - RTV News",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBySi1VNlJnQVFFTVktWkFhR0xQbDNwY1k4WHpJWWhkRjJWbGZqeVZOXzVRMk96Sm9OR3A5WUlqUFVKS090YUVaR0RRQk9ZQlVCS2l0QTNtcFo5cl9zRi1v?oc=5",
+   "time": "2026-12-13T07:17+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran's Revolutionary Guards claim downing of US military drone south of Bushehr - The Express Tribune",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5",
+   "time": "2026-12-13T07:12+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
@@ -309,20 +750,6 @@
    "grade": "C"
   },
   {
-   "title": "Sen. Cortez Masto Says Trump Has Done the Opposite of His Promises to “Grow the Economy and Lower Costs” — Vows Democrats Will “Take Action” after New Jobs Report Shows 6,000 Positions Lost and 78,000 Jobs Erased From Estimates - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPU1JZdjlxckVKWHRtQW5XSXVhT0dGbEJsaFJBQTl1VnljMVJsd3BrUkZqSVBITmFlSjI0eWZSVkstLW1ydy1ndG92emtLakd6b0doR0RKODBfQlpyNVBBX0lXdzFXaGN6eExETVJfLWtMUnVjekNxbEhmYjJUdDVhZGl2c1NDWXVkX3hmcXhoZEJJVDVUWTY1MUxETWF2UnRyU0ZPUVZGTFZUVV9NQWxfazdWZ1gtcTNrWU5lVS1NUjY1M2VLZ2huUV81eEx5N2h5cG40UHJCa01UZ09uZ3Z1VDVWMDZVWGZISHNyZUxBT1laMDN4RGR6V1B2allURnZpX3ZDdGx0X25jY3JIQkNRVXVsRzZsZW42dkdURm8tVDdnOGY4R1V6dUZFSGhaYzR4dXFlZGRDRW10aWZabjhQWmxTcVNBaWFuNVRmWDMtVlhXZHRrLXE3UnZ2aTBndW5Zd0tBVXA5N0ozNjZqanV2SkRCeXItbzJRanpnb01IaW5RblcxNlluQVczMDJsU1E2MXo2QjZn?oc=5",
-   "time": "2026-12-13T06:27+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Canada, India reach deal to reduce most tariffs - Bol News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOUQ5Z0Y5MTkzWWw5THVLaldtTDhHSDlJazd3X2g3SXRUN0YwWjhvYnJZcWEyd0Y4WkhHTzJMNFgtV3M1X1dJdEhBdVFaZVJEODZyX3NkOXBpb0UyZmhPa1B2bDc5bnhYOXdMdHNNUlJSRlNVNHpUb0tPNlNTXzEyb0Nn?oc=5",
-   "time": "2026-12-13T06:25+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
    "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
    "time": "2026-12-13T06:00+00:00",
@@ -344,14 +771,7 @@
    "grade": "C"
   },
   {
-   "title": "Oil tanker carrying 19 Indian crew members targeted in Strait of Hormuz: India - The Express Tribune",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW1ITVNpenhiemdTOTQ2MTAxRWlyX2d3ZHJ5bmtwLWpqV0ZWdmtDRDJyZXpQV2NfTV84ZGxmY1JxaTNfOU1qTkc5Zy1mMlBPOC1xSVI1RVZfMWpPZWtYODVoVmNxNnRSTFZVV2J3MnRRN3FmYWNzVFZMd2JBMDNlYVhwbDQySWRENGJhZmk3ZnZDVWZSUnR2aGtrWlcxRUJYQlZhT3FMSWV4S3paTW9vYV9RZUs?oc=5",
-   "time": "2026-12-13T05:36+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "\"Welcome back to the same old cycle!\": IRGC spox - Mehr News Agency",
+   "title": "\"Welcome back to the same old cycle!\": IRGC spox mocks US - Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWoyVHBsd19WeFVlWEswclJwTVBwQmtqWG13c0lLRExWQ3BEaWszZDk4T0hWc3pwWm5ZWnNyUll3SlRhcDJra1VBdnZBa2Fxazh5LTVLZXExYkk2UDB6a1BZZmxmd2Y1T2FtaW5ZUkFIMGhOWHNqbVZrd2o5ZFBFYy14bXMtc0U?oc=5",
    "time": "2026-12-13T05:22+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
@@ -372,23 +792,9 @@
    "grade": "C"
   },
   {
-   "title": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
-   "time": "2026-12-13T04:15+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Canada, India agree to cut tariffs on more than 95% of trade - Daily Times Of Bangladesh",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQclEwalROd1ZnNFNNbWNJYTFfNXRUaVEtLWRGYXIyOXVfUGpJSmlOai13bnJaZ1o1dVJjNDU5anhiTWNMVVhYempzWk85SGdydEVLNzBOeFF0YV92TzJMdDdCcFFtMjRPdy1VdEpjUnZiNldSTFdJZTB2aVBDMlViNGJn?oc=5",
    "time": "2026-12-13T04:02+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "India, Canada End Trade Talks to Cut Tariffs, Carney Says - RTV News",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBySi1VNlJnQVFFTVktWkFhR0xQbDNwY1k4WHpJWWhkRjJWbGZqeVZOXzVRMk96Sm9OR3A5WUlqUFVKS090YUVaR0RRQk9ZQlVCS2l0QTNtcFo5cl9zRi1v?oc=5",
-   "time": "2026-12-13T03:49+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
@@ -404,13 +810,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU1dJR3FRRnZzZEJLUEZnRHFScjJJbDNvQkhjd1VsWnVVeUVFTGs4anF6Zy1XcUo5M1B2RXk5U3c1STlCTHNXaHhxN3N3azkyQnRSVl8tR1V5Y2NfTlU4T0w2bVMzTXZCU3o4SkYzUGI2RlJvRXB5UVlXODF5WEZNQ1Y3TXp4MXN5dGZkeDc0ZXVvVW9jTHRQczlxRmU0WVdpc09wZ1ZiVjh2RzdtNXZRYVBDVlJFQkJ5VjZrTV85N1dZSGlkSDMtR09n?oc=5",
    "time": "2026-12-13T03:14+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOU9XbThFR1pxZmVzQTcxZm9qZHlja2U3VFN1el9iQ0lnMHRXLXdEMVk0MllkbGFXa3RFRTl5TUw1bVI3NkNRNU56ZTczUGtRbTNWcHIwTmZ2VEdvalZZYmUxazNxd1hxQmJyY3JmWkFkQzBJYnhqQTlSV01Fb1htTm1pSmtXTHZ4dHMyNVdzZVZHNF9CMVNiUmVXODRUaWpFRkl2NUd3b0RpeWtUZEt2VkNENTRZN202RUtIdjE1UQ?oc=5",
-   "time": "2026-12-13T02:26+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
   {
@@ -435,44 +834,9 @@
    "grade": "C"
   },
   {
-   "title": "Trump, Xi to seek stability ahead of rockier 2027 - Free Malaysia Today",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNk1fS0JtZVE4YXQ1U25SZzVMLU8wdHlWcXY5R0tjM054TFFYWmRFR0xSWDl1eExSWEl6Ri10OU9IY252SFVFbEtqLTRneFlHUVdLTmRRRzBnSEtnYlowQlVmamtFOWpGcDBURzB2RDhPRUtyY0Y4LWdmTHdORk00ZHpud2pjRE1IMjdka0tzMXlZb1NPeHZsSkNQX0VsYzNNMXliM0NCUjBFWWcw?oc=5",
-   "time": "2026-12-13T01:37+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Distant Blockade and Negotiated Peace - Daily Kos",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcF9nc1UwemdSN3ZBVERQcHZRZ1Q4ellTWHFCN3pJeDhtNkxFNk4wUXpUNFlKb3lzZHBZUHJRZlIxcVhMRnhySUtpMFlmbC1STTM4R1d5cjlGWC04R0FFaWtFSTY0TUVIX01lVUtlSy1QOHA1QmE0blN6VUhjNDFxY2hGLWswV09iRi1iUHhUNXNSaHNuZm01QXplZ1h3V0VOS2psQg?oc=5",
    "time": "2026-12-13T01:26+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Democrats Prepare Proposals to Revoke Some Trump Tariffs and Limit Presidential Authority: 8 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNWhoZ1VWUzk1NGpiTUNldV9DZzVMXzAwTGRUV0hUa0FrYTk0bnJMZmNhbHNIeHdSTzI4VDEzdEVRN202ekRLUWFGVmhTZWpBR1E3bVpMSi1Wb3dvQnB5SzZpaFllRFRYTWQ1TmNKa3pUSHh4OExJcklMUUsxeWktTzFHRFh2UndPWUJsQ2F2V2tHYkx5Y3ZsanA3UDFwOGZfMGlEaF9oUjdpd2pmRFFVd3ZTcHhuNzI4Vm5PbmR6U1FSeC1MMU5KejdvNnN0OHdJejUwTUotaGhLazdBTkhPYjhhcmJpaTU5QUVpRV96OURxZE9pQk1idWhn?oc=5",
-   "time": "2026-12-13T01:18+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Sen. Gillibrand Blames Trump’s “Tariff Tax,” “Endless War” and “Historic Corruption” As New Study Finds Half of of Full-Time Workers Earn a Living Wage - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmFjLWRGVk5NTDAwSHVZVzNldGJTeXF4SEtlRVVkUG5FcTVxaDJRVXlCMkxKQ25TSzFyY2l3UE00bE9UYzV3ZEd4SzkyZjJDQlVzajlzZF81RG1OdFZMakJkSXJxNVpMRHUzY1l6YkhBZEJDcGNVRjUtX3BoNVo1OTEybHFiQjBic0JTWnFkRHpmbF91akNwNXQ5cUZiNWpkMWxUUlFEVU82aVNsY3AwNWh6b3FsVVBrSnNxczRTdDYzQVVoeHh5QjhUa1FSTTdrazdhaW10NTBhMGVaXzlzYVV3eUcyX2FYV0s4WHlnWkRwS0RQNmpWQ2lUWWxJQndJVFBuUmRaVFp3QVpGMnJWMmNCTC0xaHJuTWVwME9ZYkVKVmN4bnlLSTNtN2psVUE?oc=5",
-   "time": "2026-12-13T00:24+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Canada, India Seal Free Trade Deal, Agree To Slash Tariffs On 98% Of Bilateral Trade - Outlook India",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEpCaUVCelJxVDdwZXBkOUJTdjdkX0VRTWdHWm1nVFYzMWZDWkUyUHh2ZHJwZ1lFeklQanpmUUhBaTlyQ3JfeS1KbWdnZFZnN1dyYzd4UjVDTEVuNzZQa0ItTlh6Yzd3RC1URWdKOWI3UFFSV1MyNFU2c2Y0ZlFoWFhqdnppU2JodlEyclFBZ2dCU1JFQ0VCU2ZNd2wtTEppdVg1RTN4TTMyT2xzbEdJNFQtNFhtQzE5eXEw0gHIAUFVX3lxTE11U1JMZl9ubkVHRWJEazZKUEZoLVB5YTU0MzJ4VGQtcF9aY3FGOFd5Mmx1S25paHg5LWVXdk5wM015QTVyYlBuQ1BTT0VKRjFjWGNOdVlIZE9CS0FDZ2I2RDI1aUc4QVZRUlNqcjNXcHdobHN1c0lja2dhSEdBZ3JZSnM2Z1ZDYmFENDRXdnZmZ2h2UG1vOVFmYXJhRjJ1OGI2S1pBc3JSaWk1Q1VrcFdGZXBPQnI4ckRGZHhMbS1PejVGSzlSU3BB?oc=5",
-   "time": "2026-12-13T00:19+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Supertanker carrying 2 million barrels hits mine; Trump postpones attack on Iran by 5 days. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU2dhWG5qMkFjZVdOQTdlSEUyZEhsalBPNjcteGtiNjlpNjVWelA3RzItRmxYN3VwZUVLUzBFa3R0Rkh2aEZFUXN5c0RJeERQcU5feW9YTkF1MFNqSGhVOXhFTG1qZVZ0V19QUzlqLUdSZzdtVldfSldEWDJyTW1PZVpNZ0hSczVxUjRyOUlVOHppa0I5ZngxS3VwU216REVr?oc=5",
-   "time": "2026-12-13T00:09+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -491,24 +855,10 @@
    "grade": "C"
   },
   {
-   "title": "Trump condemns Milwaukee mosque shooting - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGp1eFU1S0t4X0trMnRPdlY1QVV6R1JOUnBFZ1drQkJVck9EaHRQaHM2VVNPb0wtSzhjaE1nQzJHMXpBUDBlVFlBbTVwc1dVeTJtSDQ3ZTlaa2laVFBNZk9uQUZsd3I4cGFUY3poc3gxaHE0bVVEbl9tbWlZQldxLU05em5zTmNrZ1ltZk5aONIBlAFBVV95cUxPdHVhcVhhMXg0c0pTckwyLXlINVJ1M1NLZnB6ZGZjTnF2LWdkczl3Y2pfTGZ4MzdyQzBNQjF1ZlRHalJ5cFFRRjRZbm81RmNtS2ZjTmd4NjRGSzQ3V25NUmQxYlg4RHVOTHVtTFhaZ3NFNDBfZ2JrU05BNTh6Q1NJNHZuUVBFR2hXM0NWaEMza1lEMVBX?oc=5",
-   "time": "2026-12-12T23:43+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Supertanker with 2m-barrel oil explodes in Hormuz - Dawn",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0taEJYQjljdXZSZ0lmLUxOZU0xSm41ZEtaQ2todFh6dnRSSkUwblR0OW5namVtdGoxTGh4Mjd5ODBRMDR2SmpITg?oc=5",
    "time": "2026-12-12T23:40+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges - The Straits Times",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX01fdDR0c2JRcVplbWR2bzM4RUVqdWhSRzNnZlhWaGQ3Ul9fb1czNlNuQ0ZrVmJEYzFpRGFiUWtWMk5ONDF5ZXBxZ2Ytd21mTjdocF9fd2tDT3JVN1U4Yk5yY0tQaTFyeldTb3IxdnJwelNqUmUtdFd3cVN1NFdpclpUbHo2SEk5TnlYWnVIamNBWjhPM1E?oc=5",
-   "time": "2026-12-12T23:12+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
   {
@@ -547,8 +897,15 @@
    "grade": "B"
   },
   {
-   "title": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says - Washington Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOGhDS0FwSHNxVjVOVUhIRUpyTURSdFVjMEd1VHE0YTJDT25zY18zb295WGFDNGhlLXNMRnJvUEZKa3lmblVBWTBDRTRlWVp4VnBVTW5xMjlLaDROMWJreEZHdG53Q2FXWmM1d1Z4bVN3YTNreVFabWFTTHV3OVlVVl9rQ05iN1Rvcy1sRjAzTGxfU0VfalpwQ296dUo0Q3Z6NGZIeXlkTmgyLWhKYllOTXpITUs?oc=5",
+   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - Internazionale",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVU9HWVpoQ0k0RFFPUjVhQ0tabEJZT3lXQy1PWHR0cEVlYzdPUjJ6VGxpcWw5Z01XdHpKNXNISjFuXzNFT3l6aWp3NlpZcjI1WDUzdzRyaWdrbkwxNDBpTTl2bmFSSnRLc3J2X3B1b0RYZG53U2ZJcmhOX2ttOTU5Sm9HMDExYXM0T1ctRDBKa2o5azRmYjJlMGhSMkhUbW9xdWVzUURkVEJIOHkwMHZTMDkyVkZXdXdfYmI2QQ?oc=5",
+   "time": "2026-12-12T22:25+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Canada and India conclude trade talks to cut or eliminate tariffs on over 95% of trade, Carney says - Union-Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPME5zdlRlUUJqTW5LS2lJRVlEbmNpUmNfbDEyN2ZkMTVzTmh6a3VtMUZpOXJQeG5ub1I3QXFUd1h3elRhVkUwUGVaQmpwTmxyVVgyc0czbjdnSDBfZThWQXJpNXk4cjQxNlE4a0p1Q0lzX3Y1S2ZQMi10V2x1TWlCMnZfRGpsQi1rVENkNjloWU50ZkljNWhLQ3U5Q3VPZm1ZS2FGbnpTMnNtTWNLUDlxdmFTS2FiN1FMaVMzSE5jaGRBeWhfX1A4Uk9PaGNVS3d4YldIMUg1aHE5OFBFSE1FVVNIcnZ3T2k5SjlIcUN3aVkxaU9YaEhUWQ?oc=5",
    "time": "2026-12-12T22:24+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
@@ -617,10 +974,10 @@
    "grade": "C"
   },
   {
-   "title": "Strait of Hormuz Blockade | China Iran Oil Exports | Scott Bessent Statement - Aaj News - Aaj TV",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUVDhOYXB2THdwYzl3NXZraHljVjdjS0tJeVZpbF9naFdZZHRndm5XWnU1dG1Vdl9ILTBXSHBxdkdPUHRkTkJNV0Fqc1DSAUxBVV95cUxQVFQ4TmFwdkx3cGM5dzV2a2h5Y1Y3Y0tLSXlWaWxfZ2hXWWR0Z3ZuV1p1NXRtVXZfSC0wV0hwcXZHT1B0ZE5CTVdBanNQ?oc=5",
-   "time": "2026-12-12T20:02+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
+   "title": "US LNG Producers Eye Bonanza If Trump and Xi Can Ease Tariffs - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVZYY21XOFZvYkJSZkxRckJGMGQ0VDNpZU1UekcwMTV2eWxPdVBVNUVDNFVZeF8wSHNnenFLeGZJbjJIZ2dnUlhfWjVndHlwYXB2TGV1SXhQdGRCOEhIYkU0M0Q4Sjl5UG5wMU9NNGpNZ3VmampPNlhrVElGTEo1UUUtZ1NLOW5rMjU0UEpoVkN0UXpkbFE?oc=5",
+   "time": "2026-12-12T19:55+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
   {
@@ -643,13 +1000,6 @@
    "time": "2026-12-12T19:16+00:00",
    "source": "MarketWatch",
    "grade": "B"
-  },
-  {
-   "title": "IRGC rejects U.S. offer of medicine, gasoline for Hormuz pause - JFeed",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOWpXVDh4V2w2TjhfdHdROUZoYlZIeFBmMWlMSi1qdjlYWFNtbzlqdFRqWXA1VlJ5X3EzSnR2NjVYazhWSnpEYTI2Qm1iRWxZYzA0Y3ZhdTNkQnI3WmZhd3dQN2NNdU9uUk5ZeWhKYTRaaWlsS2dUeS1WX0FmWl91Mjl0a2pOdWxOQ24tV1R2NnRRWVA1S0RKTkdVQ2wtNmZ3c1E?oc=5",
-   "time": "2026-12-12T19:10+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
   },
   {
    "title": "Trump's tariff war fuels Canada’s reset with India - Politico",
@@ -694,13 +1044,6 @@
    "grade": "B"
   },
   {
-   "title": "Canadian PM Mark Carney said the US and Canada had made no progress in trade negotiations since his meeti - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxONWlWMDBlWW9GQXZka0hnSlZwZmlkZGp4aVRsS1NVS0JKeXB0d2VjQVdNZFpTNktEejg2eXpYV05qN0dpekJXX3FSMEJtWlJnN0JFbC1GN2RKWkJORkplYU1Mb05xWkp3VEtEeTdFZ00wR2R0U09lWnNlZzk0TDhkdzNSZjZQVTVvcVdUNFdpOEZTLUNmV3A4TVBTaTdBNkJYT2I2eWZEaF9QVDBucHJlNkZqdkVkQ2NvT3R4M1VseWUzd3Uya0xtV1dZal8zRXU4NGE0R0JWZXdlN2NacGxreXNsY3M4LUg4OUVkQ25VLWNvcDZBbmlGOXA3Qk9lUGtVbnZVZXZJSUN5N0dlYmxrTVF3QklwR29RblJuNWVDS2ZfRHFRTU1vYU1vNEEzbFZtOVhEcUxmN2Q3MjFBVU1xRTc4a0EySnl0dlBfY001Q29PYzIya1Q0TUpqY0F4d1ZmWExieXRCQnVBYzd6blc1V296eUdadHZFcXQxV21PYkJsRzBOVU5nR0VPclRoaUJnbmpTeVBuZ2F3YVh0all3VjNQYVE0VkIzVXJ5dUlJNVFoY05xamp3NldSblRHbkc2TW52b1Q1U3M4bS1zNjdwSkh1Y9IB2ANBVV95cUxOYXFyWTVJUXkwNFo3VEx2cUJYMEVqV2VIX0lwUTdjZ050S2hJLVRwcjJTZVgzYWFLWTRqazdTSlRMRmxVY21XVlR1MWl6MEJxdzZzdWJIRDRlQ0FwZGt1Yi1HV2xKdlJaSGV5RHRXTTdVcjV5RTRTYTE3QVlOOW93d3gyYUxPNWtSQi1iMW1WX2dVOVVQTU5kTkE4UUlCaXZIQkZOVUVtdmhqVFNHRUhKd0h6QmZnRGVjaU14M19FaEUyTEdESTZHLXVYcGxWT1ZvTXdBY3VhTS1TZnoxcERQaVVpZ0dtc1Q2U0dIM3RGOUo0MTZtNVBTSE1Zemt3LVA2cDVCa3ZNLTFTZ01oSTdYUGYtTnlxYzZTOWhfV0l3MTBSbDV1T3A0cWVialJBbEpNRHFoS3h3NUthVGU0Mk9ac1Z4ekRET3F2UG04cEJpUTRrRndSc2lEV2E3aFlNOVlRSjRJY0VuQUp4VHdER3FaVzBWekRUTWc5ek9ldkNueURxNUt3R2Z1QUVUcTBZM2Vac2lhTlRoeU5ITHA3b08xWjczRURHMzdQc1R1VENwbGNwekRkd2R3ZHM1T3g0WDRuZlhaMkplQkNTTmRoMUUydlpxVFU1VjUx?oc=5",
-   "time": "2026-12-12T18:23+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
    "link": "https://www.cnbc.com/make-it/2026/12/12/principal-outage-401k-access-industry-regulations-concerns.html",
    "time": "2026-12-12T18:20+00:00",
@@ -736,24 +1079,10 @@
    "grade": "C"
   },
   {
-   "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-   "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
-   "time": "2026-12-12T17:27+00:00",
-   "source": "MarketWatch",
-   "grade": "B"
-  },
-  {
    "title": "Iran widens shipping attacks beyond Hormuz to Fujairah anchorage - Investing.com",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQURDZFBaR1VObGlqYmRJOElGZkdUdU1LZ3FhSmE0WXE4VUExdUhrWGJ3c3FwUVFfNzhwVWVQd2VSbWg0cDZuX3gxY3ZDTjNGY3hRUXBEZzN6dTdpQTFiTEotWTBzMzVNRUZpVExVeWdFM1lheFJkcjdVN0ZXb3Q5RUdkY1c2M2M1NlB4MlkxSVpyUmpabU9YX1JjTzh6ZWp4bl9WYTZ0RDE4a21vMGdsZ1B4ZjBWRkZnNmJ6dERQUnA?oc=5",
    "time": "2026-12-12T17:11+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Kash Patel Made a Killing on Trump’s Tariff Reversal, Then Bought More Chips as FBI Probed Nvidia - Atlanta Black Star",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0tSOFRxajJCaUs4UDF1cElSWnpncjcycXpGUFRJV092TFdsY2V6cDdGc1ZJTUl1czNRV2U2REI5SzJWZ1hVZllMV3lybzlIRG5BREM4QmtVeUVjcFRrdm9qdjI0VF8ySVg2RzlfenJjOTFJM2pYUkF6bUpsZm8zS1BBSl9OSU9EUkFwQVdxNU1qQXExZm5n?oc=5",
-   "time": "2026-12-12T17:07+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
   {
@@ -778,13 +1107,6 @@
    "grade": "B"
   },
   {
-   "title": "Customers Allege Walmart Kept $2.9 Billion in Trump Tariff Refunds - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQjhiN1YwN01JQ0lWODBmNTlEMnhsV1hzSnkxaGY0TkFQNkh2OEtWM2F4TEVCeld2aHpCdlg0WnRFZUptamdOXzBISDJYRUgtTUtZSzNoNkF5TG1nRVdheHk1M0ViUjZIVVU3amJxVnlxX3FPakhuVVlkMVREZGpOS2VPcUxsUUZuaGh3NHFpcEh5RHIyVFIySjJTUzlvVUZuZXp5cWd0bWpIVHpQcXA2NWpDMHlmS2o4eENfSGZlSHBRUFhqYmNF?oc=5",
-   "time": "2026-12-12T15:44+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds - Newsweek",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
    "time": "2026-12-12T15:35+00:00",
@@ -807,8 +1129,15 @@
   },
   {
    "title": "The Iranian Revolutionary Guard reports the burning of a supertanker in Hormuz - Demócrata",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUTYtYjhKdVFkaUZXSWViZzhOcWhud2hsdkxjSlIxZ1FwTjFkUlkzdERId3M0QmR5UGJ4NlFRdXpCa0lKbE5yUDBmb0VDZlpnQVBVRHhIeFdjT1pOa0xnWU10TmlKMjZmYi1UYkg1T3ptZWM5dWV3M1JwY3BVU3ptOG5Vc1hucllaMDRBSUdfc0Nka1FXZDZzdTBGLTZXSG1EY1MtZVRqZ2NwYTRUNmVDTnROOTZCOXFYd1pva3RKSDdhMmPSAcMBQVVfeXFMUFE2LWI4SnVRZGlGV0llYmc4TnFobndobHZMY0pSMWdRcE4xZFJZM3RESHdzNEJkeVBieDZRUXV6QmtJSmxOclAwZm9FQ2ZaZ0FQVUR4SHhXY09aTmtMZ1lNdE5pSjI2ZmItVGJINU96bWVjOXVldzNScGNwVVN6bThuVXNYbnJZWjA0QUlHX3NDZGtRV2Q2c3UwRi02V0htRGNTLWVUamdjcGE0VDZlQ050Tjk2QjlxWHdab2t0Skg3YTJj?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3dwU0gwSUNDRG1BVkdyVWFSR08tenVYV05tZlEyRHV3NHRuWEUyd3dESWlIRmthX1V4dGNLbWtCWEgzNkpFTFBiQjY4SjBNWWVFbnVINnpGY1c1MDFsTUJSUlpvc1BsTXRIYzZvZldlR1UzalhTcVdkRUJ5dC11RFVDS0J6cExOUkZ6c3VpSUd0VkZ1bnI1QlEyMzdxSFdCb3FyazV3SGRna3VuNDh2UGdTeU5vYS0yRlEzV2ZR0gHDAUFVX3lxTFBRNi1iOEp1UWRpRldJZWJnOE5xaG53aGx2TGNKUjFnUXBOMWRSWTN0REh3czRCZHlQYng2UVF1ekJrSUpsTnJQMGZvRUNmWmdBUFVEeEh4V2NPWk5rTGdZTXROaUoyNmZiLVRiSDVPem1lYzl1ZXczUnBjcFVTem04blVzWG5yWVowNEFJR19zQ2RrUVdkNnN1MEYtNldIbURjUy1lVGpnY3BhNFQ2ZUNOdE45NkI5cVh3Wm9rdEpIN2EyYw?oc=5",
    "time": "2026-12-12T15:14+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "UAE residents' update: Houthi missiles at Riyadh, tanker hit near Hormuz and EU-GCC talks - Gulf News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcU1WcFRNQlAyMUpyRTU5S1NoOVJRVkFmV2VaYmdBVWhsMjRUNU5VUWttTXR4UEo4Nmd2Wk82UEhPdUhfd2I2cTRBdTIxQU41OS1CNEdKaVVISFM3UEVmZzk3RG1QZm1KVTNBam9wYjVpZmVXeFNJaEJQNE4wQnhpQkJfbHp4dWQwN01WTjRFQXAyMFdaeDJfSGFJTUZZZzdnV0lLWm9PZ2kwUVJsUEhmWmZnQ1ROMkNyMjFwRzVBUHI?oc=5",
+   "time": "2026-12-12T15:05+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -820,46 +1149,11 @@
    "grade": "B"
   },
   {
-   "title": "'Modi Would Not Be Happy With These Numbers': Yashwant Deshmukh on 'Modi vs Rahul' C-Voter Survey - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcnV3WEJjVFVrb2JJdTlzZ25UQTY5MHJ2NGUwOG5wY1Y1UTFLQWVRUDdVTUhGR0g4dUszcHF0NTV1X0w5MGx4dnZjTzctNElRUnBya0FhNFlTZGZlTkN5c3BRS2FzS0dSUmRmYjlBUFBLRmh2TFVnOUxNLUZjOXV5QmRDREVVM3JLajdhanNKVXA1b0xqaUJDVzlvOU9VUmZYSWFUZ25WZXlKcUFOTWkwTW8tcmpzMW04R3F1SWlDQ25DMmNFMXpGcjhjVElJVXpuS25LSlNfaDkxQ3ZvcGdOSzQtd0Voa2NEREQwYzY4Mm1BRklnbVdF0gH8AUFVX3lxTFBTRWk1WUxXV0YwRU5XQUJ3cGVGb1lqSkR3aGhvQXVTTU5TLVJKM19oX2NNbThfdnppWm9EazhzRlJndHRxVDVUbWVKODFGQWVFbUNWS1pJNkNjeGM0WHdleTRqV1pHSklOcmZCMWU5bGN4QmJuV1c4Mk10aEY5V1Y5MEUtT2tITTYwU3RDMzRsUTNIOTJBMGZLaDRLZ2xESmxOajZYYjhJcWtIbk43TEF3b2pPbDNVdmgxSm9jdC1uLXVhaHB3NTRpSzJnUTJ2eFp4S1dzYmNKcVBBeGFwZy1yTnpSaUIxUFRVSGwyRWtNU2llR3BkZ2NXdnkwNA?oc=5",
-   "time": "2026-12-12T14:23+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "'Hormuz Blockade Has Cut Off Iran's Oil Exports To China': US Treasury Secretary Scott Bessent - News18",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV0NRdHREOTVKVGxFVkZLSEszaUxmZkFWbUxfSmpNTjBVSDhwZDc3bW9LbmhWQ1ZJcHVoNWNVNjBBeldpSXhNR0RRMHJVXzhMa2VrRC04b1JZMUhjaTk2X05uUnd2WkZyYWQzOFlqV1ZCaDlFeTk3T0hfMjZZZUJVYXJvQW5seTllMWEwRV9weUhwajFUQ1Q2YVVZNktzcnhhNERQZF9wQWw3LS1wLW5VLWRVbGdFaGl3UDVzb2d6TzFTQndhblBsV2FQa0hZd3ZnNFAtUdIB2gFBVV95cUxPT0wxTkRzYUNETkdzTTZGN0t6clI4UlRrZm82S1dvNVUxbEkxOXRkZnZNYWV0RmJkTG44amZYY255TWg0aDhTNDZUU0pZWlJjWm5NZEhjUVkwSlduLVRQSnFBNWFMS0poR1BEYW1qMVhwcGJHQlFqRWlaVVN4ZVBZZGpQS2tPa01Mcmo5UHdFeVVUeERvd0o4YXJnY2wxcG9OQjVoM3ZCa0t6LTBYdnc3ZWFBSllpbjlBaUoyN1dtc01CcVJORXpSVjVRSVJ4cXJjdDU3MjZBaUY0QQ?oc=5",
-   "time": "2026-12-12T14:08+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
    "link": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
    "time": "2026-12-12T14:07+00:00",
    "source": "CNBC",
    "grade": "B"
-  },
-  {
-   "title": "Hormuz mine crisis: Iran says 2mn-barrel tanker ablaze - DNE Africa",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iSU9SX3pmYjcwcFhraXJOMkt3cXk5dEN4SkVPRnlJTFNjam5vS3l2SEs1UEtDRVN4UnVqWnhnV3ZQclBQd0lxSHZ4QWpmUHJ1YVRQcEtzMzlsTmp4Wmo1VklHTFVPUGF5Q3VlS0Nia3k?oc=5",
-   "time": "2026-12-12T13:51+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVnFRWlFTeXZrMExmd2xmc185MFVzSk5QU1N6UjdpZE9XNGRrTnZJTGh3Y3Q1NV9kV3ViUjV5Q2xOaW96SE1WbTcxUTB5bGI5My1nU0FDbGNYTzZSbVY5VFNLc1A5QXhqRDFyams0UURoczNSUlZCdE4yUjFPVnBOdTVXUjNrRWJBbXFFc210TmcwT3R2NkE2ZUdYSXczcExQTjJPN2pjMmF5Y3JvZ08zZ01tM0IwMy1LR3fSAb8BQVVfeXFMTkR2WGNLMWluSTRXTlZSLWgwWTRmbm5tdEtpQzQ4Z1R1eDFFdExCUUhpTTR0dmswMjlaVE8wVFhwT1NNTVp6OUxqQlBjMzRmY0xLVkFVYzRpWDZwdi00aURrR0VMR1E2ZmZrWDdseUdYSlNQbnR3UlRYenVQYUdVeEhqX28zNHJtS2RvTjZLdGc4TW9MWnQwSVMxbHZGZ0FROXlFR3g2UFV3UHJmZmZFaTZzbVZTNUd2dEN4V085SUE?oc=5",
-   "time": "2026-12-12T13:30+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Economist: Trump making mistakes even a first-year student would avoid - AlterNet",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OeWxfY1B3TVZVTHVwSWdOU25oZVd4S3BMYTQ4MXlYdWhKdEg5dE5BUUtQR095dlB1V3Z2UGZiWmd2QmVqT2RGVElGd19ZYl9mbHNDQkZVYkVodGc?oc=5",
-   "time": "2026-12-12T13:04+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
   },
   {
    "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
@@ -874,69 +1168,6 @@
    "time": "2026-12-12T13:00+00:00",
    "source": "CNBC",
    "grade": "B"
-  },
-  {
-   "title": "Where Does Iran Go From Here? - Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEs3OWt4UXMySUd3OGxKZ0VyS0tUdDZweE1mTUFmZS0yWDF4NXhjNWdBY192dGsyT0JKSzg0NDE1R3NhT1JYb2pxWGJDTXN3UGRVZU5CblZvRE5Yai00ZlhGMG10SERxeW91a1hEYUpRcmY4bHpfbGdobzZVUzRkeWhQOHBzR0hIcFh5NlBuQ2hmMVNHdEkya3RTN0Nka1BaWkpaMmE0N0lvWXhhelRxRmo4LVdpQ3dlRDl2bF9tX2hlSkdt?oc=5",
-   "time": "2026-12-12T13:00+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "A supertanker carrying 2 million barrels of oil exploded in Hormuz. - Medianews.az",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZC1DWU1vaHcwZ0NWNHZfWFFCNlBKbHRON09LQ05kZjVLMWJWSmt2eU9Tc2V3U0ZoUEZkaTREZ3JycW9QLXJqR1REN1Z0cU1lUFc2S2YtbjMyT1JjTDYxN0c4bWtLTi02NmNKZTE2S0twX18ycTRxZlQ3dkxPc2UyMWtuell3Qnc1?oc=5",
-   "time": "2026-12-12T12:59+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran's Hormuz authority to bar ships that call at Israeli ports from 2027 for two years - Container Management",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT01sTjd2TnF6dmlGT21FeVJFSGlfLUoxaW8ySnJQaXFoUXdGeHJ5R3E0NG5WS1BVdndPVmsxdlYtWUZaN2E4U3lsc3MyeWFqajZWYTRvTFhPdTBfSTdpR2dBVnBNTjdzNHRPRXdUeGF4YmU3bWVXVFJFc1NxYXNYMDRtMkJUSlFlY3Z1aTRyQV9TSy0yLXBta0pTQmx1cl9yT0U0ZklR?oc=5",
-   "time": "2026-12-12T12:35+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Two oil tankers explode in the Strait of Hormuz: IRGC issues warning - TodayPress.tv",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3lZcGtuNGg0UWdvcnA0bjJtaURUeXhTMlhGRmVFR2lpWmhqR00wUm9MTi10bDg2QzQ0cFNHMWNXRUpHOUFocXVHQ1NPOW5jS1NxSm00MUVEUVpUS05pejBYYmdyOUJMUElSdnNHc01xMmRyTi1fTnFWU0lrVGstLUNQNXBKZVI3ZGMyMlQwTEF2Q0lyZ0J1Z0tsMnRBZjA?oc=5",
-   "time": "2026-12-12T12:30+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Supertanker catches fire after reported mine strike in Strait of Hormuz - Minute Mirror",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRXpXWjMyQXFMZkFpQXRTUzdzZzhtdTJTWGo3a28zZFBZSjVCLUNVdWhmMmg5NUJkZVdwLWdkaGFsM1plRWFmTDhkVkpQZmlMTl94RmNEdmRFNU44WmNvYWxRZHNKR191ZDVsYmVJZGRnQXdSSnhQd2ZQLVdBc1lodmJQaEs3dEhXU1NzVWhfSlZrdWc0QnhJYUZtc3czSmJmWmMyY25hTDFGVzQ?oc=5",
-   "time": "2026-12-12T12:26+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "IRGC navy says supertanker exploded after hitting Hormuz mine - Middle East Eye",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGI2UlNCNkh0aG1EMHQyWDhtcW1EQXNBU2hRWnhfUW8tVDNOOVJUV2gwa2FkNGxudkJKNFlOajFfS1hXTW5tNFM5ckpMY3ltUUJjQnE3YWl3RE5OOGk0R05lOE9md1BaMGVjN0FCeldMMmJLWEJ0WTVYOGNiTlh0SGRpRDVMaTZZTkN6LVlCcUFMTFJIUndxMmdmYmhHWjlIODl2Q2E0bE5pZmNkN0RIQzRndzVQd0FlM1E?oc=5",
-   "time": "2026-12-12T12:25+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "UPS says it will pass refunds of Trump’s struck-down IEEPA tariffs, plus any interest, to the customers who paid those import charges once Customs pays UPS - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUHFsMGxfTGIzM25wQ1BpbTZOUTZLXzN6bU9CS1Mxa0dzVll4U2JOLXloQ0g0MlF0dzAzdHR5ZnRYZXRHdWVfeFFsUVZiVEtxTWo0dTFTUTBDeDRHUm5EY296Z0stMFdxN0JGX3VnX2RJVWxaTFpzSzAyYjR1bmlabHlKWE5DbV9XeEdiVnhSbDJmT05QZzRlQThtQ3VVTDR2bGdWWjJHMWVnR1pMaUdYRG14MlZjNTFkaGRXZ1FLaGFwR1FxUWpiR24zeDBNWGx5M3B4aGZzUWhiMkZFWVJKeHVUaHoxS0h2Z0w5LUdXNEdzTWkxSDJqckhUelRIMTFRa1pLaHlIdTZiam5wV0oyc0NZZXpFek5VZDg0d2MxWUdfS1RmaEk3Z19IWEo0VEczaHRpclhTdlJZZzFZOXRaM3VLSnU?oc=5",
-   "time": "2026-12-12T12:17+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran says supertanker hit naval mine in Hormuz - Breakingthenews.net",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRllvNTVkUDI3aUJaVWlGMFZ4WFNxZU5YR1VSdjV2UnZ4d3dSRE5ydloxZnE2enZ5TVkwc3VLQUlheXpMNHBCM0ZMYnRQbkxjVDJTanFwdTl3TmZiUFhxU2FDSEdMLTlKbUhQdFZCU3B2Zlk5Wnl4NnczU1BKUk11bXlUQ1dUQ3A4SFhVWVZtMmFDSm0ya2c?oc=5",
-   "time": "2026-12-12T12:12+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency - The Express Tribune",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOXptald3UDVwSGJ4c1lNY3lOeFVvTjJCM0ZHRk9UWFBUbEwzaGRMXzZRNkRBeTJTLWRUTWY0ZExhUHVvZzlDYlZxV1BNZDlBVGRpd3JlWWhudHNXR0JFOXhucE5QX0VGNV93Rl90aFI1QXZWTWs1Y0pFNGhqMGI3YVpZRG9BRnVER1dqbDRCdi11VEZCNWQ5bEJIdTRMTUhXZnphekp0eFlCSDBQX1BjbFIwR1Bjdjg?oc=5",
-   "time": "2026-12-12T12:08+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
   },
   {
    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
@@ -967,151 +1198,11 @@
    "grade": "B"
   },
   {
-   "title": "LILLEY UNLEASHED The threat of Trump’s tariffs - Yahoo News Canada",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1NZYVVDUFVUckZfM2FKUHA1UldBeThUbWNHOHlLWHRRWkNIRWl4cXpWLWEzRVlzNkdvbXJfc2NuWHV1emZ1Y1VESnQ3N1FncE1wSXF4MWxCei1kcngtOFo3Ym1RVzVfS01qTXFIYWdUVzdRd3NfM19mdVBWYUtyWlZlVHI?oc=5",
-   "time": "2026-12-12T12:00+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Oil tanker fire in the Strait of Hormuz and Washington imposes alternative routes for dozens of ships - جريدة القدس",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdHplZEozcDNNN3VCbFdZbU1HRUIwak1qVnR4ZjdTaFRYRTdULUlQMFR6QWIyQmtRc21JYnQyNXV4eUtPRW0yQm1mSElUbnBwaU1JUUFNb1NOWFJ2SHFzR3Z2d0FkU2lRX0ZPbVpncWRWdjhBRTkzajREZkJvOEplRVFERF9IVTlVUGh0WFR5SG1SUlVFTlNoODFDdFZ1TS04U0lRRFhKRnh6V2pIZXc?oc=5",
-   "time": "2026-12-12T11:35+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran's Revolutionary Guard reports oil tanker explosion near Strait of Hormuz - Roya News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSi1FYktmRW1JLWdBbVlIZ2c5OXlhdjBXTzQyTnU2NncwdXdwMmtWYkI4NExUbzdFdG95VDRpSWRLcUxRWFJSM2NhNjZrUUNmR0QtNGdGWDdNeFFCRXZBR1ZsUmxIRjdDdkVuOXdkbE00UDVSVnRjMEk4M3JhM19Ha05RQUlxQ2kzNEZwZTdnaWRXaENtZmNmcERlZ3FlYnBHLTRnZkxsbnFyR0Zua200MA?oc=5",
-   "time": "2026-12-12T11:25+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "A pro-business mayor is shaking up France’s presidential race",
    "link": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
    "time": "2026-12-12T11:17+00:00",
    "source": "CNBC",
    "grade": "B"
-  },
-  {
-   "title": "Abhishek's Car Attacked With Bricks; TMC MP Dola Sen 'Beaten'; Mamata Banerjee Hits Out At BJP - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQUkF6ZHF2NHVZX0pzTWkxMUItZmwtcnYwa0dHSTdaRHhYYXRUdERWbDlxLXM1M3pNOGJLZlNrZ2VFYk5NdENiNU9kZFhLbXJtVER2MDlKd2psZHVLSUxpNHMyakkzOWJFaEFxSFJrV3h6cDFqZlk2MWgtUFRuZGo0dWhrQ25GWW84b3ltRTJubFoxRUk2ampCbnNiVFl1WUdZZURMUjNzdlFxenB4Ym9kaUkxM2dyTHNSbjFkcDIxTERBODd2Nl9rbzdVV2Z6elFQTHhPa05fMldKcFJkU2huQVAyZVpnSUhDNFhJVXk5ZHJEbzTSAfgBQVVfeXFMTUJBVHBBQXhmeFV0UUFNS3FpZ1NkVHMxUnhVUlFMbDhTMEhuU3p0dmh3N3ZfMzgxQUczN1VOQ05DLWh6YjRUWThLVjZLMFlLWHZ4bEY5NG5jQm5Hak5KYXhoTnFlc0l1ZWExV1laT21RMWlEYmhfV3FFX1ZuWHVHVy1PeXgwYTRLc2Z3WHd2UUQ0R0ZnT0dTeFRMeFJvZ09Ib01OOFNvR1NtbDMyclVlMEV3Q016SEZhTUVDVG5oeG5aYkxNMjFYRzV5aDAyYTFiYk1QNXNlSG05OGduVWR5Vy0tX2ZjWG5vdmUxZ0o1UzUxWThGYTFmci0?oc=5",
-   "time": "2026-12-12T11:13+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Supertanker catches fire after hitting sea mine south of Hormuz: IRGC | Middle East News - Yeni Safak English",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcEVrZnJLMXM5ZzlXLXVNLTBFeElxVnI3azdCRGlzU2gxcldyNXJuZFF3RVR5Q1M5b29ZUWpjVEYxbng1NHY2Mi1VZjFicURrNEpKRGQ2UzVYbFMyT0F2QjRuMjFsRnYzUHNzYnZ3czBNRTBpMXY4VjZWazNtSGFRNWdBeHljTzhsTGRhaFJJam4wSVpTT3pMdm1pYVlEclJORk8zbFJ6NEJwclk?oc=5",
-   "time": "2026-12-12T11:11+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran says supertanker carrying 2 million barrels hit mine in Strait of Hormuz - Operativ Məlumat Mərkəzi",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZm0wbUVYWldOVFoxWXNVcURWTk5LR1NoSlkxTjYzLThJQTdDa2tjUnppNnNtWDVzY3pGeTV6czRIOHVIeUp3SWJQZkd4UFpVN2o4cUhWSExpdmJITVZJMmdValNwRm9jczNBcGpJY3c5NmtLZ29QemM3aGo5Q241Ri11S2I1UFNaUkJuaFJlbTRVUTRRd2I4MUp6Qm1odkJ6ZG9GQ3JyU05qaFRubklrUmxSVQ?oc=5",
-   "time": "2026-12-12T10:59+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC - A News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeHYwVzhzVTRyZldnbDdtS29DZlVId2xsb2Nmek0yYzFFTmtFdGh5TzFhOWNfRjRlWGU3UXNRMkkzbFZYQ2k3YkRlTTBwbzhVUkVnU09mZGRqdk9MYk53dGlaQ0FIYU5lX21DeTE4VGFhMW45aFNoanZJMG8xNDktMk94UllXcTZBdE9ybndQTjhyc2RqdHZoSzJCaUN1QVhpNUhMWXNjZlY1QkpJdTdQX0d3S1M1YVVwWXhRZUhkRmk?oc=5",
-   "time": "2026-12-12T10:57+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Supertanker catches fire after striking naval mine in Hormuz: Iran's IRGC - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUV9JaW5zTTYyUnFrYnlPUm1aTG9tQ01NTTI4djE0cG9NWGtYVHFWX3pCaWtpdmZDNGxzTWhPYkNMb1hHVUR0T0ZVekNITVU2UFRjSllzNmhlVVJrSjlxV2dmODF0bGN5N2tnUm5VNHZXUzlRZFVzVHp6UV9Xa1ZXWkhoV25kMVV1ZnljblN1TU85MXJ6UVNZYll1RkR0OXJJUlQ3czNXa2hRSjhqeklSdy1SZEQ3bG8?oc=5",
-   "time": "2026-12-12T10:56+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Explosion on a supertanker carrying 2 million barrels of oil in Hormuz - Haberler.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNand2Q3d2Mkt5LW5yQlI3NlZaYy1tV0I5STRpUGNGd3loQktrVzJlZ3ZuWG5MQ1Q1UkY0Y3pVWk5KdEdDcjZKVkt5S1NENjVRMUlfR1M3RkF4c2dsY2pZbUxpQXAwSE90cU9DV1FBdDhNdnhFY05yb3BNSzdMYlhwNDBEWQ?oc=5",
-   "time": "2026-12-12T10:51+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran’s Revolutionary Guards say supertanker hit mine in Strait of Hormuz - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5teE9xOF9mNHZwOHFfSHczYV9uM1V2OVB1bkpGalRnMVJURWNGNURsNUZ5TVpvbmJPd2FYQ2I2eUlxaWsxWHBZTjU4MHktTkc4U0E?oc=5",
-   "time": "2026-12-12T10:50+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Supertanker carrying 2 million barrels of oil catches fire after hitting sea mine in Hormuz Strait: IRGC Navy - PressTV",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOXotbTItakFvaWtPYzRrNk5yVkhBbkpMVndzeDhQaXIxa2RhVldtamNSU19ROVRpV1RzSzBya0wzWEdfQUROOENybDc4SmRZbEZyR1podnRDc2x3eXFLYWZra1JreVJWNWZ4dEo5UEQxWTlEdjZUa2F1WUE4SzJHTkhUazY5VHFZNGNLT3BiMkhBZVdRTEptc2NmZGFiN3Y2MnlyMTRQRVpVaERjejMzZG5VNWZmcWNQUDItYjhmTTZlY01pMGJF?oc=5",
-   "time": "2026-12-12T10:50+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran War Strait of Hormuz - Bluefield Daily Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWtFQ2JrZ0k4Y1lTdHktcVVXOHdUdWFKbUhPRlo3bFQyclgwZTBCcTZWLUNXa0M4R2hTRHpRbi1QMUFJSjV4bENmamZmNmtnVFRDUDZjZWl3UFYtdGhMdnFtN3RiY1BqZDdMUGR5ZFkyelZGbWJEeXoybWdhYXB1SzlkVlB5U2JWRUlia3c4TEhiUV9hRFJzTnQ0RVI1cThZd3NtTlpKUE16dU9LeTlUSlV0NkV5YnN0?oc=5",
-   "time": "2026-12-12T10:37+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran Daily Life Strait of Hormuz - Bluefield Daily Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUks5Uy0yWC1ibWpWTDBrWHFJd216ZzZ1RUNlajA3d3JpbUJPMmdLUWpNNTJPUEdsQTE5NTZfN2tfV1gxdXBYT1JSSEtycEhXWEp0MlpHU2FvaTdKVEJpNVlOMzA0Nnc3Ni03U3Nrdnh0V1MxYWlyU0tlbDh0amtQbTVGNUJDek0zNndsTnlQTUVhazJ5X3N1NHE2U0JhREhfN2xYUGt6aVhmcjRja3hVQno5dkNyb0pxVFlvNmNHTkx1UQ?oc=5",
-   "time": "2026-12-12T10:37+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "IRGC says two oil tankers hit naval mines in Strait of Hormuz - Trend News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yRTNZeGRQbjNGNEVVZTlOMDBDQTRUVDJLQWw0eWxCSmxLUE85Tm9SNjg1U0JrXzdrUDM3eUR6YzNLanVMcjdBSjhoOTJpMjA?oc=5",
-   "time": "2026-12-12T10:29+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Hormuz swallows the American arsenal and forces the Pentagon to make a tough decision. - video-agencyia.iq",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pN2p1Rnh0OTVwYVJRVnpJS05KRXJXdjdrLW5DLVo1UUFqSnhjVURKTDAzc1htWVpFaFcycnd4Vk5rci1FVTNPX09Ud1g0QlNiWFF0ZVhR?oc=5",
-   "time": "2026-12-12T10:27+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump imposes tolls on passing through Hormuz and Tehran responds: We do not need foreign workers. - video-agencyia.iq",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSzZZdW1CMGFSSTcxQWFOWGVodGdkMTJjWlhza3RTdkpoTHRyc3YxYWJSUTVuVlJWWWV5QUJXQ2NBUkptM21HOFhKbHkzWXFZQWNTVlFR?oc=5",
-   "time": "2026-12-12T10:12+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Markey vows to target Trump tariffs on oversight panel - Gloucester Daily Times",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUEpTVXpiaVpBQ2ZEX3VGVzNRekJjdmtMVXBESFpMc0JQeVdodUR4dWtfNnJtNktwV3NobXVqb1hEdlA3UlRwa0Z0S2dmb1p4dEh1QlNQX0p1TGNWeHp1NDdxTTk5UEdUMkJlOVVWZkhJWmtGdnhyMFp3YTFuMHN4OFIxdnBKeEVMcnAyQzZlbnB0VUUyVDJCZ2tyRzNieE9Hb28walM1OE9tOWo3MHR6bU1xZmo3MUF4RFR1QzlRQVlSQ2RoWFpPVVhFN2thV1pBMmQyWFJDMmNaR1pkcDNETVZ0bFQ?oc=5",
-   "time": "2026-12-12T10:00+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Is Modi turning Trump’s trade war into trade deals? India & Canada reset ties - Al Arabiya English",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM3dDMDJjS1JnMzZvUmc0SDJDQmhQX0FUcFlNcnpjNldZdDI0UjRqRkhtRFk3TkZRWGVObGR6ZDdGUXU3c3JuN201UElRYjdsbGhsZTgyQ0hYSjZ3WnptMld0U0xjeFM1bHZ3ZTQ2eU5rMGw2RGh2V1ZhZTRBWU9QU3RGdVVIazVtWkNvY2dwOU1uelRtQ3JZTi1MQVJCTFZUQkg2S085a1BKUjhILXFYYkViMW1Nbk1lZWpUbWdpLWp4dUR2NV9Pb3JIUGF1SkpNdURn0gHYAUFVX3lxTFBJVDU4aDZkRUhDS2NiN3NzRjFwN2JLODdCbUY1WTRtQ2lhWmRRLUc2aU1yNjd4TlZadE1pZFNjbXZQZGlXUWI5MmwxVXkyVEU0QjcySUZ6NmxhUDMwYUxzNnBEY3Rlalh2Y3owbl9xdlgxajVCQV9tT1VsQ0ZFUlNDWHBCZUY0NHRWY3ZGM1BnSldZQ2VRWTROenlwUDhpLUNyUjRmb1lfek51cUhDcnlBUHZUQmtmZTBmRTVIV0o5UkRVY2Q1Wi1nZmktYmdmWWNHWWdkMGkyUg?oc=5",
-   "time": "2026-12-12T09:38+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Advanced US Drones Captured, Washington Faces Political Setbacks - نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNGZZekkwVjk3YnppLUlfRmp2cFgzSDFtUFlXTW9LV1o1ZGVhSUx1bWNWaWZwbll4aGNtOG9BekVoM3d0U2FRbmkxaVZramdpZDhXSmFjZmV4WGVLUlhiUjNBTzcxaEJ4YU5lYVBJOXZMcHRDeVRoZzl4bmlrZDBvWDNyZ0w3RU5MSDlRdVdIQWxnS1FrTnRGeWwwOEVNZkk?oc=5",
-   "time": "2026-12-12T09:23+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran’s IRGC says two oil tankers hit naval mines in Strait of Hormuz - Rudaw",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONzV4ZDZnVzQ2XzB2QW9VbW1ETG1hbkNaX1hVT2pJZ29iZVd4S2FSRlUzeUtma21oaEprNmhLWjVraEV4UTJDVnJZVnVJQzB5eTd6elJMeUtwUmI4Zmh2UkV3N1Q0SENTelJtX3docXBBMk9WVnc1amFFcWNnZV9sSnJHX1FDVHozVlBMZ1FPODViV1puaWJNUERnMy1ibVJTbHlzbmVLMlR5SzJqQ1JZUW9UX01Qd1BudWtEM1dsOA?oc=5",
-   "time": "2026-12-12T09:16+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
   },
   {
    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
@@ -1121,23 +1212,9 @@
    "grade": "B"
   },
   {
-   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "time": "2026-12-12T00:45+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
    "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
    "time": "2026-12-11T22:29+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
-   "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-   "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-   "time": "2026-12-11T21:43+00:00",
    "source": "CNBC",
    "grade": "B"
   },
@@ -1152,20 +1229,6 @@
    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
    "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
    "time": "2026-12-11T21:41+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
-   "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-   "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-   "time": "2026-12-11T20:23+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
-   "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-   "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-   "time": "2026-12-11T19:00+00:00",
    "source": "CNBC",
    "grade": "B"
   },
@@ -1191,116 +1254,15 @@
    "grade": "B"
   },
   {
-   "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-   "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-   "time": "2026-12-11T06:00+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
    "title": "Nvidia’s China problem: A map through the indictments",
    "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
    "time": "2026-12-10T17:31+00:00",
    "source": "CNBC",
    "grade": "B"
-  },
-  {
-   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "time": "2026-12-10T16:45+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "time": "2026-12-09T19:00+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "time": "2026-12-09T19:00+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Federal Reserve Board announces approval of application by First Bancorp",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-   "time": "2026-12-04T21:30+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
-   "time": "2026-12-01T21:00+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "time": "2026-11-25T20:00+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "time": "2026-11-25T20:00+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
-  },
-  {
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "time": "2026-11-24T19:00+00:00",
-   "source": "Federal Reserve",
-   "grade": "A"
   }
  ],
  "stats": {},
  "signals": [
-  {
-   "id": "37c2b627f87d",
-   "rule": "export",
-   "category": "Eksport technologii",
-   "instruments": [
-    "NASDAQ 100"
-   ],
-   "direction": "SHORT",
-   "base": 6,
-   "sources": [
-    {
-     "name": "CNBC",
-     "grade": "B",
-     "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-     "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
-     "time": "2026-12-10T00:19+00:00"
-    }
-   ],
-   "strength": 6,
-   "confidence": "niski",
-   "event_time": "2026-12-10T00:19+00:00",
-   "created": "2026-12-10T09:09+00:00",
-   "status": "nowy",
-   "horizon": "1-3 dni",
-   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
-   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
-   "price_at_signal": {},
-   "outcomes": {},
-   "later_sources": [
-    {
-     "name": "CNBC",
-     "grade": "B",
-     "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-     "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-     "time": "2026-12-10T21:36+00:00"
-    }
-   ]
-  },
   {
    "id": "dfda6ef0dd78",
    "rule": "ratehike",
@@ -1330,37 +1292,6 @@
    "confidence": "sredni",
    "event_time": "2026-12-12T15:33+00:00",
    "created": "2026-12-12T22:37+00:00",
-   "status": "nowy",
-   "horizon": "1-3 dni",
-   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
-   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
-   "price_at_signal": {},
-   "outcomes": {},
-   "later_sources": []
-  },
-  {
-   "id": "26af8ee2fb96",
-   "rule": "mideast",
-   "category": "Geopolityka",
-   "instruments": [
-    "WTI",
-    "Gold"
-   ],
-   "direction": "LONG",
-   "base": 5,
-   "sources": [
-    {
-     "name": "CNBC",
-     "grade": "B",
-     "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-     "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-     "time": "2026-12-10T03:25+00:00"
-    }
-   ],
-   "strength": 5,
-   "confidence": "niski",
-   "event_time": "2026-12-10T03:25+00:00",
-   "created": "2026-12-10T09:09+00:00",
    "status": "nowy",
    "horizon": "1-3 dni",
    "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
@@ -1510,7 +1441,16 @@
    "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
    "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
    "price_at_signal": {},
-   "outcomes": {}
+   "outcomes": {},
+   "later_sources": [
+    {
+     "name": "CNBC",
+     "grade": "B",
+     "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+     "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+     "time": "2026-12-13T13:40+00:00"
+    }
+   ]
   },
   {
    "id": "cb2f1990819b",
@@ -1629,6 +1569,44 @@
    "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
    "price_at_signal": {},
    "outcomes": {}
+  },
+  {
+   "id": "37c2b627f87d",
+   "rule": "export",
+   "category": "Eksport technologii",
+   "instruments": [
+    "NASDAQ 100"
+   ],
+   "direction": "SHORT",
+   "base": 6,
+   "sources": [
+    {
+     "name": "CNBC",
+     "grade": "B",
+     "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+     "link": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+     "time": "2026-12-10T00:19+00:00"
+    }
+   ],
+   "strength": 6,
+   "confidence": "niski",
+   "event_time": "2026-12-10T00:19+00:00",
+   "created": "2026-12-10T09:09+00:00",
+   "status": "wygasly",
+   "horizon": "1-3 dni",
+   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+   "price_at_signal": {},
+   "outcomes": {},
+   "later_sources": [
+    {
+     "name": "CNBC",
+     "grade": "B",
+     "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+     "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+     "time": "2026-12-10T21:36+00:00"
+    }
+   ]
   },
   {
    "id": "e648b436b186",
@@ -1856,6 +1834,37 @@
      "time": "2026-12-09T14:06+00:00"
     }
    ]
+  },
+  {
+   "id": "26af8ee2fb96",
+   "rule": "mideast",
+   "category": "Geopolityka",
+   "instruments": [
+    "WTI",
+    "Gold"
+   ],
+   "direction": "LONG",
+   "base": 5,
+   "sources": [
+    {
+     "name": "CNBC",
+     "grade": "B",
+     "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+     "link": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+     "time": "2026-12-10T03:25+00:00"
+    }
+   ],
+   "strength": 5,
+   "confidence": "niski",
+   "event_time": "2026-12-10T03:25+00:00",
+   "created": "2026-12-10T09:09+00:00",
+   "status": "wygasly",
+   "horizon": "1-3 dni",
+   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+   "price_at_signal": {},
+   "outcomes": {},
+   "later_sources": []
   },
   {
    "id": "c1553dbe01fa",
