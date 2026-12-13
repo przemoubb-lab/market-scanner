@@ -299,7 +299,7 @@
   "confidence": "sredni",
   "event_time": "2026-12-09T19:41+00:00",
   "created": "2026-12-09T22:39+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -337,7 +337,7 @@
   "confidence": "niski",
   "event_time": "2026-12-09T21:01+00:00",
   "created": "2026-12-09T22:39+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -559,7 +559,8 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": []
  },
  "9ef234daa7d0": {
   "id": "9ef234daa7d0",
@@ -584,6 +585,37 @@
   "confidence": "niski",
   "event_time": "2026-12-12T19:50+00:00",
   "created": "2026-12-12T22:37+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {},
+  "later_sources": []
+ },
+ "1dc889c7c91a": {
+  "id": "1dc889c7c91a",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+    "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+    "time": "2026-12-13T06:00+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-13T06:00+00:00",
+  "created": "2026-12-13T08:57+00:00",
   "status": "nowy",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
