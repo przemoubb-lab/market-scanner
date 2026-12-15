@@ -554,7 +554,7 @@
   "confidence": "sredni",
   "event_time": "2026-12-12T15:33+00:00",
   "created": "2026-12-12T22:37+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -585,7 +585,7 @@
   "confidence": "niski",
   "event_time": "2026-12-12T19:50+00:00",
   "created": "2026-12-12T22:37+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -749,6 +749,15 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "time": "2026-12-15T20:34+00:00"
+   }
+  ]
  }
 }
