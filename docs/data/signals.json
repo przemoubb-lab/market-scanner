@@ -721,5 +721,34 @@
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
   "outcomes": {}
+ },
+ "a7743011c5cb": {
+  "id": "a7743011c5cb",
+  "rule": "ratehike",
+  "category": "Polityka monetarna",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+    "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+    "time": "2026-12-15T13:43+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-15T13:43+00:00",
+  "created": "2026-12-15T15:23+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
