@@ -759,5 +759,34 @@
     "time": "2026-12-15T20:34+00:00"
    }
   ]
+ },
+ "a1eeb42f5309": {
+  "id": "a1eeb42f5309",
+  "rule": "ratehike",
+  "category": "Polityka monetarna",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "time": "2026-12-17T00:01+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-17T00:01+00:00",
+  "created": "2026-12-17T07:55+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
