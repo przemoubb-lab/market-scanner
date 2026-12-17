@@ -685,7 +685,7 @@
   "confidence": "niski",
   "event_time": "2026-12-14T14:32+00:00",
   "created": "2026-12-14T15:40+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -797,5 +797,35 @@
     "time": "2026-12-17T14:09+00:00"
    }
   ]
+ },
+ "3327dc59e10b": {
+  "id": "3327dc59e10b",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "time": "2026-12-17T19:47+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-17T19:47+00:00",
+  "created": "2026-12-17T22:05+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
