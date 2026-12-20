@@ -821,7 +821,7 @@
   "confidence": "niski",
   "event_time": "2026-12-17T19:47+00:00",
   "created": "2026-12-17T22:05+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -912,6 +912,36 @@
   "confidence": "niski",
   "event_time": "2026-12-20T13:26+00:00",
   "created": "2026-12-20T14:35+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {},
+  "later_sources": []
+ },
+ "02c91d82172c": {
+  "id": "02c91d82172c",
+  "rule": "export",
+  "category": "Eksport technologii",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "time": "2026-12-20T20:06+00:00"
+   }
+  ],
+  "strength": 6,
+  "confidence": "niski",
+  "event_time": "2026-12-20T20:06+00:00",
+  "created": "2026-12-20T22:15+00:00",
   "status": "nowy",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
