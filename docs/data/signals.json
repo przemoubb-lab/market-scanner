@@ -782,7 +782,7 @@
   "confidence": "niski",
   "event_time": "2026-12-17T00:01+00:00",
   "created": "2026-12-17T07:55+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -888,5 +888,35 @@
   "price_at_signal": {},
   "outcomes": {},
   "later_sources": []
+ },
+ "69b6086f9062": {
+  "id": "69b6086f9062",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+    "time": "2026-12-20T13:26+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-20T13:26+00:00",
+  "created": "2026-12-20T14:35+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
