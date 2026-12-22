@@ -1038,6 +1038,36 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
+  "outcomes": {},
+  "later_sources": []
+ },
+ "eccbc10282f2": {
+  "id": "eccbc10282f2",
+  "rule": "export",
+  "category": "Eksport technologii",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 6,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+    "time": "2026-12-22T12:26+00:00"
+   }
+  ],
+  "strength": 6,
+  "confidence": "niski",
+  "event_time": "2026-12-22T12:26+00:00",
+  "created": "2026-12-22T14:36+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
   "outcomes": {}
  }
 }
