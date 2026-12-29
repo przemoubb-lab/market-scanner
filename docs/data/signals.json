@@ -1326,6 +1326,44 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
+  "outcomes": {},
+  "later_sources": []
+ },
+ "6401c7eadb6a": {
+  "id": "6401c7eadb6a",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+    "time": "2026-12-29T05:17+00:00"
+   },
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "time": "2026-12-29T03:44+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-29T03:44+00:00",
+  "created": "2026-12-29T08:10+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
   "outcomes": {}
  }
 }
