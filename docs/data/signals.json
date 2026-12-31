@@ -1423,6 +1423,74 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
+  "outcomes": {},
+  "later_sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+    "time": "2026-12-30T19:43+00:00"
+   }
+  ]
+ },
+ "227c2fb55bb4": {
+  "id": "227c2fb55bb4",
+  "rule": "tariff",
+  "category": "Polityka handlowa",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+    "time": "2026-12-31T13:11+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-31T13:11+00:00",
+  "created": "2026-12-31T14:38+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
+ },
+ "6c62f067c236": {
+  "id": "6c62f067c236",
+  "rule": "mideast",
+  "category": "Geopolityka",
+  "instruments": [
+   "WTI",
+   "Gold"
+  ],
+  "direction": "LONG",
+  "base": 5,
+  "sources": [
+   {
+    "name": "CNBC",
+    "grade": "B",
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+    "time": "2026-12-31T13:02+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-31T13:02+00:00",
+  "created": "2026-12-31T14:38+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
   "outcomes": {}
  }
 }
