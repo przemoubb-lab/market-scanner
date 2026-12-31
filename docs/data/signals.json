@@ -1261,7 +1261,7 @@
   "confidence": "niski",
   "event_time": "2026-12-28T13:00+00:00",
   "created": "2026-12-28T14:40+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -1291,7 +1291,7 @@
   "confidence": "niski",
   "event_time": "2026-12-28T14:21+00:00",
   "created": "2026-12-28T14:40+00:00",
-  "status": "nowy",
+  "status": "wygasly",
   "horizon": "1-3 dni",
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
@@ -1461,7 +1461,8 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": []
  },
  "6c62f067c236": {
   "id": "6c62f067c236",
@@ -1491,6 +1492,7 @@
   "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
-  "outcomes": {}
+  "outcomes": {},
+  "later_sources": []
  }
 }
