@@ -1395,5 +1395,34 @@
   "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
   "price_at_signal": {},
   "outcomes": {}
+ },
+ "a1fdc6fd3979": {
+  "id": "a1fdc6fd3979",
+  "rule": "ratehike",
+  "category": "Polityka monetarna",
+  "instruments": [
+   "NASDAQ 100"
+  ],
+  "direction": "SHORT",
+  "base": 5,
+  "sources": [
+   {
+    "name": "MarketWatch",
+    "grade": "B",
+    "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+    "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+    "time": "2026-12-30T19:42+00:00"
+   }
+  ],
+  "strength": 5,
+  "confidence": "niski",
+  "event_time": "2026-12-30T19:42+00:00",
+  "created": "2026-12-31T00:04+00:00",
+  "status": "nowy",
+  "horizon": "1-3 dni",
+  "method": "heurystyka slow kluczowych (bez analizy AI); kierunek niepewny",
+  "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
+  "price_at_signal": {},
+  "outcomes": {}
  }
 }
