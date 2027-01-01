@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:37+00:00",
+ "updated": "2027-01-01T22:05+00:00",
  "watchlist": [
   "NVDA",
   "TSLA",
@@ -120,14 +120,14 @@
   {
    "name": "Federal Reserve",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "aktywne",
    "items": 20
   },
   {
    "name": "White House",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 404: Not Found",
    "items": 0
@@ -135,35 +135,35 @@
   {
    "name": "CNBC",
    "grade": "B",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "aktywne",
    "items": 30
   },
   {
    "name": "MarketWatch",
    "grade": "B",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "aktywne",
    "items": 10
   },
   {
    "name": "Google News: Trump/Truth Social (agregat)",
    "grade": "C",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "aktywne",
    "items": 100
   },
   {
    "name": "Google News: Iran/Hormuz (agregat)",
    "grade": "C",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "aktywne",
-   "items": 99
+   "items": 84
   },
   {
    "name": "SEC EDGAR NVDA",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -171,7 +171,7 @@
   {
    "name": "SEC EDGAR TSLA",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -179,7 +179,7 @@
   {
    "name": "SEC EDGAR MSFT",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -187,7 +187,7 @@
   {
    "name": "SEC EDGAR AAPL",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -195,7 +195,7 @@
   {
    "name": "SEC EDGAR AMD",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -203,7 +203,7 @@
   {
    "name": "SEC EDGAR PLTR",
    "grade": "A",
-   "checked": "2027-01-01T14:37+00:00",
+   "checked": "2027-01-01T22:05+00:00",
    "status": "niedostepne",
    "error": "HTTP Error 400: Bad Request",
    "items": 0
@@ -211,9 +211,471 @@
  ],
  "items": [
   {
+   "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes - CBC",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52SkJqNHQ1VzVYNkQ3REM4d1hxaTBBUFQ2aERMMXdFcWsyY3lSNFl4Sm50ZkFET1Z5Vm51YmRNUnVVbFh0Sy1rWkdHa1FFNXVmaGNtZVFUUkF5NzJNY2JVRnF1T3FJWmoteEdfV2tNMDc1V3J3VVhES1J4NFVwQQ?oc=5",
+   "time": "2027-01-01T21:42+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump Offers Lower Tariffs to Carmakers Building in U.S. - Eastern Shore Undercover",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzBqeFFPYVVPb2hXaXctNlBmRFg0Smd4Tk96ZWZ0djFVZmc1eHVTdmlJMXFOM0prN2I5UWI5TU1PNXpUWUFkT1BDQ1dQSnk4MUowYlV0UkYyOXVYUm1qUEtRTFJzRWZvUG9BckhJY2dvRW5vYWFXdDJjX0pJUThrQWlabXk4d09TSjU0eGYxVmxXazY4UXBFN1oxdmJVSERrWC1ka2J2V0w?oc=5",
+   "time": "2027-01-01T21:13+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "time": "2027-01-01T21:01+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVU5abzVmNmFlZWdnZDBBRlVORi1CWF9DeDlSVEV3VzhZZ19BQXI4d2trcFlWZjgzNGxGV1lRa3lrNVQtRkllZERuR0FUb01yRlpxSDlxNktCZW1UT1FQUWdVMzBzRUh4bXdnbHpKUi1uamJKc1Y0NVJTQ1hNQU5NY3pBZFMxeUXSAYwBQVVfeXFMTjJGaTRKUUVab3R1Z3d0UGszYXRudDJ0R3NmT3RsTnQwbVVDZG9FYUVGYWlNUDkxcDFWZC14Umo5ajNvMVBXRmg5dmVQWjBTR09EYVM2ZEJGaTJVTFQ0UG5jVEVjYXEybnRFY1pxNnBUMzZWT29zVU15N3VnRExjYjY4ZkpaZ1RCU3FRQzg?oc=5",
+   "time": "2027-01-01T20:58+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "time": "2027-01-01T20:30+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Where things stand as U.S.-Iran tensions rise again - PBS",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlI4U1NKYU9DaVJpU1hQLU1RWjJJb2pDQ1ZwY3p5dGRUczI4UUFONXlFREFVUHdtVF9uMUZtWWVncGt0TlpuZlpiVDVCSmlnNUFGcFptVnJLSE1lWmpVSFpZUHFXVk9sQzhtcThoTlFrQmVoeXl5Z2NoN3VDUDltTGtLeEpmMHFnTXJRamt3?oc=5",
+   "time": "2027-01-01T20:15+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+   "time": "2027-01-01T19:55+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "U.S. hikes Canadian auto tariffs to 35% as Carney disputes Trump’s math - Toronto Sun",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNanZiLUtmWnlMQlVZU3ZraER4bkluVi1WXzJkT1FINE04RFZwOVA1RVY0YXVEN1EzdUxPd2lram1fNU1vV3VZVVNvRDR1a29QdWdNSDQ5OGx1YWM2UGkxUko5RDk2ekFmaWhLSDVYdWpIdWdVaVAxRDJneW9HY3J3VzVOaWtwdGVGUXRtLXZLZw?oc=5",
+   "time": "2027-01-01T19:52+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
+   "time": "2027-01-01T19:19+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "‘Not in Canada’s interest’: LeBlanc says Ottawa resilient against Trump ‘tactic’ - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNekFxcktFRUNJay05YnltdzhidlFuc0RVMW9oWVNtZFljQ2d3elBSWFZFdXhMR05Gd09URGVRbmkyMkNnZjRfSVM4em9FQnY4bnpUWHpHMGtZWVRlVFNndGhPZ3FQM0RjOVh0OU1ONDdLLWtULWhINzczNVdtV3d6ZmtiYm5hLVNZaEFrYkNvb1RRX3IzRkd4Tmk0NTlJQlRncXU3T1A2MW9yMFZWOUhxSVBUNERqSlZSdERlWUpZMVU1YjBRcG9EYndzcFEzT2xqaVFzMVFMdTZGMXBYTGxESGp5cw?oc=5",
+   "time": "2027-01-01T19:18+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUlZOXNpLUI3UlowU3BjdlJYcUh3UEE4RGZIbjR6bW1ORXFSc1BVVU9oZmNYWE04bXkwdHpzXzhQejFxMFdQN3NfM1dvRFpNUnA4VHlhd01iMnh1ZFJObjZVaHdVaGhVYjBFSTFlR01nSWI5dm15TkJFSl96OFVWUTU0SXNxR19O?oc=5",
+   "time": "2027-01-01T19:08+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "'These are typical tactics': Minister LeBlanc on Trump raising auto tariffs | Power & Politics - CBC",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xQXpseVhwZW1qZ2ZWMjRuVk52allpLXNrTENzWHpZVGZRbkVmZHlhYjBieFpUU1JiTEVhZmtzMkZ4YVhXSTdxbXR3blBqMUltWC1fRk5sRXRXdw?oc=5",
+   "time": "2027-01-01T18:44+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Canada is the real trade bully — and K Street is helping it fight Trump - Fox News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUFdFaFJOS3NLVENXUEpOa0VndkxkcnZLNVV1alg3cXVQUmFCcS05d3l3MzU3NE9fY3RVMGw1cXBjZW5ZS0ZZVTgzRmMxV3FMMVdac01od0JkSWdIUzI5TWNCZW1fZ0JiRUJPOE50QUhYQWpKblpodjM2QU12M2pMMlRITVczVi1aMU0yMdIBkgFBVV95cUxNRlZGSXlJWDc4QUswSEEtb0hBbXoxdEtvU2gwRWZWZjlXaXBLSDZ0LVhYZ0UxQlBzQkJqeXhteFloYUZsSXBTVXI0S0RZdk9hcXYxdGVYblVaZFJIaTVMUm9hVjQzemw5aVdqMmhDbDctX2hjYTJTSHhGS1lYQjB0S2Y1SnNvVTlwcFJ5NUlTc1RqUQ?oc=5",
+   "time": "2027-01-01T18:38+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump announces new tariffs on Canada - Nonstop Local News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPc3ZwdU9jZVZib2E2WFR0dFdjb3NkbVFxdHpmN1BtVzNIZnNpRHVzTEFDWlAzcEZLSU03aGFseDFoN0tGX3Z1UUdmb2hlMUtoSno5WGZ6ajJRQThub004dXMzem41VVg5Q083dHVwSVhGX0FVWEg3TUIzd2tOZzlVR3llU1ZaWTFsZGhWckIzcGJITnlmMXVULUozUEFjVEx3OG02MTU2QlR6T2FCT0VjYTJjWQ?oc=5",
+   "time": "2027-01-01T18:29+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump signs a bill to tackle the repair backlog at national parks and forests - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMGdvN0ExWDR6cDVRWjV6c212eFNtQ3FQVnNFN0hXUXd4dTB4OEs3VHdCYk1QYmM5SWJ1Um1NQlZROVFibUdIZVEzTkNyUlNDWjdxV0xxODBxa0V3N1pSLVk0VWxITlhDOGtiYmVUbnNMYVV1QzBnRnlCQWE0dWZGSnU3V2NTOVBENGJhTFFoallwc19JX2R6RXZPMlpBT3NudWM0NGdzZml0QW5acjltWEgwaEl2RVBlbGVwcWpKSUJHSm1jTEpQblVMM05sQ2lRWDVCb1hUWHdQUGpuaF9jZUJrX3IxaGd4bVZMRk5USDVqZ1NvaE5RUVd1eXVkbXJIYUlHUVRxNA?oc=5",
+   "time": "2027-01-01T18:19+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUWtqYkg3ZFBPS3JYNjJmckYzUVFQMGlObWxpWktOWV9TRWw2cHBlYU9BQzlkX0VsYjBsMldjRUdwY1kzT1Jfa3JOeG1McFNNZVFuaXY5REtMRmlROHdFYnhzd2toVGpRbERJQkxpdDRnSnBZVVVLWFlVVGRYY0xuMUxyUEMzRjdyRENzQnY4c3U0dHU1NW90R1U3MWZrRVM3czRoMUlPNm1QaFItcmlhSThQRjJDTTJvNmV2OWN4QkFUemlWTGdSdQ?oc=5",
+   "time": "2027-01-01T18:12+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "time": "2027-01-01T18:04+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "time": "2027-01-01T18:00+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Trump threat to boost auto tariffs on Canada has ‘no upside’ for United States: Volpe - Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOV0RwWjVXaXBkUTZ0ajNVRENOMkp3Wmt5ZDcxUU1LblU1eGNHZkNDbEh6N3V2aGVUanF0V21YWVo2Sl9MNTJfMEl1VFNES3ZSVTNoQWtKbmpOOURBYnNfZDl0N25qc21WQ0pBVUtEY0t0QVNzQTBzSll4ejM5MEJ0d29SbEM0ZFFzNjI1M1pua1d5cVZWbDd1UloydkIxZjFNNlQ4Zm11Rmd2UmhGZXpWaGVJMU03SkY2U2FDQlpTa3hxQU9zc1hrWG9KbFpmMmViN0d2TkxMbkszaWdVSVhHYzlHcmJsZXF3Z1VGNkhydGVfeTBXYW1SYVpneFE?oc=5",
+   "time": "2027-01-01T18:00+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump threat to boost auto tariffs on Canada has ‘no upside’ for United States: Volpe - CityNews Toronto",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlNwREh5WEpZb2NwQk0xRDB3REhJbUs5NEdfeXR3YjJUckJnVkJiRGdlZ25oRXVSTHVyY3JKNlM3Wm5GZHZ4QzlHT1BDMnBFWWpmall1WUNmMjFqYmpsNVYwYVhXbmk4OEJ2SVYzWVQ0Wjh3Ynd6VHJLVkxVdDMwRDRHYXdoME8yMENFeHA4aUY2c1RyeVhRTFFNYlhOdThQai13UkhNWUd4UjlLaXR2VHAtRlgtVWtJOVhsWE1UQQ?oc=5",
+   "time": "2027-01-01T18:00+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran plans regional talks as Strait of Hormuz shipping risks persist - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbnJRSGNpWkZzbUJLS1RjeEpvdE1RYlhJVk9QTlJPZjN0SlhIdFJBaDhnWVh6eUxiZVg2VlJJR1hhYmFPUDZyOFhMSEp1OEluazBtdUdRVmp3dHBnM24xUC00aEM1SXlUdGJYaUtzWk9XamNCNkhKUVEtUTV0ZWRqZXdNSFdGbkI0WVFyaGJNWUk4NzloVmMxQUhPREJBdUtaZ1FiazhB?oc=5",
+   "time": "2027-01-01T17:55+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:45+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "The other front: Why the Caucasus matters as much as Hormuz to Iran - Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaElfMkZrWUxWc0xhMHJ1QWxNYTVNaF9jUjRabzk2VzNwY3pScHpMa3Jvc21wQ0Y0Q3JkaDNLZDFBdEdRRzh0Ri16RGdkbUd6TTFzSU5mT3dzWlgyd1ZRdTRweEotSWF6MkdYUEJBZVJvcHhoMnR3WUZyVExRcDcwc29qbjdXcUprVEFQc2RXMzkyYkY0STJFUFFxNVloek1ZeFIw?oc=5",
+   "time": "2027-01-01T17:43+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump keeps military options open on Cuba, raises Canadian auto tariffs - 13WMAZ",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdHdtZWIwRWZZMlIzazItNW9GYWxxZDRySng0bkxheWRKU2xFSjFZZ2s5UTZFLVZ3dHdJNmlCT2JrREtzWUtmbWpYSUctZ3ZHTGVhMzlQekNwanhUUm1zS3B5TXQyeHhDM3g2Y0thS28tMTJza3ctUHQzMXdkeHRnX2dmcFBoRjE2aHdtMkt1WmhHMXBTeHJWN0FuQ3AxSGpzazZ1azZLMTd1ZFo1cWMzd3RWUUhHZklqcURZY2Y3YWpqbTZWR3ZfYTlyb2stZ1RpT3BqZWZVdFhLZVFSaHp6QTV0MDljb1dp?oc=5",
+   "time": "2027-01-01T17:39+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Enemy seeks to undermine social resilience in Iran: Vahidi - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVzRpeDBMd3NHTFI5VTVzejNOMmJKMEVlYU5uZ09IZTQydk1tbVdyMEJ4ZkVxVUZURWNVUG0zMFNOeTVsaWIxaERjd1o0TWhrSnpzMFhCdHBiWGRob1RyNDBqWHhQQkF1cEhDYXU1MklPc1FlcDVuLUJNZ1B6cm9fNVU4TUEwekxJVkZnaHlQX0s2MkxmdERN?oc=5",
+   "time": "2027-01-01T17:30+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Supertankers Explode in Strait of Hormuz; Trump Faces Weapons and Energy Reserve Crises - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGNoQkpKbUhaT1JDQjJEN0dwWUxhbDQtYXZhQUZILVIxRjdMcVpEWElJbFpTa1ZqVkRMOTY4WFRpcC1lWFRXMk14RHQ3TGdEZ254RUxka3JwRnFZLXF5aWZBZWp4MW1mN3F3NGpaZjFHQ2pJVHNrdzFWT1FOc2hvNFI0R2t6Z2w0azJUbGcwY1UzbVZWTy15UFh2eEhEM1p5YW55SjlzWWJiYTJpb01kcGtGWmZBSC10d0NScUN3?oc=5",
+   "time": "2027-01-01T17:24+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "time": "2027-01-01T17:22+00:00",
+   "source": "CNBC",
+   "grade": "B"
+  },
+  {
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:22+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:15+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Two tankers catch fire in eastern part of Hormuz Strait: Iranian army - Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjI5VHlzT0t2LXZ5SVIyZ24zcG85ZlJIQVlsMkE5MlBhNlcxOGZHV3ZEQ1d6dnJkcWZnR0pNUlY2R0s4bXI1QUNaVWJRUjNQVmdFN2E4NGlEbWdycV91bnAzc3lzSTFJNHkyWEVYaVJtVGE2ZXpFZDRSTjVnUlFTV2g2dWtLNnduNWJobWl5N0Z5LXVocmtEQmhHa1pGbnZsODF4ay1n?oc=5",
+   "time": "2027-01-01T17:04+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran reports fires on two supertankers due to naval mines in the Strait of Hormuz - Demócrata",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEFwbEhiRUkwUGhlZG1ZSlBMVkpfLThjZkdGTngyMGdUSnlZcS1ueFdJSVlQOGx0N0tCUF84TjI1RDZhdlZ6LUs2dk85WWtOZWlWZkZiUjR3U192dkhMRE4yN0tfMHNjNVplSElpSXhlVUZKd2lrTUttcG85TWRfZmZDSG9Zb0FQWHZsa1FmSThMN3RpUzB6a1JXS3J3T1gzM0RCalNHaU4zS2xQVGVrTXdpQ3hFc1JhTEFRaEpPQTYyd9IBxwFBVV95cUxOVnVSUFBHQkwzendkQWpYVnBUWDZubC13SHA4UUJaX29WRkJkQUJXaUpkQURWdDlmUDRldzAtVHJmMTh0QTlSdHhuV2M1bk13YlNQb21mUmtWaVBUTVByRXI0ZXJ1dTVNQ2Z6VU9sLTNNY2ducU1Xb3oyazRZR1JvVFkzcDRvRUVsR19pb0JWRjREcHZXRTVOaGJTOXRjeUlBVGQ5dU85U1FqVFZyU3RyYXBOMGZpREs2VWY3WDlPRGIwN00wYVNJ?oc=5",
+   "time": "2027-01-01T17:04+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "time": "2027-01-01T17:00+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+   "time": "2027-01-01T17:00+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Sony Sues US Government Over Tariff Refunds, After Judge Ruled It Doesn't Need to Share Windfall with Consumers - Push Square",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMkxvNUVYVHhzMXp0aXItb3UxcUlEbE10VHZXaTdVcXNFVjRPWHZfaFJ2VDRJR2Q0WF9qaElnb2hCNEFKQ2hOc183ZnJpckV1aDJ1cDFOdnY2V3JjRXNuWFpubXhEZGJNT1ZsTXR2b3NadmxkMlc1S2I2V3ZuVGJ3Sllya1RtbUZ5SzhFTUZDLWZOVk0zQU9PQ243bkZxU2w4dU9QdExpakF3X1ZpNVpabkNNZjZER3JzeDFzQWc2a0VVQnRzU0FtdmdvZmxrYWlJODFUbThvejNTVXFpWmNXZEhRMA?oc=5",
+   "time": "2027-01-01T17:00+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC7 Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkgyLTc4bmp6dGFCUDVvNkZ6ZnN1cnlUZEVkc29uSzV6bjV3dXU5NmJIMmdmNFFaSkVINTlvS3NBU0UxSDZGUjQ2c1czWm9LakdYbHB1V1pUQ04zUFFjb1k4ZUl5M2lycWxMMFBjWElFU21lTU55cEQ3TmhDQmxTNEtqWDhQVG9DNkZXV3NR?oc=5",
+   "time": "2027-01-01T16:59+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump greets 2027 with new tariffs on Canadian cars and auto parts - WBUR",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZEJVUXFlSnpDU2lwNUZjZjYwUU9kcDdwLW40ZEVDeERUeWcwemZ5azBWbUdUSXh3RUtWb1kwOENmNHZjdGlvZDNBMXJneEF1T3hBcXotcWFHa3IxLVphVlJ5SDBKSGh5U2JtYUJGbWc?oc=5",
+   "time": "2027-01-01T16:59+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Escalating ‘Foolish Trade War,’ Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35% - Alaska Native News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON1V4cE9OY3ozUGRESXc3X1F5Qm9DeWljVU1MUGE0ZGUzckxtOFNXaFhVdUdUMDhxYVcwcUtZVUdpTmh0NjlLaDZVaVhJeTJOTTVSZzJjc0dJeVRycERHd2w5V0s1bHQzbFluRi1TbmRTNFJhcFcyRFlfY01KUDdYLTVDQnN3Z2ZjZXpCVEthYjFleXR4d3gzLUsxcGg2eV9qLUNwcENDT1VCdXBpZ1h5STd0QldQb0xiVmhMRmhSWkY?oc=5",
+   "time": "2027-01-01T16:35+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
+   "time": "2027-01-01T16:30+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWh3d1RuWW9YZ1FPNGVCMjBTaHkzcUpWclJoWktNcVpFbWNUSEUxRVBJelg2U1RnYUlBUzNJaVZEbmRxaWdCTHVMQ05Xc2hiaEsxdXdKdHFCT3EzdHgzRE9UaXNvUEZSUkpCWUppVE01dzJwN2dvcTJ4aU8yblFFRWw1dUpVT0ZUb3VSdEdZUFBTaXRPZkJHS0RxWE5CMXlVckJWaU9jUS0wdlhZRkEtVWk2NWg0bTFlbXd2UW82dW1LelJZajVEOU5OdldiSzRueFlN?oc=5",
+   "time": "2027-01-01T16:30+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars to 35% — one day after signing ban on vehicles from China - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEd6c2p6SGp3c3F3VE1OVUkweVZiMlVQd0dhaHZrdVBVdVk0REtVcjJSUlpmRUthUFdiN3dMSGFlQjZaSFhBb25wM2NrUl9EQUNFakhTUm1nZTBYeDVCcGlFUE15cWVnLVltcW9RODROaXhqOG9sWVo1dmZNcUUzcDl6ODQ?oc=5",
+   "time": "2027-01-01T16:28+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Windsor mayor issues statement responding to Trump’s additional tariffs - CTV News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmFnVFJXc3RwUk5iSmJkVVFlMk4zbWVzNjdrYk9HMlJSYjdUZXZXMHV0Umh4cVRtNzBUTTJ1UC15Zm91RmpVNmQ3aUxGeEVfMU9BVGd0WWItVDI0LTUzTkFFcEtVSWNZLTFhTmxaa1dUN1YtUGxUM3Zja1dSMEdfam5YSExMLUxadW0ydGZVUEdWUTRiSmR4MUJNdkRuZHJ5NHFweERlZWc3MGxBeHJ3?oc=5",
+   "time": "2027-01-01T16:25+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Canada braces for tariff fallout as U.S. Congress, Trump clash in 2027 - 650 CKOM",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOXhzamNUTENwbWV2czdSM0VSQXRDVnRUS2FGc2JicUoyZWxjYnFndXlPLWNRb0V1UF9WLWtCZTNLRnBTRE02eG5rSXZzQlJpSU5BcnlScTI4ZlY2dlZwQlBFS0RmVk1Bd19yMUFndHBDQkN3Q3YyckRKZkttdlJoOHo2WjdvOWt1QmpSR1lUMl9jdGNCeHlRQ3ZySi1aS0VRWGxF?oc=5",
+   "time": "2027-01-01T16:20+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US Strikes Iranian Sea Drones as Tehran Claims US Drone Downing - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HUy0zYUs3TDA2RWYtMGFaSGhsVDltdFZZRDdJa0dnWEsyTFRGbG5SNmY4NmFRMk80bERLU1FyZXVQdEY3S0NGaFh4eGk4OTVySHNaVVZyZWZtcG8xeDItTm9lZUMwSEp2SFpLYw?oc=5",
+   "time": "2027-01-01T16:18+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US Destroys Iranian Mine-Laying Drone in Strait of Hormuz - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOEVFQ0ZzN2lGRlJLNFZZZXNFOFRJc21OY0tiSTZfMndHcHFJZk45bmx3eWxKY3FPNkZtU3dyN0pMYUUtX09MRDRNd3pjUHQxMmNhM2ROUkxIN05mcjZEMUNjdldsOXpiREwtZS16bjRqQkZ2ZVBjN21qejRKYWNqdC0zZDZoQjA?oc=5",
+   "time": "2027-01-01T16:16+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US Destroys Iranian Mine-Laying Drone Before It Can Deploy Mines in Strait of Hormuz - gadget.qoo10.co.id",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWlRWnYybGE4bTZ5Q2VzcjgyVW1yeG1NSGFKdEtwa0poWktjQW1WZ3Z0OWFldDhncE95enpsaTlsNWJuYTZvZEtCa1lCNTA4a182YXhDdUdDZURDbVpIMjBJYjdySEx6ekE4NzBoYlI2Z25ZT1JQTk4xM1psUmxRMXN3QnhqZ0RQT3dYaDNVbW1EUGtWU0FR?oc=5",
+   "time": "2027-01-01T16:16+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump reignites U.S.-Canada trade war with 35% tariffs on cars and auto parts - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNU9jUGV5M3JOM1duT3dPZExtVWVqMEZ3TjVSNmhTLVhKSS1rekR3bEpnUE51TjJxdHNENG1QOXhRNm85QTdwcVVoOUFESnV5X01kRENESHI0Q0hyNEtIQ2t1dkhfMEVhRUtlUzJtWThabW1kV3pWMExlVXdzRUFxWW1fY1RjQQ?oc=5",
+   "time": "2027-01-01T16:13+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US and Iran Report Drone Incidents Near Strait of Hormuz - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1faTZpNk9lSlJiQUJGTmYzZ05LZTBYekpRS3NnSFJ6YXR2WmVsLUtOZmFGOV9RcTFUdy1WMnBCRnlaXzRqdXFyT0hJaGdwOGdYMkkyY1VNRlJqQmp2eWZOMDBjMmMxbjA?oc=5",
+   "time": "2027-01-01T16:11+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "US CENTCOM releases new details on Strait of Hormuz blockade - The Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZMUJ0dDU5TV90NHpPdHVmbzlEaVJsRFhpZEk3S2VDeTJfUDRJSU1hR1RVYmxxSU9XU2k1Z2dlWVlrcmtrd2V5a1kydFdnUVJVZjJoVDdfdlh1eEJu?oc=5",
+   "time": "2027-01-01T16:09+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump ends the year with new tariffs on copper pushing up price by 10% - The Maltese Herald",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGJqcWVTTnhaYkplQ0ltRHlLTTdyYkNhSGJzU0MxNU5WUkhxU3ZkZ1hPY0hrZ0ozYmJFQlpCdDZBTGZ2cGZGN0pNTS1SN2g5elhMVXppVXh1UjVPYU9fR25NWUZ6d3N3UGY4bEMzS3k0UWUzenJwTmx0YV84TUd3TUxDX0JnT2w3TW04bUphVjFCWkZEa0VHYnQxakhfTngtZF9TbjVtN1lrLXFxUW5V?oc=5",
+   "time": "2027-01-01T16:08+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Iran claims four oil tankers catch fire after hitting naval mines in Strait of Hormuz - Daijiworld",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUeTZWeENONVg2c2FZRTg4X1d2UVc4dXFPY0JzQkROMHRvQU5SX0tzSGRMODZHc1lBWktPeE9YNnU4aklTblVwQkVTQTViRWxPaTcyWHlEOXBab2FheWxwUmZhZk11YXVaQXc?oc=5",
+   "time": "2027-01-01T16:08+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "U.S. tariff hike moves auto sector in ‘wrong direction,’ union says - Global News",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kN3pISHo5V2R2Z3hqTHJpcGZJXzhrXzFzRkotUFBkbVdDajdEVVZPdVdhUnEweHpieVVrWDZmdGVMc3F2Y1AwbExPLTd1aDhBWHRwUVpGa2FyWFNxX1dzVU9saGY5VW9naV9JR2xaaGdZVzA1TEE?oc=5",
+   "time": "2027-01-01T16:03+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "time": "2027-01-01T16:01+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "time": "2027-01-01T16:00+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Trump raises tariff on Canadian autos - Taipei Times",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCN09MUUdERE43VWlaQnVlMDlhU240SzN2NjJkaHpwYUF2T0hMSVZ6YnV3LWQyX0ZuLVJsbi01OE1hSlVkVW9rYnZub1d5dktGSmQ3RzJIMjBLTlZaOElPUWducl9qSWljQ2ZMakdKUXRCeDhVR2c?oc=5",
+   "time": "2027-01-01T16:00+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "time": "2027-01-01T15:45+00:00",
+   "source": "MarketWatch",
+   "grade": "B"
+  },
+  {
+   "title": "Trump raises Canada tariffs to 35% on cars, escalating trade tensions in 2027 - AgroLatam",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfclQwb21weW9CbGY5bVZTWjZ2Q0VmZ2NuejhkM1V5aHRZYmRDMF9sUDlsOEdOWFB3U1dqaXh5N2hsaFY1c1daUE9ZajhBMmhIRWJZbXFtWmNKaU1Pd0JGMzNoZXZoZjBmZlAtTlFEZmJzSFkydndHWGYyR2U?oc=5",
+   "time": "2027-01-01T15:28+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - WTVR.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOakx6WUplekhUN3dLZUFfWTJSaXc2ZmVOVm1peWFGakpXZDJWVF9QNTJ2NGlGTUg3d0ZXaVhMMFIxRTFLVHFVWHVnQ3lNN05SeE9SeVUtUEZ1b3BTS3l0Zk4xTEtDM2xQSFctb3pJenVPeE5Dandjc3NKeWVGSDdDek9VanpJVUNseXpORWVWRXZyZXkwdFZDNzFUU2hrZE9XR19iS1pQeURFeW1rSjhNbHowNkF2WUtVWVZOSw?oc=5",
+   "time": "2027-01-01T15:16+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - Denver7",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONGNiNTg0Zm9ZVURzbUtKV1NYYXNfY2RHTE5yaVBiZm9sb0FHZExyRmg3WngwaGMxNzNGY2R4dW8tZHFwb2x6STYtVnVjVG9yN2JxNEZsRHc1TXFqNDhCUjZiRDN0UmREZ3hkQTkzck9ld0dCbXl1b1N0clFlN3ZCMGFYaGo5MVF0U0htcldZSGNIZEFTNFFUUW9HdUdtWjVMVk0xM0x4MzhVM05Udzln?oc=5",
+   "time": "2027-01-01T15:16+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - KPAX News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0NKbi03RFdnVnRJSHFKVWRGV21DaXg0VWItM196TVRqSHpKZlFLWFhaYU11YUh4bGp0dDVsbmJObTZBemM2cVBkOVg1RmtwT05SbTRNZWNTSXBLeFl2VVkxZ0JUdHp2elZSWXRGXzM3YVg5dlZ4NldZb2hEMzlWMGlfTzNlQS1rRXhrMGFxbV9kS2dzYmtSREVxQ2xoU2ROUUtnZVM0cHRmbzA?oc=5",
+   "time": "2027-01-01T15:16+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - ABC15 Arizona",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2x6Q2RZeW5hRV8yTzFmOHpyNGp6bG9kSlhXYTBqVVVNYmhxRmRFbTdZVVhnVTg1X0ZKWTdzN1NTOUtCUnNQOFhKU1BucEp3Mmk0UG5jWGV3SnVIZ2llUVBJTXRmLVhwamNNTmZSWWRjVVlHaTNIcThOOHBtb1VWTVBXN2MzTG0zdmw5bGxfbVEtTlR3QXUzeHlOUE9peU5jR180MWIyaThQRy04?oc=5",
+   "time": "2027-01-01T15:16+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Strait of Hormuz explained: 10 months of costs for Africa - DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhd01YZkFVYUNsSm12a3lseVFCbmhGUkhzWG9fNUZwVkt4V1RLSDdyWXJucDdLVHlDd3N2ajFIRGlIY1YyaExVYmhKX3pmRTZGMjVUS09QaUFGTHRvWnpoUzFxcWU0bm5oVGxmSklockNxakdiWEpn?oc=5",
+   "time": "2027-01-01T15:16+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump escalates trade war with Canada over vehicle tariffs - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zcDhFamdsNWdsSV9aVWRlVHRrNkVaa1Vhal9uMm10UEl2emV1SGFQN1dBRnppaGdaNkZRRHlCYW9GdEVuVWgweFdVMm1SRTZNNHRHVi14Q1hBTkRXSnFKOW5JX2EwZ9IBXEFVX3lxTE5nMEoxbDNQR0VKVkc1TFhtUVBiZk0weDd5bVJWQnIwME04N2U5NjNCckt5LVplN2tvOHRnY094QzhDcnZFNkJ2elJWLUoxT0s0X0FxNjJhY1dYNUNp?oc=5",
+   "time": "2027-01-01T15:10+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "More Than 20 US Warships Enforce Naval Blockade on Iran - صحيفة سبق الإلكترونية",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTdmWlllb3N2TXU5Nl9PeTRSQUZwczlZSlJzaGhETjM3YllMNXNKOFFFeURlMk95WnlfbktTZDdIVXdUUURoY2hnRVo0aF81S2dNdFJxTExvdG9YOHNHYjJ0SUNTcGRLNnZrbWJ0N3VmZ2xydTRiNlctbFMwc0sxU3lQNlMwMUlTc0NN?oc=5",
+   "time": "2027-01-01T15:05+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump Gave Himself Four To Six Weeks To Achieve His Mission In Iran. Now His Former Aide Is Asking: What If It Takes Five Years? - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FRWRJcDFla0hjN3h0a29PTF91MHdTbzlLNmFJaV9NNG9BZm5BaHRvVHBneUtUYUpBUmVjSTJMTC1aX09yb25LeG1HWkFLSkVTS001UnpyZkdnNnZENVZUdnFZX0JEZGp6eTR5b1YyNnVUODZhOEJ2Nk1LSQ?oc=5",
+   "time": "2027-01-01T14:51+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC30 Fresno",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NOExJdV9sTEExVkFZT3BqYmhuQzQxZGZwQWpCQXR3MXdVQ2N3ZmQxWHg4UU15RGpzcGxyUENNZ00xMkdGLWotSXZWMndlUQ?oc=5",
+   "time": "2027-01-01T14:40+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Tehran to host regional talks; 4 tankers hit around Hormuz - WINN FM",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNHlraTM5TzBCZWIzOFlUYmVmTXR5aDN4eFBRSUwwSzY3Xzd4cXJLM3F3Mm5LRWhFaXcwSXJTWUIwYTN0QzU1R0t1RGxPaHk0SG9Hb0g4b0RYeEM0WF9EaXJmNnQ2VXdnWUwtQ1hRVm1oNW1QU2xjTkRSNVpzaDZ0c0FLeGZRYzVGTDIyRE9zWFk?oc=5",
+   "time": "2027-01-01T14:25+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
    "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
-   "time": "2027-01-01T14:17+00:00",
+   "time": "2027-01-01T14:18+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
@@ -225,20 +687,6 @@
    "grade": "C"
   },
   {
-   "title": "US auto tariff reduction — Trump Offers 10% Rate for Domestic Factory Investments - The Korea Daily",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEVHcW9Fd1lXRGhQY05jcmJvam45dVlpSmxZaUZORjcxRnZ3aWlHcUxJNDh1WXFKTkxTNmlqUXNoU3RXOTJaMHNTZ1RLdlN4dTdkRnQ1aVRJM1RHYjBGalhyRERuempNekhwZGtKYXBIS0wtR2oxTFU5Y2xhYmlTa0Jn?oc=5",
-   "time": "2027-01-01T14:12+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Orders Higher U.S. Tariffs on Canadian Cars and Parts - www.dukagjini.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWZJSVEtYmg4MDg3R2EtZGZQSnp6S0Vmb2NkcDZxMVlxLTRzUm4zUGJQSklfSzF6elVtMU5reHM5dUU1Q21OQkNoVjRpMGZZNFhUUXFQTmxYcDFNenlfTm5KWlNSWEdDVlM3SjltcXFuRUFWN0VuQ21Udl9aaC01UWs1eHJudXZTMkowaEtfNmlDNFZWTldMU21reWVhYlZaWWhvYXpXYnFLZlhueFNVWi0yYw?oc=5",
-   "time": "2027-01-01T14:10+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Iran says 13 ships hit mines near Hormuz over past two nights - Times of Suriname",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOEx4UWJnWE1fMDdFSnlKdWRoZHpRYnAwX2NyYjBzcjBWM0ZSUDZOMmJmTkdES19UUzJhYmxFLWNtSGdEdWs3c0kwSGU1U1hnRExscjZRZVBINnhOejdMREU1dmJKOHd6SVF2WTNGcDhGcVpPb0g4Y1FaV1c2ZFNndDZMaHBDc251N3N2cU5xZC0xc1B5LWhLNUJJTHdBSEU3?oc=5",
    "time": "2027-01-01T14:04+00:00",
@@ -246,23 +694,23 @@
    "grade": "C"
   },
   {
-   "title": "Trump’s New Copper Tariffs Kick In On New Year’s Day, With Rates Set To Double - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15YjV5TEF5Y1NQTGQtdW01dU5LWE53cEhKd3ZhWHZTSlhGek54dlhla05DZkRrZ2ZvU1Z3US1NY3JRRzhleXlSbXhyYXN0NmNscE04bjdGMEVwNThna3RmbGFJWG9ESlBMdUxRNWJrRHQydS1UdjUwMXBMY3pfQQ?oc=5",
-   "time": "2027-01-01T14:03+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35% - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5",
+   "title": "NYT Reveals Iran’s Secret Operation Madman Following Ali Khamenei’s Death - Военное дело",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMXJfZTEwc0dYNTljMmdhQnZUVm8zVDhOZWRZVWc1NVE5Wld1VkdFU1QwTFk3a2ZlN0pNSjd2N3YyZ1lUc3NDZGdXZmpUOC16UHJWcVNOcl9tOWVSbUpzUmRHT0l0UEZSZkJWdFZ1NUU2ME1kUVZiLXVfSm5GQ09ZVTJRYWtDQ09HT1dqbHo4c1dTTUpmUEcyRUdER3I1ZjdoYV9BMVduZERJV0tyTENZX3E1M2k?oc=5",
    "time": "2027-01-01T13:59+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
+   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
    "title": "Trump’s Accounts Bought Freeport 4 Times Before the Copper Tariff - 24/7 Wall St.",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTdXaVFuN1NmZ212YzdCU0NzQ09DcDQ5dlZFUnA0WTlnZWxSUTFRUElYcjFWUWIyVTgwRzlvY3NFTXFUMnF5YmR3M3dMTWY2VzlBSUdDejNfRW5CU0tjNVY5RW90VzQxM1J0MDc2Y2VXQTNfNnVPX043Wk0zc2hBQTV3UlpUbjVaaDVLaVE3VGJ5eEYwUVEyMk1VYVpPVXhpLUJ4dlF2ejRFdWVh?oc=5",
    "time": "2027-01-01T13:52+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "THE WORLD BRACES as Trump’s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
+   "time": "2027-01-01T13:43+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
@@ -281,9 +729,23 @@
    "grade": "C"
   },
   {
+   "title": "Four Oil Tankers Catch Fire Following Mine Explosions In Strait Of Hormuz - The Daily Inqilab",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXNLbFVNWDE3T2V4R2FrbGg2bzBsdkxNVFljamc3Q1FvVmhUb3A2WVFVZmt0alJRdVF3OFJNSGxSVVdxdTY1RTNYVmhYamxLNjYtdVozandhd2x3b2Nyb0txQ2szeFktQnROZ1lKb3lpNVpuMFZUUk5hMFhJR3dkVDZHRGVTTDdPRkwtQWZlZjJ3Sm9zVW9jT0FtVkZNRUtOVTdvTg?oc=5",
+   "time": "2027-01-01T13:39+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
    "title": "The new year brings new wages, healthcare cuts and tariffs to the US - Al Jazeera",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUpNbElhWkdxc1NYcUNCUTBuRlJ4RE5RQVppUWNqZFpwN3pXUmpXeVlYeHdkQzc5V0cyVTBETzNtcjlWYzRxZ0FTck1DVjBOcXFObTdsTWxCS1AtaTVQemxyWjh2aTVwaE85dUI5Nl9GVjhqX0x2NzA3NzFoNFctMUNtMWU5MVBDUHVaLTBaUlVPaG01bXNwekJIOHVGNUpi0gGmAUFVX3lxTE9fNk5HdERzejZXNm5Hbk83UkM0aHh4NkU4dHowRm9XRksxa0RzTC1xVVJLSV8xR1luVEM3OS1YWTN1RG5mMlBaVE5jNVBUak5xZGhZNGN4bF81c0ZXLUozNU56WGFCbTBUU05DeTJTMU1JRzhaQ2xlVVhwX0poTlU0Zms2Q0s4N2UzSUVpdUxHYm1aMlB2NW5yUTN0dGM3WmtzbWNsVlE?oc=5",
    "time": "2027-01-01T13:34+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "COMMENTARY: Here’s How Canadian Policymakers Should Respond to Trump’s Tariffs - Fraser Institute - EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNJbmEyeEc1WndtLUxoMlZpZzlHSUdvaVhzUXZrZC14RVNnd2lKeUhGUTVCeFJ4ZEQzWkNUZUQ4ZDRmNTYwbEJsVDFGWVJDNHNSakpIcHdPempNaTRxVGh4TkJtSjQxNWtYRVUzamp2LTAtc051cXA5RFRBMzZINTBIN3RSZjBLZGlxNTAtSXJBVDRmeXNkQU94c3duX1Y1TGxKOW5sdGI5emduOUszMFBaZUVxUzdNZXNxRGVsSQ?oc=5",
+   "time": "2027-01-01T13:23+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
@@ -293,20 +755,6 @@
    "time": "2027-01-01T13:23+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
-  },
-  {
-   "title": "IRGC: Two oil tankers explode in Strait of Hormuz - وكالة سبأ",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15OUpmOXN6NzR1TnhPOWE2VmJoa3hXTEYwWllWRDlFUnhYOXhuejJ2dUs0VGRXUlBXY1dXZGZhaW4xU0Y0VGd6MkZuYUotVGM?oc=5",
-   "time": "2027-01-01T13:19+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-   "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-   "time": "2027-01-01T13:15+00:00",
-   "source": "MarketWatch",
-   "grade": "B"
   },
   {
    "title": "Trump now considering new round of major Iran strikes - report - 1News",
@@ -358,24 +806,17 @@
    "grade": "C"
   },
   {
-   "title": "Iran's Army, IRGC say four ‘violating’ oil tankers caught fire in Hormuz Strait - The Hawk",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGhBT0pxdjRLbkZHU05UT2l4QTBPa1lUak50Tnp5SnkzWm9TUEdha1dreHN1YnRZcEY0V0h3bE8yMjR1QXVUd0xvNVNnZmlvdTRCYjV0UXZMSmhUTmVEWk05ZmVwT19Pckp4Q0JYN2NrNHFrZHhjWlo2c2VxeG5GSGl1TzRsOHpOcXVzWF9NendEYm9nWGw0UjlNaDV1U2xYWE1nd3FFck0zMlZIYUdfZ180U3Q4bTVvY0pxbmhB?oc=5",
-   "time": "2027-01-01T12:30+00:00",
+   "title": "Iran’s Army, IRGC Say Four ‘Violating’ Oil Tankers Caught Fire In Hormuz Strait - Ommcom News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGJCUS1KTFhfOTNqblpYWDRLeDBMZW95S2hoUEl2Rkh2VHlNZ281OTZ2dDRRWm1fSHRRZ3VDbElhMVB6dlBHRUdvLXVVQXgwbm9wckVfcmRxbTVLdWtUQWZCdndVVUZwemluRWxnaUdBQkU5c19tNlR0T1BYVzhkNlVONS15OXJnZEdTWV9KNXBSOEM3aElRWVJld1RfU3FreEdidndDdXdZcFNXRWYw?oc=5",
+   "time": "2027-01-01T12:34+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
-   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-   "time": "2027-01-01T12:22+00:00",
+   "title": "Iran’s Army, IRGC say four ‘violating’ oil tankers caught fire in Hormuz Strait - Social News XYZ",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWlIV3RnMTBXTVdsM1c2SkxFTE1IYlZrWGdYeFo3UDBqLXZ4MWMwTFFHdzRnWmtBcTZxLXpiZUtPWlJBcHl3bFFZVTViZ0h1TnI2aVd5ampKUE80N3VockNnZDJQdnVJWmhWS0U4WHhleWRpWTBuQ3ljTUkzTWdRTU1uVlpnS04ycTFsTWtJaGowVFdqc0FMUDV0MEI5dHNOUi1mY2hxWkxOeEFiYXdrRlhwVjRzbjRpREHSAboBQVVfeXFMT2VpSFd0ZzEwV01XbDNXNkpMRUxNSGJWa1hnWHhaN1Awai12eDFjMExRR3c0Z1prQXE2cS16YmVLT1pSQXB5d2xRWVU1YmdIdU5yNmlXeWpqSlBPNDd1aHJDZ2QyUHZ1SVpoVktFOFh4ZXlkaVkwbkN5Y01JM01nUU1NblZaZ0tOMnExbE1rSWhqMFRXanNBTFA1dDBCOXRzTlItZmNocVpMTnhBYmF3a0ZYcFY0c240aURB?oc=5",
+   "time": "2027-01-01T12:24+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Aresumption of Airstrikes? Higher Tariffs? 2027 Depends on Trump - SBS 뉴스",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93Zm9FZ254QlV1VThFSEt1OHhCeko5QV8zWmNaWW5qQWNRN3hzY19QZzg2WnJuNVpRUWJLNDVINjgzc3Bld2hjRmZYaVBYdUE5YVYwd1dxRmVjXzAzTzdDdDBReG9LaThCbENQdUJn0gFmQVVfeXFMTzRobFo3dzU3RUI0THJSWnJuVU93U2xoTzJzWVlMbXlIU0V3RVppUjZrOWZRdDJGMU1rTWpRV0lSbEkwaTZqQjAwdzFMWTBPZkE3VFQ5X1U2TU1LYnpxN2ZCb0tGTlRB?oc=5",
-   "time": "2027-01-01T12:20+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
   {
@@ -386,18 +827,11 @@
    "grade": "C"
   },
   {
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "time": "2027-01-01T12:16+00:00",
-   "source": "MarketWatch",
-   "grade": "B"
-  },
-  {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "time": "2027-01-01T12:15+00:00",
-   "source": "MarketWatch",
-   "grade": "B"
+   "title": "Mystery explosions rock Iran as Trump accuses Tehran of 'misbehaving' - Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX2tNend4cUtkd045R1hSbnFEb29LSnZ4SFlYY1AwYXM2ZVBJNlc2VGd3bXFMcjZyN0FUeXNYNkZkZnpjQkoxd3JKbW1aTG9ac2x3NUlPNmppRm4wc3E4OG5DVDRPTmtqdXMxQ1JpNWtlTUhUU2xsN19UTnpJNEgtM2hCaHlWOFBBd0JtVGc3ck55SVhLeXRCUHNFOTRJMEVIVXMtVmZwdzBRZDRueVgwbVNKbmRNNTlTUVVoMmcwYw?oc=5",
+   "time": "2027-01-01T12:12+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
   },
   {
    "title": "Copper Price Forecast: Will Trump's Tariffs Make the Metal More Expensive? - Coinpaper",
@@ -414,8 +848,8 @@
    "grade": "C"
   },
   {
-   "title": "Warmongering Trump Angered by Araghchi’s Use of His Own Rhetoric! - نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0VsVmhWV1lJTk5lY0lickQtM1VNbUswT3ByTm4tRzcwdGFhQ1Z5MUVYaUpyMUkxN1ZHcUVMRC01b1F3dENyODFoZ3BaRWxwMEdickRHams3M05lY1B1QXNNZnlRLUZIcHdfSWJBRXE4Q3E5TVd3cjNyX25OdVB5dHVkeFN6d3ctMG1uTXdzc05aV0Yyb0k3N05Ib0x3a2xU?oc=5",
+   "title": "IRGC Navy: Two Tankers Explode; US Cannot Guarantee Tankers Security in Hormuz - WANA News Agency",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXFCNjQzYklUMHJabC1lZV9zbkoxZUdsOXNpeXRqc0V1U2oxekhoUFd2a2prZXI1LXNEZUpwWTlZZVF0RjVpT1hzUHBvaDBRelE3T0dscTlQRXJvVGxxZzFKSTBsakYyWHJ1NmgzT2NyN1VKdWFNQV9OdDZWSVB2anc4N2Z0TklQdXl6SGhzM0xXY2Vpa0NzaFByMmY?oc=5",
    "time": "2027-01-01T11:57+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
@@ -428,11 +862,25 @@
    "grade": "C"
   },
   {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "time": "2027-01-01T11:30+00:00",
-   "source": "MarketWatch",
-   "grade": "B"
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - 6abc Philadelphia",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNYnZDTlBuX3RKYVIxa2JpdHIyajUxbExvdHRxWWo3YUV5ZWtJM3I4VHBheWtSRllzajB0ZUlGb1Y4ckJZZkJUVUt1ejE?oc=5",
+   "time": "2027-01-01T11:49+00:00",
+   "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Pezeshkian: Pulse of Global Economy Runs Through the Strait of Hormuz - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3lpU0E5c21qNTZPUk15eDBqZDd4d0lTVmJqcUhQSFE3dFktUDVXNTdianFkcTMwUTU1aUNnbkhBNWpXMzBka1lqTHFONkp6WWJ5aXJtdWtFaW95cHhuNVpsdEhzMnJCc3VmTGREWjFsTTNTVFMxWFJHZVpqM1hTV1BmUy04aXBwWlNfM3R0cGcyY2FOdHN3RHdBby1lRWYy?oc=5",
+   "time": "2027-01-01T11:33+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Shafaq News..UAE urges Iran toward diplomacy, Tehran plans talks - شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWtPNGp6cW9FREUteVdnQ2h3eE1uWjVXNTlUUW9pYTZlTDJqOWw5U1BnWHY1c2x6Vno2cFNObDVFNnJtT0N6Vkw3QVVHNjFTajFpRzFYejRlSXlaRE9hcEUwSFBNNDFKT2NFdDYyU2hTX2s5UzZ1SlhhdFVYYmkwNGJMQVRnY1hyTzZvcQ?oc=5",
+   "time": "2027-01-01T11:25+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
   },
   {
    "title": "Trump hikes Canadian car tariffs to 35%, drawing sharp response from Carney - Free Press Kashmir",
@@ -456,23 +904,9 @@
    "grade": "C"
   },
   {
-   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-   "time": "2027-01-01T11:00+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
    "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite - Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXhJZlYwRU5BWVNuZ1pNd2hUSGRpTV9NeGRFYmpGTXBKRXVFNi1SVVE4QzFWNWdwNDRVNElXZW5NR3BRY1VyanBHYk5XQXBHeXlVcTgzS2QwTWlXTHZ2Vk50S3lCNlFNdElwMDJ4aElvNVFFRkJhYzFpLU9sS19Va2hxbWw?oc=5",
    "time": "2027-01-01T11:00+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Sets 15% Tariff on Refined Copper Imports From Jan. 1, Rising to 30% in 2028 - immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHBUb0REMGx1ajJUcklmcDI0RDFvWkVfTlFnSENXcXNxTllldS1xMkJlOUZUZFl4QUUxZ2tZVDFLc3dfcGp6NjloMm1zV3U1NmgzR0VNVlA0SVhMT3ZES1BXd0gwOFBGY0tBZlBPZERicEhFcVRZS2JiVHE5WU93bFloNlk2N0hHRlA3Q2Q5cWlmUVdxSmdGbXJvSQ?oc=5",
-   "time": "2027-01-01T10:56+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
@@ -487,13 +921,6 @@
    "title": "Two more violating tankers suffer explosions in Strait of Hormuz: Iran Navy - PressTV",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTdFNnRvZ1k4M09NNTlkcGVpZWV5T0d5a0ZHRW5fandoOFo0R1M4VGpMTkE3c2NXUlUyNDBBVDlQWXhJdjNiSXBYMzlaUGdGZzZpcDFYQ3NuMEd6alBHUlZUUEw5cFliTkFnUXNFeFI0M2VjZlVVWUNwUnFxbXdaM2I0aXFRM0xfaHF6RlZWYmZIU1BSSnlPbEVzdDhnZkdzMHVXaWRRNTNVOUJpTlVvRlIyQWJKRm82MkY2WlFJemVlSmc?oc=5",
    "time": "2027-01-01T10:52+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "IRGC Navy: Two Tankers Explode; US Cannot Guarantee Tankers Security in Hormuz - WANA News Agency",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXFCNjQzYklUMHJabC1lZV9zbkoxZUdsOXNpeXRqc0V1U2oxekhoUFd2a2prZXI1LXNEZUpwWTlZZVF0RjVpT1hzUHBvaDBRelE3T0dscTlQRXJvVGxxZzFKSTBsakYyWHJ1NmgzT2NyN1VKdWFNQV9OdDZWSVB2anc4N2Z0TklQdXl6SGhzM0xXY2Vpa0NzaFByMmY?oc=5",
-   "time": "2027-01-01T10:37+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -526,13 +953,6 @@
    "grade": "C"
   },
   {
-   "title": "What we know as Trump hits Canadian car industry with new tariffs - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGd3OXBNZDROU2hsLXFFMzFYY3I5S19UUjd2RG0tSndWQk5qU1ZZWWZVaTBDVWhoU1lCZl9sUkZtdzI0UWozMkVWblk0WWRsSWpSTHljdzhYY0tvUXNYT1I0aDdDaHpZRFNkUHpta0FQakpqdUlXUmNLQUR5aEd2aVV6SFFQWEM3aHRTaThsRTU1ck0?oc=5",
-   "time": "2027-01-01T10:26+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35% - سانا",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTVU5BMVVGQU5RSzZaZmh3NEN5ZFBGcUVhME0tNmxLUE9jd3NMVzF3QkVBbzNyb1VCNXBxYVBiSkgwb014c2ZYTURaUDM?oc=5",
    "time": "2027-01-01T10:26+00:00",
@@ -540,14 +960,14 @@
    "grade": "C"
   },
   {
-   "title": "Doug Ford Calls for 35% Tariffs on US Cars to ‘Fight Back’ Against Trump - Newsweek",
+   "title": "Doug Ford Demands Canada ‘Fight Back’ Against Trump’s Car Tariffs - Newsweek",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE11dkM4T1JXVFhjczB1bjdYczBYdkFXWVJuZHA5NDFZZ0syYWVDclZlLXV4NEpoTzVOQWwyQ3MyTVJIaGp6RVdXMFB2M2oxeGRMa0czTVlSM1NYSm9Ta1dwWkNPeWJUUUNKbTVUd3U4S2tZaFdnRTlmOFFvNkNJa0NjT0t2UQ?oc=5",
    "time": "2027-01-01T10:24+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   },
   {
-   "title": "Iran Navy reports two other tankers catch fire in Hormuz - Mehr News Agency",
+   "title": "Two other tankers catch fire in Hormuz: Iran Navy - Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYnVFUXBSY29Td2wxZWZLWmxUY0hHRDZERF9nMGJnbklTN0pKTXVxQU9LeHpkcVFFdVRLNzk3MWVrRk5ZQlJhUE1oVG5vT2toUHU3Q0FidlhyUGNqRk1LMWUyVFpqTnUxZC1zUGdidUF3MFoyS3J0dUl0MGQyTndqVEFWQW1mZFIzekEzN0dmbjRkSm1IR0hR?oc=5",
    "time": "2027-01-01T10:19+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
@@ -561,13 +981,6 @@
    "grade": "C"
   },
   {
-   "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move - The Independent",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTm1JWEFkdEl0WGlCcnE4STYxXzdTek5XTnpHVGFQbXlWYWNLMnZqbTVEZ05IRDdBeGtDTm9VWmlvVFlRY0FwczVpM3pTQVd1bThFT0pFQnQxSkxubGNKcjYxMDZLanNVVHI1d3ZlU1ZDUlB1ZXR3YWZRam16Zk1NMU9SUnRhS2lKaGdsOUdBSzA3bE9ON1l0VHR2aEROMlU?oc=5",
-   "time": "2027-01-01T10:06+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Iran says 2 oil tankers caught fire after striking naval mine in Strait of Hormuz - The Express Tribune",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeFktdmg4Wi1IVFJnUjlCazRlelc0SkFiamdJNHVUb3UxNzBuTjJzakxIRVhCdVpKMFhTeUFPeFhLX3RSTnVLLUtaTE5hN2YyaWRMTTJSWE1DQjAwaGpnNHh5Rlh1MUxTMmxwS1R4WnVZOXZLUWtpbDF2TlV3RFp0bTVZVWFfa2t1X21tX3d6OWwtc2RYNkF0d19UXzJ3S2Qtb2VvMGZzZjlGeV9halBRUW9tRW9semtzeldrLUtSdFnSAcgBQVVfeXFMUGdjRWNOVkpfS3dlY3p3c1JTamx1X01Jb1otV3BxVXFoazVOT2pETV9zY3NZc1gwLXBZTy1PcE52MEVyZ196clVaTVZ0SU9EbzB4RV9JeGJGTkdvejRRdG1BTmlfTjdzVVJvQzBRZkNVaXNKRVhLV2dfTmxxanFtMkRNRVVDclhaLTFPZzhGQy1SbTFDZm43dERaWFNTSlBNZE1uMU9EQlkxRThwNDdGQUc2TXdkZEIwTnc2ZjdDdjhDV29vdE5KMWI?oc=5",
    "time": "2027-01-01T10:02+00:00",
@@ -575,30 +988,9 @@
    "grade": "C"
   },
   {
-   "title": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2tHV2hvMGN1RDNidV9TOVF1bGVxS1J6aUZmODJ1TWdVWmstbTlnRkpSX1hESTUzbjNYV244blMxcHpQbEZZSTFEcXN6WFRPRGJFdWdjcDY3UmJLRFJWeVZzWVQzcUsyRE9ZZkN1cXRKOGFZT1ZnMDJSTUpZTUdnalRkUklyS2h2elJVbllrRm1rcF9KcG1sZVBURnI5dTRFTTRuV1hyaTQtYkFQS3pWbGtnQ251aWE3Uk40aVliTlJ0MkRuOTNzX0hlQTdqUnpYQnR3cUx6eDJKMFlBTkhB?oc=5",
-   "time": "2027-01-01T10:00+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below ⬇️ 📸 GEOFF ROBINS, AFP via Getty Images - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEhEZGsyNE5CaHRUb3gwTlJodGtjcTZtUW9SUklCYjBsVzBDeEVVdHg3Z0VxaFVUdUFjV3lKVWEwUW5YRFI1S2x6cThZekVocnBWaUNubWFUS05ZMERiNERJeVVQbjdmUkdMYTg3eC1FUU91TW0zNFdGaFhLQkM2LVZhYno2a3RTQzctZmNacWdzbG9zMnMyM3NjV3prVmJsTi02NjcwZ2NIaFg2VjlubDQwZC1mX3U3N0t5RkY2N2ZiVFlnMHNHVTRqNmVpWkxjSTlkVURVbnRQQmtweUZwVQ?oc=5",
-   "time": "2027-01-01T10:00+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Iran says two other tankers collided with naval mines in Strait of Hormuz - The New Region",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YQ0FvYzlyUE0zanFfVVlSVDBvOFFxVXNleEItcHRwY2xwUXc2TnhyVjFsUW1qZWRZVnJ0Q3hOY2c0NE9FN2t0cEVzTQ?oc=5",
    "time": "2027-01-01T09:52+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Live - Iran says nuclear activities moved to safer sites after strikes - Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
-   "time": "2027-01-01T09:42+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -613,6 +1005,13 @@
    "title": "Iran says two oil tankers catch fire after striking mines in Strait of Hormuz - Roya News English",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZWVYcXVwMWdNSEpRV0JfYV9yMW1aR3BFUDloNmJYcjlMaWFFQ21TT3hRWi04UXhvSlpUeDJXV1VZWHhZajBvbEZ1bkFEbnhJWjFlZy1ZTkxaSkNBZDFTeFJfem9UWjgyTWVHU0l0SVJKRE9JZzRpbnJMRWtGYlpNSE1sZXVwNTRYVWZaeGVubHMxVmtOYVlnZ0Y4VGpEUDRnQlpJUDkzeWU1aEVsd3FENg?oc=5",
    "time": "2027-01-01T09:36+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "The New Year begins with tanker explosions in the Strait of Hormuz · Near East News - Yakın Doğu Haber",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWZTUkhaZjRVSndrTDU3Tk5EeEJhbzNQTEZjcVVpUTN4a3dsSk1Kb3hJWV81TEw1Wm14Um5qT0t2Y0RSS2Fhck1lNHp5Uk1aTWxCWkpjMC1Tc0daRXNKbk9GTkpFVy1xcWdBc0NPejB5dTdRR2MtNnBzb2lfb2ZvQThRd29sUFcyWkJKOExyTlFEWmszYjI5blhoRjI?oc=5",
+   "time": "2027-01-01T09:34+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -648,13 +1047,6 @@
    "title": "Trump Risks Losing Hormuz Control With Threat of New Iran Strikes - BeritaJejaring.co.id",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wd1Q1RnN0NU1RN0pOa0NqNklPTjkyZFJ1djlWTWhCRGpSQTYta3l5UTJsQVRTTnNnOXoxUENuOFRhbEdoVjZLLW1LNTNqdnpXREdfaGlfYmJtQ3Q2VmE0RTBxQ3RYTXdL?oc=5",
    "time": "2027-01-01T09:24+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "UPDATES: US War on Iran, Day 308 — Israel Kills 13 in Gaza on New Year’s Day - EA WorldView",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCejBLY3FqMDFiZnF6VUZ1MkRxLTFvTnZfbmYyNjEzdW5RVGt2ejRXcFNTV2dtbk1rcXlrS05fMXlXYVNYQi11VUxsQkJPbERuRm9udmhwdlNfMjA0X2RDR2luekcwSmpkMEpteEsxSk4tNmdzUjhsZg?oc=5",
-   "time": "2027-01-01T09:20+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -736,16 +1128,23 @@
    "grade": "C"
   },
   {
-   "title": "Donald Trump Orders Revenge on World Leader Who Called Him ‘Unhinged’ - The Daily Beast",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOUlvTWYwVGxSRXViZnM1S0ppb2tLbnF1cEhyWlZLTFh5dGcyOGdrZnh6bW90amtHTEZCR3R6bmJmdUc4X2owQ082bnM1MzFWM2lqYzRpVVlnbGZWckFLcVVDaTBmNHgwbFNjNTIyTlFLZjBTV0hobmlnTmd5SFBETE5sUk04QzdTeUkxRFVDWHpDcmZydlVuMnBPc093QQ?oc=5",
-   "time": "2027-01-01T07:44+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
+   "title": "Washington and Tel Aviv Preparing for a New Round of Confrontation with Iran - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXlXZ2czdFNodmZEVDdWdGRoYnJBNUZ2cnkxcWRwWnNXYTNCTGgyTUk0RnM5S1oxNkh0bXRSTWx0M3pwSjBrT2xmUWVSUVc0S2paUzdJYjNFcUhCcTFJaXpYVG9FcnJOSnBRU2NPQW9iYUhCazVWc3RDNHN1bHRVM1FxZ254MGVmbXEzOUlsZXgxRENoYThsUVNrVjVxeF9wcmxrb3E1OWxUVTNCRGxrZw?oc=5",
+   "time": "2027-01-01T07:46+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
    "title": "Iranian State Media: Seven Tankers Catch Fire | 31 Dec 2026 - www.tmgm.com",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSE5vV3JEWkdnYnRvdWxOZzZSS2tkUHRaMXhFYlRKdUkwNzROU1FMZkw3OTJUalZQRW5vWUdkeGtuNDFoVTJvLWZoN3NyRkpaTlN4REc4ak5mM3BoT3RwMkV4Qy1wSFZhMGgyem5VX0x4VERRekd0My12eldxdmZjbQ?oc=5",
    "time": "2027-01-01T07:16+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes - BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SN1QtM2NiVTBUb196SlpEVGp5Wkl1TFItWmVpYUhVZi1fZGItdGc5WVc2RHJUWHZvSDNzVFV1Rm5YaG9jOXFwaFo4WGxTdkptMnBKU2xPUFNQb0E?oc=5",
+   "time": "2027-01-01T06:13+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
@@ -757,17 +1156,17 @@
    "grade": "C"
   },
   {
-   "title": "Trump Weighs Renewed Military Action Against Iran as Hormuz Shipping Attacks Escalate - The Defense Watch",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVg3ZjVOTklrWDlrUXFvZk9mSVh0LVBfLUJySDhMLXh3MXNTMDZMZUxxNmo4UXN2RXpEang4d0Z2NXFXekN1QVkya3FmSDVmaVNxUXdBbXBVaVJkendxOFJDSW5JLW15aHRkNGdFWGFWUXN4b3pVT1oxdXlrOGphcW1aWjU3SVE0b0JwWlhyYnJIUm5uOHFr?oc=5",
-   "time": "2027-01-01T06:03+00:00",
+   "title": "Iran says it’s \"ready for war\" as Trump insists \"nothing imminent\" - Il Politico Web",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUs5RTFQcS1YdE5UZ3pYYm1PekRDell1Y1pvbndwdEM0M3c4bU5qZTJEZ2hraEtkMDlFUEl6d2ZDeUdXMWFVd283cXlJUEhFRWZVanY4NVFRU2JMbHI4d0xsZFczTjRTcjI0M05lYUtqcTFLakxtc096NVNQQ0FGQ2R1amhWWGhoTzM1ODk1a1FXM00?oc=5",
+   "time": "2027-01-01T06:07+00:00",
    "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - WSTM",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRG8ycjRNTUpzMXJScU51a2tGaVpJUFJXZUhxUFE3Y21CTWNlSHh1a1JFT0d1WGxxUFU5aUZibkY1WU9INFFpaWxoT2hLck1kekZzUU1hb0d2cnJvc3VKdHpRQk9HVEdqeC1ETC1FaVlzOFpubExlMzJDS1A0SnZnclBDY29FLWxNV0xRbkJRSUJYLWJEVG5sM2FCajE4a2VCNUc3M2pCbFZqVEU2Y0ZhX0p2aU1GTWo1RmVNZw?oc=5",
-   "time": "2027-01-01T05:56+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
+   "title": "Trump Weighs Renewed Military Action Against Iran as Hormuz Shipping Attacks Escalate - The Defense Watch",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbVg3ZjVOTklrWDlrUXFvZk9mSVh0LVBfLUJySDhMLXh3MXNTMDZMZUxxNmo4UXN2RXpEang4d0Z2NXFXekN1QVkya3FmSDVmaVNxUXdBbXBVaVJkendxOFJDSW5JLW15aHRkNGdFWGFWUXN4b3pVT1oxdXlrOGphcW1aWjU3SVE0b0JwWlhyYnJIUm5uOHFr?oc=5",
+   "time": "2027-01-01T06:03+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
@@ -778,28 +1177,7 @@
    "grade": "C"
   },
   {
-   "title": "Trump says US has no immediate plans for new strikes on Iran - UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsQ25tZmpKLVJxUEdoaXhQYjV2SW1QYll6a21pZlo1Z0JscjR2dG1IcjhNU3hGVHVaRG0zWEFyanBjZk5ROTcyUUZtWndrRjZXRzI4TjhOd3FyR1JGeXBmWjdJWXlpbWVOZ2tNUGNBNW4ySjA?oc=5",
-   "time": "2027-01-01T05:44+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump says Iran ‘misbehaving’, comments on Cuba and Canada tariffs - AP News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQU1FMnctM1FNS3I1bkRBYVBPYkJmclpVNWdFOXNQblJsbFM0dVpheml5azRvczRieF9nRzJ6RjZnbnhsb3lLVzMtSWFOZzl2TTBKNTFiRHNJdzdldlhkUXp6MmFZcXZyWE1aLXFBcFR4RVNuTl93bmR6MTFHS1N2U0dra3Zxc1huRkhpenBhby0wVFJURk1ERGllc2tZS0RJeWd5Y3NPNWdaVnoxZUdUdkZYQUZ2aHlGR2tWWkZn?oc=5",
-   "time": "2027-01-01T05:33+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump says no Iran strike is imminent as Brent crude rises - Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2JwYjllWWZOblFnXzdIcmtWNkQ1VXpORWF1eEw2XzVpNUVXZGpUS0dJRExrX2gtM2Q3NFp6ekNlSG9jS1VCdS1hRkpGaXRXdzh1YmZZOUZkQU1zX0tWZ29MZ0NQcE8xdFpld1lPMHhKQ1dCM21yOEhlZXJsSDZzV1FrWlpQNGUzeDE3VEJneGZrRF9pUXc?oc=5",
-   "time": "2027-01-01T05:10+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50% - Bloomberg.com",
+   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50% - Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
    "time": "2027-01-01T05:04+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
@@ -820,17 +1198,17 @@
    "grade": "C"
   },
   {
-   "title": "Trump raises tariffs on Canadian imports - KXLY.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWExGakVRZk8yV3ZIQTF2TW9XZEFzTWExSlZxb1d6aHVXbXZnVnVGallTdlVaam9RRDRwQWhLYlVEV2l0bmxIVERTRVV0UXBnaXF4dXdDR3lTYWhWWkh0MXhrYTVvZUlfUHlyTl9jamFyOTVRYmVEWG4tTWhad0dXRHRzTlU4dWVIbzdXOF81YlNUZWstMjBaTGI4M2FOY2pDQkVxVndpYjFqUU00SzRGSVhSSEFqUQ?oc=5",
-   "time": "2027-01-01T04:56+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
    "title": "Trump Order Offers Lower Tariffs for Carmakers That Build U.S. Plants - Briefs Finance",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2pXdXBkS3k2TVdveGg2czNPRTJ0Wm44Qi1YbXU3Z3dDYURyb0pGMkxycU9wYi1KMlp5NVpGUUlzc3NFMDU4cEZQVElfcHNVZEZLMmFnWi14WmZSS3VfTFREc2VEaHByaVJvYzVUSHItckYxazFZWGlaY0pVRjZ4eU1HSkxkYUtNYmJmcGROelA?oc=5",
    "time": "2027-01-01T04:51+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
+   "grade": "C"
+  },
+  {
+   "title": "Trump says no attacks imminent but Iran is ‘misbehaving’ - Newswav",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFNvMWNhQXFPUWptSERubzBFSTV5NVFvdjcyb05Fc1BKbXlNTFB3NDlQM3VaNnJxelQzUWh0aG9kZm1JV0ltV3g5bEdLZFdlZlZUMGJvMG5yVHFLek1rS0NYbXVXUlJ0SmhsY0NfdnpWY3NkbjdtUVJpdFJSb0VBVGtQaE1veGVkSldRZlpKd0RYWFdYU2lwWlZlSQ?oc=5",
+   "time": "2027-01-01T04:44+00:00",
+   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
@@ -845,13 +1223,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
    "time": "2027-01-01T04:10+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran Expands Maritime Threats as Trump Weighs New Strikes - www.suaralandak.co.id",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwelE3WW5EVHZGTDFadkNGS1hCdTVta3E4MGNEbmRJQ1pWcWxEV1gzZlFWZU1YendKcVBsMVNlR3R0N01CcUc4MXlEUFZZbWpEU19lcEU2Z3E2QkFxVzZqTGpPYU0wSTd2NnBBUlFxSGc1Vy1wN0RJ?oc=5",
-   "time": "2027-01-01T04:05+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
    "grade": "C"
   },
   {
@@ -883,380 +1254,9 @@
    "grade": "C"
   },
   {
-   "title": "Trump Says No Immediate Iran Action as Tehran Warns of Response - www.suaralandak.co.id",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGODBuQXRCR1JUeWNsWURhaW9MMGY3YVIzQ2VpS3lHbHRyemNYWEdXUUI2TGNabFZ5R095RHItSXNvdE5xZmZEQTFBSjVYWEt0blBxc0h5cjQ3ajgtdXRnLU9pUGV2ZGFRd3J5TEpleHZEQ1F4ekEw?oc=5",
-   "time": "2027-01-01T03:34+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5",
-   "time": "2027-01-01T03:19+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran Claims 7 Oil Tankers Struck Mines in Strait of Hormuz - Energy Update",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzk0VFJHTDlHNjQ0dVcySlFpSFhmcWVzMlMxTFVCNHEwRzQzdHFGRnVPUlJnOWR3SDdDVlRaUFkwODlPd093TFNhVXdPY29vLUk4VjUzclAtc0lBY1M5Qko4UUlsY19tWjRWekpPN1ZQSTA0MS1ITzl6NWxLZ01QVklpbGlrekdrbnJRaTV3T0RicURFRVE?oc=5",
-   "time": "2027-01-01T03:06+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump announces new 35% Canadian auto tariffs, sets no timeline - The Detroit News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWndEX2hiOTJNMVZxbWpQdkRrNl9EYVRJTWFfNkUxRjlDZVZVa2tRMTM3NE1qTjlzcWZmckJOU3J6RUFVbTB1WUNFdG9kZUFJcmxjci1yR0Q2dlVZdlZpQUZFQXVLUlV4V3phWkZXbEdTSW9jUHkwWVhsRHI4VF84U0JHOGdEdDJUUDN5dGVCdFhTck5CWTcyREVqYkpLand0RXQxbDRiaE5WMm8?oc=5",
-   "time": "2027-01-01T02:50+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war - The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
-   "time": "2027-01-01T02:49+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "White House plans tariffs hike on Canadian automobiles, parts to 35% - CBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc1VjdXdtN2NneU5iMzBWdDhUbHJCV1A0LVNMdG1od3NyUlQ0aFpQZlNEaG1VeTZjVmxaUnI3ZGJLQm5UMzFMamNlUVMwVHR6eFRZOFBKaTNxS1hZcEhFMGJWemNHRWJsVjZJQV9hY3YtUHhCQ3RKaGstTEtCZHhIc3FES0tSa2JBMEJxYnpaUG85TGZFaWhDRGNreGdRU0xSMGJTeU1MaGQ0UQ?oc=5",
-   "time": "2027-01-01T02:46+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
-   "time": "2027-01-01T02:36+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars to 35% - The Times",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMW1HWmJGRmpRMWdNNHZBbklyYWJPdS04NV9hVXR0bkllVUphX2pXbGprNzdPMk0wY2tiZ2h2YTYxMjhFZHlNdVhDcml2RjhHV1dwNWN3ZXU1bUdRYjZ3elFCc1haNnZEZGNjUnNhemtxYVhJdWtDV2lPTmgxM0hWWkF0MHcxQ3g2S1NwSjFwbXdMejl6Ym5wTk9HSzhDTzhGbmhfb0wzMGRHYjNMbkx0UzBfQXA?oc=5",
-   "time": "2027-01-01T02:21+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate - NDTV",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeEM1d0hXaXk3b2FsLVR0UUN3c00zNXpCWTlWN1hmeHIyQlhwSkpKSW40NFVtblB1em40SWdMZzNRMEJoU1Vtb25OcGQ0cWpXdnZVWHJCQkhKdzJDMklGNkdhY2FLcnNkN25raGtXOXNodEZoSWphcnpMeVlQRm5NdG55QUlCNGZMWWhNSW5ycVd5bXFDSk15bGozcFVXU0l3dG1ZaNIBrAFBVV95cUxQUXlDdmplZlR3M1U2SHNoekprd0lzMnlWOUdWNDk4dFZTeWgwWUJldDdBbzVKcDhrdmtjY0RubU5WUmlmOURwcHZoN0kzNG1Lemt5NnlSQmdIR0J1c1hFLUhyOGd5ZXhESmt2cjNwTkstM3dXbXo1bmhsSTUzV2p6SVQ0NG12SVV1cm1oNE4waXFadGp5WEhiUkdqMy1ISDdvYzZqYlBmMEJpZmFO?oc=5",
-   "time": "2027-01-01T02:17+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "'Wrong direction': Industry, Democrats slam Trump Canada tariff hike - Detroit Free Press",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2lRVVBQbHlVSVdPa3p1VGI3T0tDeUs1V1A5UmZJVWhaWU1qck5rQnlkQnh6S2lxUUdqSTUtS0d2ZFN2NG5mTnJTbGI5WjZNak5Cc21jTzA3YTdFUUdsVGhMZU4tX25MNEJSR3lieHIxT091cFI0VnR1dThBSm0wSXAtblpORWZpdUFRNGRNb3hPUldwdVFiRGx6eVlvakFlUjRpSTVsM1Z0ZTlUcGlVY0VPRm45Tmt0Ni1FaUYzWDZ0YmJG?oc=5",
-   "time": "2027-01-01T02:12+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "New year, new tariffs: Trump raises duties on Canadian cars to 35% as trade tensions escalate - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ3V2Z1V6eHZmX1RWemZZUjhJUjdpTjhydGZ5aUE2c3VZeldvaDhsVlVjSjlXMEdEa2dtYWgzeWZ5dFo2XzYxclBxVnZrNUI3b2lvbGVrOVo4TGNwLTZDV0w5Y2RGTllQOG5UQTVIZUhzOC1kOXZwalFIRXpnZS12LU95TktGYmNaYS15N2xhYjluQWhJbWVId05iN1BwN3lpQUJLaWVQUjYtNUNyV1hxUjJQRXlVc05nT3BZSGVMVzRFTFB2T1QyQVVsVGFuVWF5eVFkekRhOG40WVUtRmFyV2hvYS1KdVdHM2FrTTFRMldycG5Vc3FhaW95VdIBgAJBVV95cUxNRXU0cVlzZURpeWJrWmszNGVZSWVnbkhPVF9SSm9tMnRNQldWeVZjWTUwNlJ6VWJMd296emVpeXVZcmM1SGZKTlU0X0p5eGd5bFQ0blprVEZ2Umt4djRUMVFEbEs1eHJjWWp4eFBkaDZRUk9nRlp0cXgwRjlSSkVDZi0wazJ6VVBkc1paOXkyZmpYdFo5bW9oM3BKTVZydGNZZnVKNDl6Z1JaY3RxVkZxeTlWME5BRTY0ejVmSkFyYjNDcVdfUmlVYVNfejdkNmljMjd0YzFDZV9uUlZIQVVtaWJ2eWRaUTdwWWFrTW1jSVY5TkdLdVFzenI1NmRVOWN3?oc=5",
-   "time": "2027-01-01T01:53+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump announces 15 percent tariff on copper imports to US - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVRyN2RaMUJWdzFrMEgxTGU5UHZSLTVFV29fNU1vZGRjTUVCUVFNeHZFc2FaTV9FRnFSTFZDcFhxQzJDNTNXYURUNFVDdllQeEV2LUdVTllzYW1PYUhQcVQyN2xyd3B1VnlPbVJSWlhQbm4yQ1pWYlRGYkNRZVdIUHNlOXk0VDBJV1FDOXpGT1JRTkc2X0RNekxobW8tRzNRWXfSAacBQVVfeXFMUEt4UUVaNldXMlJHalN2elRyR29ERkRvM3NaMTNSWEhGVnVkdjdmRVBMRVdkMDNhVVdBZjRTWFdLcXB6bnlTc2I4ckdNVmYyb3R3U0NNUGpuTld1bXAxdlJmZkpKcjBMMWNNd0R4ZFlGUl9EbWFRSXFhZ0t1cmhrWk5UdTd6RmZLVG1XcGYwWS1kVmRkWWdlWWpoTmpONVF2NEZvRkRCT0k?oc=5",
-   "time": "2027-01-01T01:52+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5",
-   "time": "2027-01-01T01:34+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Raises Tariffs on Canadian Cars and Auto Parts to 35% - Law Commentary",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdmc2V2Z6cWc3c3cwWm1XYkVHd24xeHVHUjllcDBxNXBRY2ptODdOcmE4YktITmZwby1CTU5vSDRqcnJkMHBCcHkxRGhDYTVCZV95b3gyYzFFVlRnVTFoc1FEQnlKVExDdUFaWEZLMTA4TTdsUVRhM25QTGVzMHo4OQ?oc=5",
-   "time": "2027-01-01T01:23+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Two Indian seafarers among three missing after attack on commercial ship passing Hormuz - Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV09CX01VS0JBY1kwVjJuZXd5Snl0a0pETF9CWUNlMzhFY3psYlRWQzZvX1F6ZDE5MHY4X0luckY2c2pqWU1QZ3k2aDVINUpRU21XXzVnSFdYYjJLLXlJNlNLMlp1UmNfNkNWZTltdFMwSmlrWi1PQXlHS2NHemFjb2p3NVlJYU5VbDdxWEFaMkJyS2JuVGJjbVFSVjEzczAwbV9hbGppVWhNUWw0TTlsWk0yNVpMaUZaUjh1R19TUURxMGNfZ19fSGNYSm1SUjE1NHE00gHTAUFVX3lxTE1XT0JfTVVLQkFjWTBWMm5ld3lKeXRrSkRMX0JZQ2UzOEVjemxiVFZDNm9fUXpkMTkwdjhfSW5yRjZzampZTVBneTZoNUg1SlFTbVdfNWdIV1hiMksteUk2U0syWnVSY182Q1ZlOW10UzBKaWtaLU9BeUdLY0d6YWNvanc1WUlhTlVsN3FYQVoyQnJLYm5UYmNtUVJWMTNzMDBtX2FsamlVaE1RbDRNOWxaTTI1WkxpRlpSOHVHX1NRRHEwY19nX19IY1hKbVJSMTU0cTQ?oc=5",
-   "time": "2027-01-01T01:17+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran ready for war as Trump weighs fresh strikes - Dawn",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HYjV0a042LWF0MWd4WjdpcUQwZkxVNG1Edjg2b0QzVldHbjZIV0xWQzdIYXpaUWdtcFJobUZIS1lyRlFvbUtCNA?oc=5",
-   "time": "2027-01-01T00:56+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-   "time": "2027-01-01T00:52+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump raises Canadian auto tariffs to 35%, putting US car prices at risk - Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KRHI5cWZxU2NBTlRjNGphSVozaEg4Wnl0WGNTaFZXaU9ZYXUtUE9lUFZYZUQ5eFl3YUZIOXJhN1ZYSi1IYjZUWVhHM0hvMWxzSXQ0anRvTzR2STVtRFJF?oc=5",
-   "time": "2027-01-01T00:43+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Mark Carney, U.S. Democrats slam Trump's New Year's Eve auto tariff hike on Canada amid warnings it could put 'good-paying jobs at risk' - Yahoo News Canada",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPblNTOXlEdjV0ZWJKQm9jRDF5czl5M2FmNWo5RWNZakdpTVFYVlFCVktqNExNRHI4c1QwV1YyY2RjTmhhTVJRam9RcE5uNGk0bGRJLUNKeXdodE1CcmE0bXpycklyR09QWTNseVJxVDFSc2FBejZfenYtbldSMG80NzB6cUtqOW9DSUpQa1liaWNxcm5Wd2pSYTJ0RlJsYTlZZDUwd2x2V05rMkVPeWpTcUJVZzZOSm1KQlJkYTRwQmRIUVRhUHBObTk3dGNWX1RTejdnQ2kxUldwUTJxQWNCbmRoYVM3d0tFdEFtVjBMeUs1V3VERzZmallYOFlFWk0?oc=5",
-   "time": "2027-01-01T00:40+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hikes tariffs on cars, auto parts from Canada - Supply Chain Dive",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemxOSE42OEg2UjdUcm1hYm1mSUc3Rl9od2R5ZC1nTERSNVEzTEUxVUR5WkdqU0MwMDlNeE9DQUJhNGFpWWpXSWczSkFiejM1TGFUdzNST0NpYUU1VXpWR2MwZVVHV00xc3FsR29fR3ppVldWRE1mNEhyOGt3b0VPVEQxUFd5ZWRrT0N0YVd0LUdmNTBZVm94Qk9kZw?oc=5",
-   "time": "2027-01-01T00:32+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "US raises tariffs on Canadian autos from 25 to 35 percent - Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONnhCZkFuaFE1M3BsT3dXRXpYdmE4N3BHZ0gtbklQbTdTb0UzOGo1VE1LeEs0bDA1TFl4V0dubXNwRXk5eDhLbjNFYmtienpHdF83SXYzaE9saDB5Nmp0NWQ4VEdiYmk0aEhqVjFvQXBZYWcxMHd5NFN0ZDUzaWFOcUNJZ3o2MnFjT1k5WXBjaUpuYmQyYW5RM3dnSV9idw?oc=5",
-   "time": "2027-01-01T00:20+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump cuts auto tariff rate for companies that expand U.S. production - Automotive News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWVWdEJTUzh0UTdIOUZySm9sODhreTdfTEtQeExsbTU2UzB1N21xdVZ0QzZoWFQteDQwYktHdnpfVG1yM0xCQmFWQzVuWlN3VXlwS083OFl2anJ2Rk1LSmdmQlduVTN1dGpaQXYtZjVMTVhoQmFCQ3dnWERNYnlOaWxySnNUUWlJWlZDcVBHWEdNbHJpMm5aM3pxZnM0QQ?oc=5",
-   "time": "2027-01-01T00:01+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran fails to plug the Strait of Hormuz - The Economist",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSzdxSndlMEVmOEFSdGtZcXk1ME80QVJNYlI5ajZsNjZMNGZhMllIZFpOYVVkTEJyVW5JbHBoeTZLRjBnZnpEd2lLcUF4QS1YRklxYVJJRmtBcTdsWFp6eWZSeW9MX0VBZ1lvcXIyal9TbHVQQUZrMjBvbTg0MVRQVGUxNnI4TjdmTUt2WnBxRW9OQXpZWW5r?oc=5",
-   "time": "2027-01-01T00:00+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump signs order to raise tariff on Canadian vehicles, core auto parts to 35% - Automotive News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHEzeVNOcFFTWWExMWxQZ0h6ZDZRUkprM2lPZzFhVWl0cHN1eURUOE1fdk9BN3V3OUx5R3dxeTRZeHl1dWgxenhsN0laOWdIM3ZaMjZlbXFaSEZoMVlQX1A1RmlPUE9GN1BBWjZkVFUzMkFHSXVTV0lVM2MxYWkxZnl5RzZZeVpmc1E0N1k5bUg?oc=5",
-   "time": "2026-12-31T23:49+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes - CBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
-   "time": "2026-12-31T23:41+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hikes tariffs on Canadian cars and auto parts to 35%, and Carney hits back - Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQmZXWVFtbFhXREpmbG5hUlRhMjVRc2FFTnY1d3JkZjlDYTlLOHVCZnh1RmRYTlFfZHFCN0NHTXU5WWFGcWZwcHBWQzJXQ2VhVi1VaTdvbXlNQzVGS1RlWGJfeHJ5UkFQWmxuZkZUOE94OTRCQTJza083ZGQ0MDNrLURHeWRycmhyV1p4VnVyeC04cXlTS0VzRjljRVZDeWQwYjh0QkpVVWxReTVDMkMw0gG0AUFVX3lxTE1maHFZT0RfQlF6N2Z6ek9ZTjc5RXdRcmNHeHYwWWpYX2pSb2l0NFJURUhIcmxxQVdlSHpVYWZFY1NZUzFDTnpPSVp5ZjItaDZQUzY3NGtGWnhGTVdva1l4dFNEM2tuR3dyVDF6bW5kcklmck1zWldjUHhxVzN2YUF5Vm1OSjVWa01Sc2hfX1R0RnllWDVoblRRWXktTHdobWZoZ1dCd19zZDMzVW05MnptOEVMZA?oc=5",
-   "time": "2026-12-31T23:35+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
-   "time": "2026-12-31T23:23+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hikes Canada auto tariffs to 35%",
-   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-   "time": "2026-12-31T23:22+00:00",
-   "source": "CNBC",
-   "grade": "B"
-  },
-  {
-   "title": "Trump Raises Tariffs on Canadian Autos to 35% - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
-   "time": "2026-12-31T23:16+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - The Killeen Daily Herald",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcTdUZ2JOSXBjSVBlSzFwNTdhTF9sT0p0aFdzRkZsUTVIU1JuWGVTRmVtTjJLZHp5SU9uaHFNLVpYckVuTzVudmxrN0R2cjIxU05hdjRxTDNzd2dLRzBreVhFUDRvdWFiZTFQWDE3eDdWdXJJeXJYSFVHUnQwNUttVWFXMFZ6ZHZtb0pMNDRWeEdTS0hDanlISmJzSkdzWFRxeGFUb2tnVzUwZWt0WHpmU0lQTWppUVpVVlpRdEZiNEhKVXgxZEhXTkh2MzZIS1FYM1FzZGlYX0lSbzNUb29YdG0tYXpId3BNd3AxWjd4bzRpN1N2?oc=5",
-   "time": "2026-12-31T23:10+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran Says Seven Tankers Caught Fire After Hitting Naval Mines in Hormuz - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0hWVWhWTGZfU0tLVXhVSXVLZUpESzhZZFl3UW1JZGx3NURDYk5XX3EyX25uTFFrY3VuTFlkTWNRYXVkUFE4bUNNUnNTdThiUl9yb1EtZzdFUm9jcno3TE5rZ1NxNlJWTTljdHdoWmdJZjR6U3RRcGx1eDFCUzcwUFJ5T2dPWmRES0w2SHRma3dUWWJZMHVuSUVQSDY2NmJtVF9aTXdvMGRySDJ4RlE?oc=5",
-   "time": "2026-12-31T23:09+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "time": "2026-12-31T23:07+00:00",
-   "source": "MarketWatch",
-   "grade": "B"
-  },
-  {
-   "title": "Copper price surges on Trump tariffs as more metal due to move to US - Mining.com.au",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
-   "time": "2026-12-31T23:03+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMk15TU9DMTFFNjFFcC11cFc0VjdzMzN3M3dCYTg0RGFDUXdTREVtYUFzdlJPNU9pS2psV0ZTcVZLWU1ydHp5Q1FZSkJfOWZ2N3NDbm9nUnBGWlIxOHQ0cmg2cG42M3VzV2JoN0VncDRnNVI5NWJ1TVFkUlhzWjdvWWZpenZDZw?oc=5",
-   "time": "2026-12-31T22:58+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35% - NPR",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRmYzRm96R1V1QmpJaEQ1ZlNxSTJlbUhueEdtVjdQRS01cnZMaE9JYW9WY3UyWmJfZGkwcWo3LWtWX0JyLWFKNktmOGt4LU02SnZfWG9KNmVZSXBfYWVJa2RwdURFa1JLSTh4RFVrQ1JVQjctYWEwVmw5czdGQ3RwYWl6bmQ?oc=5",
-   "time": "2026-12-31T22:50+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Hits Gas On Trade War With New Tariffs On Canadian Cars - HuffPost",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFRUTHVfak9CNE5YbUE4MEEzWjNuaEJMeDlPdzg1VUhaVFRLT1FNall3Umh1S1Z2SERtREYtOERRYXNNSFN4Umd0RWN5R19fRXBob2paQ1JlMEJRSXA2Vkxsc0hmU1BzT3lWUTlFSzJzQXlSZkxsN2ZaV1pZQmg5d0ZPcUc2V0k4S0lsbDU0VGo0UnhxbnQwUHpGNVp5YXlBQjVIU21NTnJIRzhCMVFGSlI3Q2ZkNkpzZnZV0gHAAUFVX3lxTFBMV1ZwWXVaM1cxRzZMVGg0U29KU0NaUTlyOTZaZFlNR05pU3JfVWJsT1VZNGdBSkprSmZqdHVTdDRQMXVMelBHa3ZhdlBMdXpQVFQ0YW5WYW1ibE5xV2dWbWxNem03VnJGTTlUNnA2RXQ0VVJoYjh4RGZiWWZ6VnRVR081YkdYYWtsXzdGZllfeHFoV0xIOUpZQ2VfYkpQVHl3elNORHhob04yUHdKYlRqU1BER0w0TDNZTkdhU1VXcQ?oc=5",
-   "time": "2026-12-31T22:39+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hikes tariffs on Canadian cars to 35%, reigniting trade war - The National Desk",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlBSSU1fdEhYS1NIT2J1U29KQzFyaTNsTHZUbkVzR0sxOHlYSjJJREEtMXYyczVVbm9vLUZkY0RZeUlrMUE4cG1kdHk1bFI2Nlh4OFhGNy1rLU15UVEzMDFzZFRCMGVSYTJxWWFKNktOUEpmZ01DcGlFMUdwTWdzVDMzd3FhOWg5QnF2RHRHZ0ZCcWVJSjBBblFad1JHRHpyQUJqaDdCUlZOU2FGSGFGVGtkaEk?oc=5",
-   "time": "2026-12-31T22:38+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hikes US tariffs on Canadian cars but at lower rate than threatened - MLex",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ21qbXpPSk1Xc3J6dEJ6eFVIWmlUNV8xLTBkZ0g3WDJhcTlNbFQtRFdoZi1Ra2xBMkIzR3ViMTN6YlFSeHRQRlc4b2dyYm1TQ0h1YUtKUGVLeEROLXYzTnZITDdjZTJNMVF6cnFwYlJvZ1JnX0J0V281SC1tMV9TZ1pOcG5UcGN0cVpsSXdEdEs1R1VpMzByNFIxamRjUXhrX2xjdTNSYjlYdkZUZ1ZnZk80bWlGcGfSAVpBVV95cUxNMUo3VUZFRmpIU1VqdTZZbjNsWU91NkxfcGN5M3I0dnlkbFF2ak9xUGNmakdPcFlzM1hNb2s2NVBleTJIakl3dmVpYmNoVnZOZnl1bXROTnplc2c?oc=5",
-   "time": "2026-12-31T22:38+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - Scripps News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWVA5X2ltUEJyN1Q2VWJJYW1KY1ktcWpGWTNaR0N3Rkw4RmxUU3BQZ05odjcxSGNrRkVMYVdaTmkyWmFLcnRNa0Q3dEI3TFk4WWMwa1V1UU50TkF2bzRRZ1VnU05GWE9GbC1vQ255YTZHUFQ4TjUwVnFlSEZ0Ql9iZlNqQ3ZBcE55X3hHQTc5dS14VW5hWTQ1b01lUWxoSEFSMFdzOF9YbHZDT3R2Unc?oc=5",
-   "time": "2026-12-31T22:35+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - WTKR",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZi1FaG9hcWRVN183VnVEOGMzVVpkWGpPM29yRkNtS1lsSUZ3dUVXQTBJV2JJQ0NmU1RxV2NoQ2Q3R3hWSDNOTF9rTDdqZEZQd3hLRUt6eXFoTzJGMUVDWF9ISllaYmZSeTN5ZExTS2tlcTl6ZDhYQzY5bzdEX3dwTVgzT1preEVvWFI0U0h2Qzl3N003ZUZlRHB2QkNBTHRrVHZ6Qg?oc=5",
-   "time": "2026-12-31T22:35+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran’s Army says seven ‘violating’ tankers caught fire after hitting mines in Hormuz | The Daily Guardian - newspaper - Magzter",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaUpmNEtsUzFBT19rWml1MG94VHpvWnFqUWhNWlBNUG9rR0hBcTNpOXZnVDRUbG5hdWZ2VlNhTldSdDlNWXVsandVa1kwS0RFVk5KMVozWnpMMnh2SDRRcmtCelo1b1FJVFlzcWFjYUJNMmxKaG1ZZ3BBU0w5WGNkMERRLWF1dnZNdmFfYTZibjhBU20wUzZoQWZHTTh6OE04TTJNZlNIMHBzY3NBNjFsb3BqVFNDSEhwZ3RfV3dXREEwQ1l1aEpadWFLTWhTdzlmV0hOeVd1dGZtZw?oc=5",
-   "time": "2026-12-31T22:34+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat - The Hill",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQlVQYmVnVzZ6M0hfc1AySmk2V0xCby1RZTdDa0Rid2doTzZvRnpqU0I0V0VNZHJ2SkJ1Tk9IY21DQjE4R3Y1QzBhamx5dTE1NmRlOXBzc1NhV0U0VFByRXY2QW5Ibjc4Vm9GOGlvQVB4cTNYNnhBZjBxZVU3SU41enM3UnZMWjB0dGRj0gGQAUFVX3lxTE12Z1ZSLUN1d0l4WVNkRDZGWDQtcEVmRFlrbzZsZTlkRmMzdGxPQ2NpZ2xWUG5sNnFya1lCTHZna2E0WWVyUzQ1a1ZXUm84WkdCVXB4YnRyeHFpMzFENUZTUC1zU2FoSDhYYUt1RC0xckp0X3Vtekl6MmQ1akJZSy01SWZBcVRGZUtia2xZSjQ5OQ?oc=5",
-   "time": "2026-12-31T22:29+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump announces 35% tariff on Canadian cars and auto parts - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0ZobjJ4MjA1cFRYdkFXcl9VMUExMl9sa1gtNDF6V3g3dlU1bFZXd0ExOVRIb2d1bEJ2bXV2dTE2dTVNZUlkajRBaHA1VllIQlVlYmJjOHVDb3RiYkpzdW5KTTVWYzZzd1JrUDFKZ3dycS1KSDlFWWNqMERjZEk1R1dkTW9Rc0pwVmtWMTFnS0R4amhLY3NwQjBQMklfS2EwNFE?oc=5",
-   "time": "2026-12-31T22:26+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Iran war nears turning point as Trump weighs broader attack - WKEF",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaVdKNXFsa2Fra3BqZGtkQ2syTGVVWG1oQmZDYU9PTXAweF81dWxkbDdhc0wyMVBSY2IyOTR0ckpZUlpzeXdqNGllRU9JYldJd3hWNGRhTERiOWxWdWxIM1FlYk5FUGxWSlZyaVl3RUQ2WHFZLTN6NEJDamZiN29aaXAyQTR4SHVodDU1c1JMUzVYdnVrb05JUWFWUlZfZjQwOXVteGhpWkpYY0U4bXc4Rk9oQVVYeDJDSnVNRzNFQkt5ckJsczVtZUZjU3h6a0RrUWpmeWZNY2N4RW56Vkx3bW9TVU9aOU1pb3h0cENUQ21RWWp0LVBWclNKcUI4akJYQ19qTlNiVlQ3X2VhWXZqbA?oc=5",
-   "time": "2026-12-31T22:17+00:00",
-   "source": "Google News: Iran/Hormuz (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts - NBC10 Philadelphia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMmJISm1FcWFtMTBuREhOYnU1eUkwaXNpMldYYUtFWkJscXNqVmZIU0xZcHlhMVIzU2NXa0Q1RGRvaWJzYjJkSWJDOWhuTV9Ld0owNXZUdHpfTlRfRVlEWXBydmlLcVhNZV9xOGpQbkthdS1sR1RTOGRnTDVpUmwtV2F1aGJjV1dtTXcwTTJnTG1EVlJERVpKTmhNclktRnBTMlA0WG56S3ZYSkc0Z1HSAbYBQVVfeXFMTnhBaDQtTTFfY3I4SFdTNV8zYUUyUHhicWtBdGtzczQ3QUpTWG9jNHZ5ZHQwdzlZS0tqWlJoY2ZDcjJDbzJ3ZGdtZE4yNHpGdVJncG03WEtPV21pWVRyU0hKbUU2SFp5SmZzdHhuUFdOY1lyLWs0MEF4Tl91UkpvNUtXakRIQlhQRW9iMnBkV205UF9PRjd1Wm03OHAtZDktdlVYOXA3LUsyd293ODQ2WEc1NG5tdFE?oc=5",
-   "time": "2026-12-31T22:14+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump Cuts Auto Tariff Rate For Firms That Expand US Production - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTk2S052TnN6S0xGeXlvWngwbWVFOUFYUUxQTzVpSDN6ZEdkM1BnWjBJRU1lbHVWVUN4N1Q2TWlRSUVlTjF1Wm0yT0lpZ29KR1hMZDR3cFZkVXcxOUM0ZUxkdXhsMmwwZ29hRVNUOXVtcVoxRUFQVWlEb3VBdHZpT1JCWFdFWXJzaEcwRU1qcThsN2gwRTFrLXZXZHZZS1FMZzVmVlEtR0dnN1JMYU8wYmhvZVM?oc=5",
-   "time": "2026-12-31T22:13+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price - CNN",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
-   "time": "2026-12-31T22:08+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump hikes Canada auto tariffs to 35% - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
-   "time": "2026-12-31T22:06+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump increases tariffs on Canadian autos and auto parts - Politico",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3M1OXBuTUctQU9TX0dFZzU2MUJZcWZ6b2J0OWYyYlRHNlpaXzNmVks5SmxhUE1rRFpmM3pxNTljYXV6dW1aVzR0SUJ5Z1dEejFvVkVwLXlSenROLWtpUV9aend3ai1ycVRYOUN4dkpadUdDREJyV2hrT0M0WnE1dHdCZw?oc=5",
-   "time": "2026-12-31T21:51+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump raising Canadian auto tariffs to 35% from 25% - CNBC",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTXI3ZzdSVV9wdjQwUGE3OEZlbWZpZE5pT1lnZDlhQXQ1YW1MTG9mNWM4TnpSNExCQ2lDU1VSTnVLTnktZng4Y0pRdnBqQmFXV01fRlpmSTNEMjNQU1Y5VW1JYXJGMVhXTjYxUlpXYlFBbGVHaVd1RkJpTTNJcU00Z0UzZi1PTzdlTjFpSkJjRmxlTzFaOWhOZ25aVHR4QUo4QmdXWlFMNE9yaC12?oc=5",
-   "time": "2026-12-31T21:51+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts - NBC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-   "time": "2026-12-31T21:48+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "time": "2026-12-31T21:46+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes - CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
-   "time": "2026-12-31T21:40+00:00",
-   "source": "Google News: Trump/Truth Social (agregat)",
-   "grade": "C"
-  },
-  {
-   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones - The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZDJSZWRCTkY3alR2SFRiejB5TlhqOTJwVGlMcnZQSHdnQ01kUG1XYWt1X2F3Ykdnbk50TDU5d1JRQ0xWV3padjJVSDNjSFdUX3ItTV9mamRoQWJMSURDeTViM3RtQ1Frck5Ec1owUDVET0pfdG8zcDg1QWgxVnZMaQ?oc=5",
-   "time": "2026-12-31T21:36+00:00",
+   "title": "Trump to raise tariffs on Canada - WZZM13.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR1JVdFFpR2oyc19Eb0NzTjYtUHc2Q0d0bFN5TlZlNVlLVVlYREQtUG51YW4zR2p1amZDYVFXSWk5Z2tRUFBDbFZER2dwZkh0UE9OdS14ZXhsYURseUVqb3JJOTNPekl5QVN2MjNjUFFuY2k0ajFmMTZROUJCbUMtU01rNUcyd0xWai1La3paSXE1QUt4a1hrZXdnM2h4TDVhWEZtYjJsMmJnM3FIelg2LUg1eDdQZw?oc=5",
+   "time": "2027-01-01T03:35+00:00",
    "source": "Google News: Trump/Truth Social (agregat)",
    "grade": "C"
   }
@@ -1428,7 +1428,15 @@
    "risks": "Informacja mogla byc juz wyceniona; naglowek moze nie oddawac tresci.",
    "price_at_signal": {},
    "outcomes": {},
-   "later_sources": []
+   "later_sources": [
+    {
+     "name": "CNBC",
+     "grade": "B",
+     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "time": "2027-01-01T21:01+00:00"
+    }
+   ]
   },
   {
    "id": "a1b12914c789",
